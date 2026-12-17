@@ -7,10 +7,15 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Curated Picks](https://img.shields.io/badge/Curated_Picks-39-brightgreen.svg)](./INDEX.md)
 [![Global Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.total&label=Auto-Discovered&suffix=%20Repos&color=10b981)](./registry/REGISTRY_INDEX.md)
-[![Hidden Gems](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.hidden_gems&label=Hidden%20Gems%20%3C100%E2%AD%90&color=f59e0b)](./registry/REGISTRY_INDEX.md)
 [![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](./TEMPLATE.md)
+
+[![Mega 100k+](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.mega_popular&label=100k%2B%E2%AD%90&color=eab308)](./registry/REGISTRY_INDEX.md)
+[![Giant 10k-99k](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.giant&label=10k%E2%80%9399k%E2%AD%90&color=ef4444)](./registry/REGISTRY_INDEX.md)
+[![Popular 1k-9.9k](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.popular&label=1k%E2%80%939.9k%E2%AD%90&color=3b82f6)](./registry/REGISTRY_INDEX.md)
+[![Rising 100-999](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.rising&label=100%E2%80%93999%E2%AD%90&color=14b8a6)](./registry/REGISTRY_INDEX.md)
+[![Hidden Gems <100](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.hidden_gems&label=Hidden%20Gems%20%3C100%E2%AD%90&color=f59e0b)](./registry/REGISTRY_INDEX.md)
 
 [Quick Start](#quick-start) · [How It Works](#how-ai-agents-use-this-repo) · [Browse Catalog](#browse-by-category) · [Security Protocol](#built-in-security--live-verification-protocol) · [Contributing](#contributing)
 
