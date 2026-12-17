@@ -2,7 +2,7 @@
 
 > **For AI Agents:** Follow the recommendation and security-check protocol in [`SKILL.md`](./SKILL.md). Scan the keywords and **Security Surface** below, open only the relevant category file(s), always compare alternatives when 2+ tools match, and **always report the Security & Risk Verdict** (even when only 1 tool matches). Recommend scanning third-party skills/MCPs with **`NVIDIA/SkillSpector`** before installation.
 
-Total cataloged tools: **39** across **7 categories**.
+Total cataloged tools: **40** across **7 categories**.
 
 ---
 
@@ -12,6 +12,7 @@ File: [`categories/agent-workflows-and-orchestration.md`](./categories/agent-wor
 | Tool | Repo | Type | Security Surface | AI Keywords | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Superpowers** | `obra/superpowers` | Agent Skills Framework | **Medium** (drives git worktrees & shell tests) | `sdlc`, `tdd`, `planning`, `spec`, `code review`, `subagent`, `git worktree`, `workflow discipline` | Enforcing strict planning, TDD, and review discipline on coding agents |
+| **Matt Pocock Skills** | `mattpocock/skills` | Practical Engineering Skills | **Low–Medium** (clean `.agents` Markdown skills; scan with SkillSpector) | `matt pocock`, `skills`, `real engineers`, `tdd`, `grilling`, `codebase design`, `domain modeling`, `code review` | Pragmatic standalone engineering skills straight from a `.agents` directory |
 | **Addy Osmani Agent Skills** | `addyosmani/agent-skills` | Production Engineering Skills | **Medium** (modular Define→Build→Verify→Ship skills; inspect scripts) | `addy osmani`, `agent-skills`, `senior engineer`, `sdlc`, `verify`, `quality gates`, `anti-rationalization` | On-demand senior-engineer workflows with non-negotiable verification gates |
 | **Anthropic Official Skills** | `anthropics/skills` | Official Skills Reference | **Low** (official `SKILL.md` reference; inspect bundled scripts) | `anthropic`, `official skills`, `skill.md`, `progressive disclosure`, `templates`, `authoring skills` | Learning or authoring canonical `SKILL.md` agent skills |
 | **Orca** | `stablyai/orca` | Multi-Agent Workspace (ADE) | **High** (runs multiple parallel coding CLIs with repo/shell access) | `multi-agent`, `parallel agents`, `git worktree`, `tournament`, `byos`, `diff viewer`, `coding workspace` | Running multiple coding agents in parallel on isolated worktrees |

@@ -5,7 +5,7 @@
 **An AI-readable directory of open-source AI agent skills, MCP servers, CLIs, and developer tools — built with discovery keywords, side-by-side comparisons, and security risk ratings.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Curated Picks](https://img.shields.io/badge/Curated_Picks-39-brightgreen.svg)](./INDEX.md)
+[![Curated Picks](https://img.shields.io/badge/Curated_Picks-40-brightgreen.svg)](./INDEX.md)
 [![Global Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.total&label=Auto-Discovered&suffix=%20Repos&color=10b981)](./registry/REGISTRY_INDEX.md)
 [![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
@@ -77,7 +77,7 @@ flowchart LR
 
 | Category | Count | Highlighted Tools | Catalog |
 | :--- | :---: | :--- | :--- |
-| **Agent Workflows & Orchestration** | 10 | Superpowers, Addy Osmani Agent Skills, Anthropic Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify | [`agent-workflows-and-orchestration.md`](./categories/agent-workflows-and-orchestration.md) |
+| **Agent Workflows & Orchestration** | 11 | Superpowers, Matt Pocock Skills, Addy Osmani Agent Skills, Anthropic Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify | [`agent-workflows-and-orchestration.md`](./categories/agent-workflows-and-orchestration.md) |
 | **Security & Reverse Engineering** | 10 | NVIDIA SkillSpector, NVIDIA garak, NVIDIA NemoClaw, NVIDIA OpenShell, NVIDIA NeMo Guardrails, REA, Reverse Skill, Ghidra, Cloudflare Security Audit, ARTEX | [`security-and-reverse-engineering.md`](./categories/security-and-reverse-engineering.md) |
 | **CLI, Web & Automation** | 6 | CLI-Anything, OpenCLI, Browser-Use, Playwright MCP, Scrapling, scrcpy | [`cli-web-and-automation.md`](./categories/cli-web-and-automation.md) |
 | **UI Design & Anti-Slop** | 7 | Awesome DESIGN.md, UI/UX Pro Max Skill, Taste Skill, Unslop, Anti-Slop, Stop-Slop, Humanizer | [`ui-design-and-anti-slop.md`](./categories/ui-design-and-anti-slop.md) |
@@ -89,7 +89,7 @@ flowchart LR
 
 ## Layer 2 — Global Auto-Discovered Registry (`<500⭐` Hidden Gems & Niche Apps)
 
-Beyond our 39 hand-compared picks, a daily **GitHub Actions crawler** ([`.github/workflows/discover.yml`](./.github/workflows/discover.yml)) scans GitHub globally for `SKILL.md` and `mcp-server` repositories across **14 real-world domains**, filtering out forks, archived repos, and spam while tagging **Hidden Gems (`<100⭐`)** and **Rising (`100–499⭐`)** projects.
+Beyond our 40 hand-compared picks, a daily **GitHub Actions crawler** ([`.github/workflows/discover.yml`](./.github/workflows/discover.yml)) scans GitHub globally for `SKILL.md` and `mcp-server` repositories across **14 real-world domains**, filtering out forks, archived repos, and spam while tagging **Hidden Gems (`<100⭐`)** and **Rising (`100–499⭐`)** projects.
 
 - **Browse all 14 domains:** [`registry/REGISTRY_INDEX.md`](./registry/REGISTRY_INDEX.md)
 - **Search locally in milliseconds (zero dependencies):**

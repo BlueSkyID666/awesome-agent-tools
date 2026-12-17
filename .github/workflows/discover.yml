@@ -30,7 +30,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python scripts/discover.py --per-page "${{ github.event.inputs.per_page || '100' }}" --pause 2.2
+          python scripts/discover.py --per-page "${{ github.event.inputs.per_page || '100' }}" --pages 2 --code-search --pause 2.2
 
       - name: Commit and push updated registry
         run: |

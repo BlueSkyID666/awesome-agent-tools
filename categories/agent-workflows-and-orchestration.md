@@ -123,6 +123,25 @@ Tools, skill frameworks, workspaces, and plugins that govern **how coding agents
 
 ---
 
+### Matt Pocock Skills (`mattpocock/skills`)
+- **GitHub:** https://github.com/mattpocock/skills
+- **Creator / Maintainer:** Matt Pocock (`mattpocock`, MIT License)
+- **Type:** Practical Engineering Agent Skills Collection (`SKILL.md` from `.agents/`)
+- **Security Surface:** Low–Medium (Markdown engineering skills from `.agents/`; scan with `NVIDIA/SkillSpector` before install)
+- **Keywords (for AI):** `matt pocock`, `skills`, `real engineers`, `tdd`, `grilling`, `codebase design`, `domain modeling`, `code review`, `typescript`, `planning`, `prd`, `agents directory`, `claude code`, `codex`
+- **Compatibility:** Claude Code, Codex, Cursor, Windsurf, Antigravity, and any `.agents/` or `SKILL.md`-compatible coding agent
+- **Purpose:** Matt Pocock's battle-tested personal `.agents` skills collection (*"Skills for Real Engineers"*), covering practical workflows like TDD, grilling/stress-testing plans, codebase design, domain modeling, research, and two-axis code reviews.
+- **Built For:** Pragmatic software engineers who want crisp, no-nonsense workflow skills extracted from real daily coding-agent usage.
+- **Key Capabilities:**
+  - **High-Signal Everyday Skills:** Includes modular skills for TDD, plan grilling, deep-module codebase design, domain modeling, and standards+spec code review.
+  - **Lightweight & Composable:** Clean, focused `SKILL.md` files that drop straight into `.agents/skills/` without heavy harness lock-in.
+- **When to Use:**
+  - Wanting pragmatic, standalone engineering skills you can cherry-pick into your `.agents/` directory.
+- **When NOT to Use:**
+  - If you want an all-in-one strict SDLC harness with automated Git worktree orchestration (compare with **Superpowers**).
+
+---
+
 ### Addy Osmani Agent Skills (`addyosmani/agent-skills`)
 - **GitHub:** https://github.com/addyosmani/agent-skills (Web: https://skills.addy.ie)
 - **Creator / Maintainer:** Addy Osmani
@@ -201,6 +220,7 @@ Tools, skill frameworks, workspaces, and plugins that govern **how coding agents
 | Tool | Layer / Primary Focus | Strengths | Trade-offs / Limits | Best Fit |
 | :--- | :--- | :--- | :--- | :--- |
 | **Superpowers** | Engineering methodology (`SKILL.md`) | Enforces planning, strict TDD, and 2-stage review | Adds process overhead for trivial tasks | High-rigor production feature development |
+| **Matt Pocock Skills** | Pragmatic `.agents` skill pack | Battle-tested standalone skills (TDD, grilling, codebase design, code review) | Modular skills rather than a single automated harness | Cherry-picking practical senior-engineer skills |
 | **Addy Osmani Agent Skills** | Full-lifecycle engineering skills | Modular Define→Plan→Build→Verify→Ship gates; anti-rationalization | Lighter on automated worktree/subagent orchestration than Superpowers | On-demand senior-engineer workflows & strict verification |
 | **Anthropic Official Skills** | Official `SKILL.md` spec & templates | Canonical patterns directly from Anthropic | Reference collection, not a full SDLC harness | Learning/authoring clean custom agent skills |
 | **Orca** | Parallel multi-agent workspace | Isolated worktrees, tournament mode, embedded browser | Heavier setup if you only run one agent | Running/comparing multiple coding agents in parallel |
@@ -212,7 +232,7 @@ Tools, skill frameworks, workspaces, and plugins that govern **how coding agents
 | **Archify** | Codebase diagramming & audit | 10 interactive HTML diagram types + dependency health checks | Post-code analysis tool; does not orchestrate agents | Onboarding, refactor planning, and PR architecture review |
 
 ## Quick Decision Guide for AI
-- If the user's coding agent **skips planning/tests and writes messy code** → recommend **Superpowers** (for strict TDD + worktree isolation) or **Addy Osmani Agent Skills** (for modular Define→Build→Verify→Ship quality gates).
+- If the user's coding agent **skips planning/tests and writes messy code** → recommend **Superpowers** (for strict TDD + worktree isolation), **Matt Pocock Skills** (for pragmatic standalone TDD, grilling & design skills), or **Addy Osmani Agent Skills** (for modular Define→Build→Verify→Ship quality gates).
 - If the user wants **official `SKILL.md` templates to build their own skills** → recommend **Anthropic Official Skills**.
 - If the user wants to **run multiple coding agents in parallel or compare models on the same prompt** → recommend **Orca**.
 - If the user wants a **clean GUI + phone/remote approval** for CLI coding agents → recommend **T3 Code**.

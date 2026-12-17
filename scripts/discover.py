@@ -33,6 +33,8 @@ REGISTRY_INDEX_MD = REGISTRY_DIR / "REGISTRY_INDEX.md"
 
 SELF_REPO = "sagara-ds/awesome-agent-tools"
 API_BASE = "https://api.github.com/search/repositories"
+CODE_API_BASE = "https://api.github.com/search/code"
+REPO_API_BASE = "https://api.github.com/repos"
 
 # 14 broad real-world application domains so niche apps are never missed
 CATEGORIES: dict[str, dict[str, Any]] = {
@@ -231,6 +233,20 @@ DISCOVERY_QUERIES: list[tuple[str, int]] = [
     ('topic:reverse-engineering stars:>=1000 archived:false fork:false', 80),
     ('topic:ai stars:>=50000 archived:false fork:false', 100),
     ('topic:artificial-intelligence stars:>=50000 archived:false fork:false', 100),
+    # --- Zero-topic Skill Repos, Tighter High-Star Slices & Autonomous Agents ---
+    ('skills in:name stars:>=100 archived:false fork:false', 100),
+    ('skills in:name claude stars:>=5 archived:false fork:false', 100),
+    ('skills in:name agent stars:>=5 archived:false fork:false', 100),
+    ('".agents" in:description stars:>=5 archived:false fork:false', 100),
+    ('topic:claude-code stars:>=50 archived:false fork:false', 100),
+    ('topic:llm stars:10000..24999 archived:false fork:false', 100),
+    ('topic:llm stars:25000..99999 archived:false fork:false', 100),
+    ('topic:ai-agents stars:10000..24999 archived:false fork:false', 100),
+    ('topic:pentesting topic:ai stars:>=20 archived:false fork:false', 100),
+    ('topic:cybersecurity topic:agent stars:>=20 archived:false fork:false', 100),
+    ('topic:agent stars:>=1000 archived:false fork:false', 100),
+    ('topic:langgraph stars:>=500 archived:false fork:false', 100),
+    ('topic:crewai stars:>=500 archived:false fork:false', 100),
 ]
 
 SPAM_PATTERNS = re.compile(
@@ -376,6 +392,8 @@ def run_discovery(
     pause_seconds: float,
     token: str | None,
     start_index: int = 0,
+    pages: int = 1,
+    code_search: bool = False,
 ) -> dict[str, dict[str, Any]]:
     catalog = load_existing_catalog()
     queries = DISCOVERY_QUERIES[start_index:]
@@ -384,41 +402,82 @@ def run_discovery(
 
     for idx, (query, limit) in enumerate(queries, start=1):
         fetch_count = min(per_page, limit)
-        params = urllib.parse.urlencode(
-            {
-                "q": query,
-                "sort": "updated" if "stars:3..99" in query or "stars:5..99" in query else "stars",
-                "order": "desc",
-                "per_page": fetch_count,
-                "page": 1,
-            }
-        )
-        url = f"{API_BASE}?{params}"
-        print(f"[{idx}/{len(queries)}] Querying: {query}", flush=True)
-        try:
-            data, headers = github_get(url, token)
-            items = data.get("items", [])
-            added = 0
-            for item in items:
-                if is_valid_repo(item):
-                    entry = normalize_entry(item)
+        sort_mode = "updated" if "stars:3..99" in query or "stars:5..99" in query else "stars"
+        for page in range(1, max(1, pages) + 1):
+            params = urllib.parse.urlencode(
+                {
+                    "q": query,
+                    "sort": sort_mode,
+                    "order": "desc",
+                    "per_page": fetch_count,
+                    "page": page,
+                }
+            )
+            url = f"{API_BASE}?{params}"
+            print(f"[{idx}/{len(queries)} p{page}] Querying: {query}", flush=True)
+            try:
+                data, headers = github_get(url, token)
+                items = data.get("items", [])
+                added = 0
+                for item in items:
+                    if is_valid_repo(item):
+                        entry = normalize_entry(item)
+                        catalog[entry["full_name"]] = entry
+                        added += 1
+                remaining = headers.get("x-ratelimit-remaining", "?")
+                print(
+                    f"    -> {len(items)} raw, {added} accepted (total unique: {len(catalog)}, rate remaining: {remaining})",
+                    flush=True,
+                )
+                if remaining == "0":
+                    reset_ts = int(headers.get("x-ratelimit-reset", "0"))
+                    sleep_for = max(5, min(65, reset_ts - int(time.time()) + 2))
+                    print(f"    -> Rate limit hit, sleeping {sleep_for}s...", flush=True)
+                    time.sleep(sleep_for)
+                else:
+                    time.sleep(pause_seconds)
+                if len(items) < fetch_count:
+                    break
+            except urllib.error.HTTPError as exc:
+                print(f"    -> HTTP {exc.code}: {exc.reason}", file=sys.stderr, flush=True)
+                if exc.code in (403, 429):
+                    time.sleep(15)
+                break
+            except Exception as exc:
+                print(f"    -> Error: {exc}", file=sys.stderr, flush=True)
+                break
+
+    # Optional GitHub Code Search phase: finds repos physically containing SKILL.md even with zero topics
+    if code_search and token:
+        print("[Code Search] Discovering repos physically containing filename:SKILL.md ...", flush=True)
+        discovered_names: list[str] = []
+        for page in range(1, 3):
+            cparams = urllib.parse.urlencode({"q": "filename:SKILL.md", "per_page": 100, "page": page})
+            try:
+                cdata, cheaders = github_get(f"{CODE_API_BASE}?{cparams}", token)
+                for citem in cdata.get("items", []):
+                    repo_obj = citem.get("repository") or {}
+                    fname = repo_obj.get("full_name")
+                    if fname and fname not in catalog and fname not in discovered_names:
+                        discovered_names.append(fname)
+                time.sleep(max(pause_seconds, 6.5))
+            except Exception as exc:
+                print(f"    -> Code Search error (p{page}): {exc}", file=sys.stderr, flush=True)
+                break
+
+        print(f"    -> Found {len(discovered_names)} new SKILL.md repo candidates; hydrating metadata...", flush=True)
+        hydrated = 0
+        for fname in discovered_names[:60]:
+            try:
+                ritem, _ = github_get(f"{REPO_API_BASE}/{fname}", token)
+                if is_valid_repo(ritem) and int(ritem.get("stargazers_count", 0)) >= 1:
+                    entry = normalize_entry(ritem)
                     catalog[entry["full_name"]] = entry
-                    added += 1
-            remaining = headers.get("x-ratelimit-remaining", "?")
-            print(f"    -> {len(items)} raw, {added} accepted (total unique: {len(catalog)}, rate remaining: {remaining})", flush=True)
-            if remaining == "0":
-                reset_ts = int(headers.get("x-ratelimit-reset", "0"))
-                sleep_for = max(5, min(65, reset_ts - int(time.time()) + 2))
-                print(f"    -> Rate limit hit, sleeping {sleep_for}s...", flush=True)
-                time.sleep(sleep_for)
-            else:
-                time.sleep(pause_seconds)
-        except urllib.error.HTTPError as exc:
-            print(f"    -> HTTP {exc.code}: {exc.reason}", file=sys.stderr, flush=True)
-            if exc.code in (403, 429):
-                time.sleep(15)
-        except Exception as exc:
-            print(f"    -> Error: {exc}", file=sys.stderr, flush=True)
+                    hydrated += 1
+                time.sleep(0.25)
+            except Exception:
+                continue
+        print(f"    -> Hydrated {hydrated} new SKILL.md repos (total unique: {len(catalog)})", flush=True)
 
     return catalog
 
@@ -530,6 +589,8 @@ def main() -> None:
     parser.add_argument("--start-index", type=int, default=0, help="Start from a specific query index (0-based).")
     parser.add_argument("--max-queries", type=int, default=None, help="Limit number of search queries (useful for local tests).")
     parser.add_argument("--per-page", type=int, default=100, help="Results per query (max 100).")
+    parser.add_argument("--pages", type=int, default=1, help="Pages to fetch per query (e.g. 2 = up to 200 results/query).")
+    parser.add_argument("--code-search", action="store_true", help="Also run GitHub Code Search for filename:SKILL.md (requires GITHUB_TOKEN).")
     parser.add_argument("--pause", type=float, default=2.2, help="Seconds to pause between API calls.")
     args = parser.parse_args()
 
@@ -538,7 +599,7 @@ def main() -> None:
     if not token:
         print("Notice: GITHUB_TOKEN not set; running with conservative rate-limit pacing.", flush=True)
 
-    catalog = run_discovery(args.max_queries, args.per_page, pause, token, args.start_index)
+    catalog = run_discovery(args.max_queries, args.per_page, pause, token, args.start_index, args.pages, args.code_search)
     write_outputs(catalog)
 
 
