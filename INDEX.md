@@ -2,7 +2,7 @@
 
 > **For AI Agents:** Follow the recommendation and security-check protocol in [`SKILL.md`](./SKILL.md). Scan the keywords and **Security Surface** below, open only the relevant category file(s), always compare alternatives when 2+ tools match, and **always report the Security & Risk Verdict** (even when only 1 tool matches). Recommend scanning third-party skills/MCPs with **`NVIDIA/SkillSpector`** before installation.
 
-Total cataloged tools: **40** across **7 categories**.
+Total cataloged tools: **41** across **7 categories**.
 
 ---
 
@@ -18,6 +18,7 @@ File: [`categories/agent-workflows-and-orchestration.md`](./categories/agent-wor
 | **Orca** | `stablyai/orca` | Multi-Agent Workspace (ADE) | **High** (runs multiple parallel coding CLIs with repo/shell access) | `multi-agent`, `parallel agents`, `git worktree`, `tournament`, `byos`, `diff viewer`, `coding workspace` | Running multiple coding agents in parallel on isolated worktrees |
 | **T3 Code** | `pingdotgg/t3code` | Agent Control Plane / GUI | **High** (remote control plane for CLI agents; use Supervised Mode) | `gui`, `control plane`, `remote approval`, `mobile`, `desktop`, `tailscale`, `plan mode`, `supervised mode` | Monitoring and approving coding agents from desktop, web, or mobile |
 | **OpenMausBot** | `milind-soni/OpenMausBot` | Local Multi-Bot Desktop App | **High** (local filesystem, app connections & virtual env execution) | `personal bots`, `byoa`, `local-first`, `desktop app`, `thread memory`, `virtual environment`, `grok bot alternative` | Managing a roster of personalized local AI bots on top of your own CLIs |
+| **Orkas** | `Orkas-AI/Orkas` | Local-First Desktop AI Workspace | **High** (project files, authorized tools and local coding agent execution) | `desktop agent workspace`, `project context`, `agent orchestration`, `specialist coordination`, `Codex`, `local-first` | Coordinating code, research and documents in the same project |
 | **Context Mode** | `mksglu/context-mode` | Context Optimizer Plugin | **Medium** (local SQLite FTS5 sandbox; zero telemetry) | `context window`, `token reduction`, `fts5`, `bm25`, `sandbox`, `logs`, `cli output`, `token bloat` | Slashing coding agent token bloat (95%+) by indexing heavy tool outputs locally |
 | **Context7** | `upstash/context7` | Live Docs MCP Server + CLI | **Low** (read-only external library documentation lookup) | `context7`, `upstash`, `live docs`, `up-to-date docs`, `api reference`, `prevent hallucination`, `ctx7`, `mcp` | Injecting live, version-specific library documentation into coding agents |
 | **Claude Context** | `zilliztech/claude-context` | Semantic Code Search MCP | **Medium** (indexes local repo into vector DB; review cloud vs local store) | `claude-context`, `zilliz`, `milvus`, `semantic search`, `bm25`, `monorepo`, `large codebase`, `mcp` | Hybrid BM25 + vector code search across massive repositories |

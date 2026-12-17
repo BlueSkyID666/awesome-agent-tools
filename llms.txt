@@ -13,14 +13,14 @@
 ## Core Files
 - [SKILL.md](SKILL.md): Mandatory AI agent recommendation, comparison, and security-check protocol.
 - [README.md](README.md): Overview, prompt examples, and repo layout.
-- [INDEX.md](INDEX.md): Master table of all 40 tools with AI discovery keywords and Security Surface ratings.
+- [INDEX.md](INDEX.md): Master table of all 41 tools with AI discovery keywords and Security Surface ratings.
 - [TEMPLATE.md](TEMPLATE.md): Standard schema for adding new entries.
 - [registry/REGISTRY_INDEX.md](registry/REGISTRY_INDEX.md): Auto-discovered global index across 14 domains (including Hidden Gems <100⭐ and Rising 100–499⭐), updated daily via GitHub Actions.
 - [scripts/search.py](scripts/search.py): Fast zero-dependency CLI to search the global registry locally.
 - [scripts/verify_skill.py](scripts/verify_skill.py): On-demand live security scanner wrapper powered by NVIDIA SkillSpector.
 
 ## Categories
-- [Agent Workflows & Orchestration](categories/agent-workflows-and-orchestration.md): Superpowers, Matt Pocock Skills, Addy Osmani Agent Skills, Anthropic Official Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify.
+- [Agent Workflows & Orchestration](categories/agent-workflows-and-orchestration.md): Superpowers, Matt Pocock Skills, Addy Osmani Agent Skills, Anthropic Official Skills, Orca, T3 Code, OpenMausBot, Orkas, Context Mode, Context7, Claude Context, Archify.
 - [UI Design & Anti-Slop](categories/ui-design-and-anti-slop.md): Awesome DESIGN.md, UI/UX Pro Max Skill, Taste Skill, Unslop, Anti-Slop, Stop-Slop, Humanizer.
 - [Security & Reverse Engineering](categories/security-and-reverse-engineering.md): NVIDIA SkillSpector, NVIDIA garak, NVIDIA NemoClaw, NVIDIA OpenShell, NVIDIA NeMo Guardrails, REA, Reverse Skill, Ghidra, Cloudflare Security Audit Skill, ARTEX.
 - [CLI, Web & Automation](categories/cli-web-and-automation.md): CLI-Anything, OpenCLI, Browser-Use, Playwright MCP, Scrapling, scrcpy.
