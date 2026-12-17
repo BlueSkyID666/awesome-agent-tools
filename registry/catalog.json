@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17 10:44 UTC",
-  "total": 2066,
+  "updated_at": "2026-12-17 10:55 UTC",
+  "total": 2189,
   "repos": [
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "stars": 502334,
+      "stars": 502341,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -28,7 +28,7 @@
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 339423,
+      "stars": 339428,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -50,7 +50,7 @@
       "full_name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor…",
-      "stars": 324107,
+      "stars": 324112,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -72,7 +72,7 @@
       "full_name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 221226,
+      "stars": 221230,
       "tier": "Popular (500+⭐)",
       "category": "browser-web-and-scraping",
       "security_surface": "Medium",
@@ -94,7 +94,7 @@
       "full_name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 215038,
+      "stars": 215043,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -138,7 +138,7 @@
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
-      "stars": 208890,
+      "stars": 208892,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -153,7 +153,7 @@
       "full_name": "msitarzewski/agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a speciali…",
-      "stars": 176576,
+      "stars": 176577,
       "tier": "Popular (500+⭐)",
       "category": "gaming-iot-and-hardware",
       "security_surface": "Medium",
@@ -166,7 +166,7 @@
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 164774,
+      "stars": 164778,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -188,7 +188,7 @@
       "full_name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemin…",
-      "stars": 161928,
+      "stars": 161930,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -210,7 +210,7 @@
       "full_name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 149502,
+      "stars": 149503,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -232,7 +232,7 @@
       "full_name": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "stars": 144525,
+      "stars": 144526,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -273,7 +273,7 @@
       "full_name": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 127526,
+      "stars": 127528,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -292,7 +292,7 @@
       "full_name": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
-      "stars": 125389,
+      "stars": 125388,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -378,7 +378,7 @@
       "full_name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An…",
-      "stars": 111674,
+      "stars": 111678,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -443,7 +443,7 @@
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
-      "stars": 109330,
+      "stars": 109347,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "High",
@@ -503,7 +503,7 @@
       "full_name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching,…",
-      "stars": 94583,
+      "stars": 94586,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -547,7 +547,7 @@
       "full_name": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job…",
-      "stars": 89073,
+      "stars": 89076,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -569,7 +569,7 @@
       "full_name": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 88407,
+      "stars": 88410,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -582,7 +582,7 @@
       "full_name": "lobehub/lobehub",
       "url": "https://github.com/lobehub/lobehub",
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-      "stars": 86728,
+      "stars": 86729,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -626,7 +626,7 @@
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 85233,
+      "stars": 85234,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "High",
@@ -648,7 +648,7 @@
       "full_name": "hugohe3/ppt-master",
       "url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio…",
-      "stars": 85222,
+      "stars": 85226,
       "tier": "Popular (500+⭐)",
       "category": "productivity-office-and-notes",
       "security_surface": "Medium",
@@ -780,7 +780,7 @@
       "full_name": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
-      "stars": 81659,
+      "stars": 81660,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -824,7 +824,7 @@
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashbo…",
-      "stars": 77468,
+      "stars": 77469,
       "tier": "Popular (500+⭐)",
       "category": "finance-business-and-commerce",
       "security_surface": "Medium",
@@ -845,7 +845,7 @@
       "full_name": "ai-job-search-dev/ai-job-search",
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interview…",
-      "stars": 76359,
+      "stars": 76360,
       "tier": "Popular (500+⭐)",
       "category": "science-education-and-research",
       "security_surface": "Medium",
@@ -889,7 +889,7 @@
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 74264,
+      "stars": 74268,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "Medium",
@@ -902,7 +902,7 @@
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 71854,
+      "stars": 71863,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -946,7 +946,7 @@
       "full_name": "ayghri/i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 66834,
+      "stars": 66835,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -966,7 +966,7 @@
       "full_name": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "stars": 66821,
+      "stars": 66822,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -988,7 +988,7 @@
       "full_name": "upstash/context7",
       "url": "https://github.com/upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "stars": 66537,
+      "stars": 66538,
       "tier": "Popular (500+⭐)",
       "category": "memory-rag-and-knowledge",
       "security_surface": "Medium",
@@ -1006,7 +1006,7 @@
       "full_name": "emilkowalski/skills",
       "url": "https://github.com/emilkowalski/skills",
       "description": "Skills for Designers and Engineers.",
-      "stars": 66214,
+      "stars": 66218,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1131,7 +1131,7 @@
       "full_name": "K-Dense-AI/scientific-agent-skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus…",
-      "stars": 60814,
+      "stars": 60817,
       "tier": "Popular (500+⭐)",
       "category": "science-education-and-research",
       "security_surface": "Medium",
@@ -1153,7 +1153,7 @@
       "full_name": "hesreallyhim/awesome-claude-code",
       "url": "https://github.com/hesreallyhim/awesome-claude-code",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstopp…",
-      "stars": 60190,
+      "stars": 60191,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1195,7 +1195,7 @@
       "full_name": "Yuan1z0825/nature-skills",
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "description": "符合nature论文学术表达和科研绘图的Skill",
-      "stars": 57475,
+      "stars": 57476,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1300,7 +1300,7 @@
       "full_name": "anthropics/claude-plugins-official",
       "url": "https://github.com/anthropics/claude-plugins-official",
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-      "stars": 50066,
+      "stars": 50067,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1378,7 +1378,7 @@
       "full_name": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-      "stars": 47695,
+      "stars": 47696,
       "tier": "Popular (500+⭐)",
       "category": "science-education-and-research",
       "security_surface": "Medium",
@@ -1426,7 +1426,7 @@
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 44510,
+      "stars": 44526,
       "tier": "Popular (500+⭐)",
       "category": "data-databases-and-analytics",
       "security_surface": "High",
@@ -1470,7 +1470,7 @@
       "full_name": "vercel-labs/skills",
       "url": "https://github.com/vercel-labs/skills",
       "description": "The open agent skills tool - npx skills",
-      "stars": 43994,
+      "stars": 43995,
       "tier": "Popular (500+⭐)",
       "category": "systems-rust-and-infra",
       "security_surface": "Medium",
@@ -1483,7 +1483,7 @@
       "full_name": "wshobson/agents",
       "url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapt…",
-      "stars": 43868,
+      "stars": 43869,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1527,7 +1527,7 @@
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
-      "stars": 41947,
+      "stars": 41950,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1675,7 +1675,7 @@
       "full_name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 40169,
+      "stars": 40170,
       "tier": "Popular (500+⭐)",
       "category": "finance-business-and-commerce",
       "security_surface": "Medium",
@@ -1697,7 +1697,7 @@
       "full_name": "ahujasid/mcp-for-blender",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 39589,
+      "stars": 39590,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -1741,7 +1741,7 @@
       "full_name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vuln…",
-      "stars": 39095,
+      "stars": 39098,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -1763,7 +1763,7 @@
       "full_name": "langfuse/langfuse",
       "url": "https://github.com/langfuse/langfuse",
       "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every…",
-      "stars": 38739,
+      "stars": 38740,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "Medium",
@@ -1829,7 +1829,7 @@
       "full_name": "DayuanJiang/next-ai-draw-io",
       "url": "https://github.com/DayuanJiang/next-ai-draw-io",
       "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
-      "stars": 37610,
+      "stars": 37609,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -1873,7 +1873,7 @@
       "full_name": "Leey21/awesome-ai-research-writing",
       "url": "https://github.com/Leey21/awesome-ai-research-writing",
       "description": "Elevate your AI research writing, no more tedious polishing ✨",
-      "stars": 36800,
+      "stars": 36802,
       "tier": "Popular (500+⭐)",
       "category": "science-education-and-research",
       "security_surface": "Low",
@@ -1899,7 +1899,7 @@
       "full_name": "trycua/cua",
       "url": "https://github.com/trycua/cua",
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "stars": 36154,
+      "stars": 36156,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "High",
@@ -1921,7 +1921,7 @@
       "full_name": "vercel-labs/agent-skills",
       "url": "https://github.com/vercel-labs/agent-skills",
       "description": "Vercel's official collection of agent skills",
-      "stars": 36028,
+      "stars": 36029,
       "tier": "Popular (500+⭐)",
       "category": "systems-rust-and-infra",
       "security_surface": "Medium",
@@ -1951,7 +1951,7 @@
       "full_name": "davila7/claude-code-templates",
       "url": "https://github.com/davila7/claude-code-templates",
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-      "stars": 35075,
+      "stars": 35076,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2149,7 +2149,7 @@
       "full_name": "browser-use/video-use",
       "url": "https://github.com/browser-use/video-use",
       "description": "Edit videos with coding agents",
-      "stars": 32461,
+      "stars": 32462,
       "tier": "Popular (500+⭐)",
       "category": "browser-web-and-scraping",
       "security_surface": "Medium",
@@ -2162,7 +2162,7 @@
       "full_name": "alchaincyf/huashu-design",
       "url": "https://github.com/alchaincyf/huashu-design",
       "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design…",
-      "stars": 32441,
+      "stars": 32443,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2184,7 +2184,7 @@
       "full_name": "oraios/serena",
       "url": "https://github.com/oraios/serena",
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
-      "stars": 32310,
+      "stars": 32311,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2246,7 +2246,7 @@
       "full_name": "op7418/guizang-ppt-skill",
       "url": "https://github.com/op7418/guizang-ppt-skill",
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation…",
-      "stars": 31426,
+      "stars": 31427,
       "tier": "Popular (500+⭐)",
       "category": "browser-web-and-scraping",
       "security_surface": "Medium",
@@ -2268,7 +2268,7 @@
       "full_name": "alirezarezvani/claude-skills",
       "url": "https://github.com/alirezarezvani/claude-skills",
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI…",
-      "stars": 31363,
+      "stars": 31364,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2312,7 +2312,7 @@
       "full_name": "guillaumemeyer/watermarks-remover",
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
       "description": "A privacy-first app that strips AI watermarks from content you own.",
-      "stars": 30712,
+      "stars": 30713,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -2334,7 +2334,7 @@
       "full_name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 30661,
+      "stars": 30676,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -2356,7 +2356,7 @@
       "full_name": "lemomo-ai/lemo-opuscar",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Cl…",
-      "stars": 30450,
+      "stars": 30451,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -2391,7 +2391,7 @@
       "full_name": "yamadashy/repomix",
       "url": "https://github.com/yamadashy/repomix",
       "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Langua…",
-      "stars": 29974,
+      "stars": 29975,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -2435,7 +2435,7 @@
       "full_name": "yikart/AiToEarn",
       "url": "https://github.com/yikart/AiToEarn",
       "description": "Let's use AI to Earn!",
-      "stars": 29685,
+      "stars": 29689,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2457,7 +2457,7 @@
       "full_name": "vercel-labs/agent-desktop",
       "url": "https://github.com/vercel-labs/agent-desktop",
       "description": "Computer use CLI for AI agents",
-      "stars": 29177,
+      "stars": 29179,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "High",
@@ -2479,7 +2479,7 @@
       "full_name": "phuryn/pm-skills",
       "url": "https://github.com/phuryn/pm-skills",
       "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
-      "stars": 28812,
+      "stars": 28813,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -2522,7 +2522,7 @@
       "full_name": "citrolabs/ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, wit…",
-      "stars": 28330,
+      "stars": 28331,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "High",
@@ -2559,7 +2559,7 @@
       "full_name": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
       "description": "The open-source CapCut alternative (with MCP).",
-      "stars": 28045,
+      "stars": 28050,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -2603,7 +2603,7 @@
       "full_name": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design,…",
-      "stars": 27590,
+      "stars": 27593,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -2625,7 +2625,7 @@
       "full_name": "xerj-org/xerj",
       "url": "https://github.com/xerj-org/xerj",
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search,…",
-      "stars": 27548,
+      "stars": 27552,
       "tier": "Popular (500+⭐)",
       "category": "memory-rag-and-knowledge",
       "security_surface": "Medium",
@@ -2669,7 +2669,7 @@
       "full_name": "titanwings/distilly",
       "url": "https://github.com/titanwings/distilly",
       "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
-      "stars": 27215,
+      "stars": 27216,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2691,7 +2691,7 @@
       "full_name": "awesome-dsh-plugin/awesome-dsh-plugin",
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
       "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
-      "stars": 26772,
+      "stars": 26773,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -2710,7 +2710,7 @@
       "full_name": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-      "stars": 26480,
+      "stars": 26481,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2770,7 +2770,7 @@
       "full_name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
-      "stars": 25813,
+      "stars": 25814,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -2920,7 +2920,7 @@
       "full_name": "latent-spaces/brag",
       "url": "https://github.com/latent-spaces/brag",
       "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
-      "stars": 24371,
+      "stars": 24372,
       "tier": "Popular (500+⭐)",
       "category": "memory-rag-and-knowledge",
       "security_surface": "Medium",
@@ -2940,7 +2940,7 @@
       "full_name": "KKKKhazix/khazix-skills",
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 / agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "stars": 24060,
+      "stars": 24061,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -3028,7 +3028,7 @@
       "full_name": "img2threejs/img2threejs",
       "url": "https://github.com/img2threejs/img2threejs",
       "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
-      "stars": 23340,
+      "stars": 23342,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -3116,7 +3116,7 @@
       "full_name": "apify/apify-mcp-server",
       "url": "https://github.com/apify/apify-mcp-server",
       "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of…",
-      "stars": 21239,
+      "stars": 21240,
       "tier": "Popular (500+⭐)",
       "category": "browser-web-and-scraping",
       "security_surface": "Medium",
@@ -3178,7 +3178,7 @@
       "full_name": "nexu-io/openmotion",
       "url": "https://github.com/nexu-io/openmotion",
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube…",
-      "stars": 20149,
+      "stars": 20150,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -3200,7 +3200,7 @@
       "full_name": "microsoft/SkillOpt",
       "url": "https://github.com/microsoft/SkillOpt",
       "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates…",
-      "stars": 20033,
+      "stars": 20035,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -3243,7 +3243,7 @@
       "full_name": "JuneYaooo/rea-video",
       "url": "https://github.com/JuneYaooo/rea-video",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是…",
-      "stars": 19742,
+      "stars": 19743,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -3346,7 +3346,7 @@
       "full_name": "MODSetter/SurfSense",
       "url": "https://github.com/MODSetter/SurfSense",
       "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftD…",
-      "stars": 17514,
+      "stars": 17515,
       "tier": "Popular (500+⭐)",
       "category": "productivity-office-and-notes",
       "security_surface": "Medium",
@@ -3368,7 +3368,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, ref…",
-      "stars": 17356,
+      "stars": 17358,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -3390,7 +3390,7 @@
       "full_name": "AgriciDaniel/claude-obsidian",
       "url": "https://github.com/AgriciDaniel/claude-obsidian",
       "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain M…",
-      "stars": 17187,
+      "stars": 17188,
       "tier": "Popular (500+⭐)",
       "category": "productivity-office-and-notes",
       "security_surface": "Medium",
@@ -3406,13 +3406,13 @@
         "claude-plugin",
         "karpathy-llm-wiki"
       ],
-      "updated": "2026-12-13"
+      "updated": "2026-12-17"
     },
     {
       "full_name": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
-      "stars": 17180,
+      "stars": 17183,
       "tier": "Popular (500+⭐)",
       "category": "systems-rust-and-infra",
       "security_surface": "Medium",
@@ -3456,7 +3456,7 @@
       "full_name": "triggerdotdev/trigger.dev",
       "url": "https://github.com/triggerdotdev/trigger.dev",
       "description": "Trigger.dev – build and deploy durable AI agents and workflows",
-      "stars": 16969,
+      "stars": 16970,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "Medium",
@@ -3651,7 +3651,7 @@
       "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more e…",
-      "stars": 16006,
+      "stars": 16008,
       "tier": "Popular (500+⭐)",
       "category": "gaming-iot-and-hardware",
       "security_surface": "Medium",
@@ -3717,7 +3717,7 @@
       "full_name": "yusufkaraaslan/Skill_Seekers",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
       "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
-      "stars": 15521,
+      "stars": 15522,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -3783,7 +3783,7 @@
       "full_name": "0x4m4/hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…",
-      "stars": 14539,
+      "stars": 14541,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -3905,7 +3905,7 @@
         "loki",
         "mcp-server"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
     },
     {
       "full_name": "seleniumbase/SeleniumBase",
@@ -3955,7 +3955,7 @@
       "full_name": "patch-gg/pixelfx",
       "url": "https://github.com/patch-gg/pixelfx",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "stars": 13103,
+      "stars": 13104,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -4021,7 +4021,7 @@
       "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
-      "stars": 12355,
+      "stars": 12357,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -4056,7 +4056,7 @@
       "full_name": "doorlessai/stickman-video-director",
       "url": "https://github.com/doorlessai/stickman-video-director",
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, cap…",
-      "stars": 12244,
+      "stars": 12245,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -4209,7 +4209,7 @@
       "full_name": "miqdadbadjuber/anti-slop",
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-      "stars": 11557,
+      "stars": 11558,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "Medium",
@@ -4363,7 +4363,7 @@
       "full_name": "mutonby/openshorts",
       "url": "https://github.com/mutonby/openshorts",
       "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Doc…",
-      "stars": 10640,
+      "stars": 10641,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -4407,7 +4407,7 @@
       "full_name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 10277,
+      "stars": 10282,
       "tier": "Popular (500+⭐)",
       "category": "general-agent-skills-and-mcp",
       "security_surface": "Medium",
@@ -4473,7 +4473,7 @@
       "full_name": "Ryze-AI-Adgent/marketing-engineering-skills",
       "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
       "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta…",
-      "stars": 9655,
+      "stars": 9656,
       "tier": "Popular (500+⭐)",
       "category": "finance-business-and-commerce",
       "security_surface": "Medium",
@@ -4517,7 +4517,7 @@
       "full_name": "kaankiziltug/logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill",
       "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference…",
-      "stars": 9506,
+      "stars": 9507,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -4561,7 +4561,7 @@
       "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
       "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
       "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8…",
-      "stars": 9386,
+      "stars": 9387,
       "tier": "Popular (500+⭐)",
       "category": "data-databases-and-analytics",
       "security_surface": "Medium",
@@ -4664,7 +4664,7 @@
       "full_name": "qybaihe/bla",
       "url": "https://github.com/qybaihe/bla",
       "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-      "stars": 8948,
+      "stars": 8950,
       "tier": "Popular (500+⭐)",
       "category": "security-and-re",
       "security_surface": "Medium",
@@ -4752,7 +4752,7 @@
       "full_name": "tigerless-labs/autoharness",
       "url": "https://github.com/tigerless-labs/autoharness",
       "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
-      "stars": 8795,
+      "stars": 8796,
       "tier": "Popular (500+⭐)",
       "category": "science-education-and-research",
       "security_surface": "Medium",
@@ -4793,7 +4793,7 @@
       "full_name": "Oldcircle/geo-sleuth",
       "url": "https://github.com/Oldcircle/geo-sleuth",
       "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works w…",
-      "stars": 8690,
+      "stars": 8693,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -4837,7 +4837,7 @@
       "full_name": "JetBrains/thinkrail",
       "url": "https://github.com/JetBrains/thinkrail",
       "description": "ThinkRail is the agentic IDE that gets better every time you use it",
-      "stars": 8622,
+      "stars": 8621,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -4925,7 +4925,7 @@
       "full_name": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "stars": 8366,
+      "stars": 8368,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -5117,7 +5117,7 @@
       "full_name": "gepa-ai/gepa",
       "url": "https://github.com/gepa-ai/gepa",
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
-      "stars": 7877,
+      "stars": 7878,
       "tier": "Popular (500+⭐)",
       "category": "data-databases-and-analytics",
       "security_surface": "Medium",
@@ -5503,7 +5503,7 @@
       "full_name": "agentgateway/agentgateway",
       "url": "https://github.com/agentgateway/agentgateway",
       "description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
-      "stars": 6886,
+      "stars": 6887,
       "tier": "Popular (500+⭐)",
       "category": "systems-rust-and-infra",
       "security_surface": "Medium",
@@ -5872,7 +5872,7 @@
       "full_name": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affe…",
-      "stars": 5848,
+      "stars": 5849,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -6171,7 +6171,7 @@
       "full_name": "3441293738/creatorhub",
       "url": "https://github.com/3441293738/creatorhub",
       "description": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitte…",
-      "stars": 5299,
+      "stars": 5300,
       "tier": "Popular (500+⭐)",
       "category": "media-audio-and-video",
       "security_surface": "Medium",
@@ -6344,10 +6344,32 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "basicmachines-co/basic-memory",
+      "url": "https://github.com/basicmachines-co/basic-memory",
+      "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
+      "stars": 4981,
+      "tier": "Popular (500+⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai",
+        "claude",
+        "knowledge-management",
+        "knowlege-graph",
+        "llm",
+        "local-first",
+        "markdown",
+        "mcp"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "stars": 4945,
+      "stars": 4946,
       "tier": "Popular (500+⭐)",
       "category": "productivity-office-and-notes",
       "security_surface": "Medium",
@@ -6421,6 +6443,19 @@
         "instant-api"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "MarkusPfundstein/mcp-obsidian",
+      "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+      "description": "MCP server that interacts with Obsidian via the Obsidian rest API community plugin",
+      "stars": 4584,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-08-31"
     },
     {
       "full_name": "XinaTian/MROffice",
@@ -6511,10 +6546,32 @@
       "updated": "2025-10-26"
     },
     {
+      "full_name": "tianma-if/edgeever",
+      "url": "https://github.com/tianma-if/edgeever",
+      "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100…",
+      "stars": 4403,
+      "tier": "Popular (500+⭐)",
+      "category": "systems-rust-and-infra",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai-agent",
+        "cloudflare",
+        "cloudflare-workers",
+        "diagrams",
+        "docker",
+        "evernote",
+        "evernote-alternative",
+        "knowledge-base"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "dembrandt/dembrandt",
       "url": "https://github.com/dembrandt/dembrandt",
       "description": "Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.",
-      "stars": 4305,
+      "stars": 4306,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "High",
@@ -6652,6 +6709,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "Ar9av/obsidian-wiki",
+      "url": "https://github.com/Ar9av/obsidian-wiki",
+      "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki / Memory System for Agents",
+      "stars": 4017,
+      "tier": "Popular (500+⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "brain",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "karpathy",
+        "knowledge-base"
+      ],
+      "updated": "2026-12-14"
+    },
+    {
       "full_name": "yuruotong1/autoMate",
       "url": "https://github.com/yuruotong1/autoMate",
       "description": "Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make comput…",
@@ -6716,6 +6795,28 @@
         "claude-code"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "gnekt/My-Brain-Is-Full-Crew",
+      "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
+      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, emai…",
+      "stars": 3974,
+      "tier": "Popular (500+⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Shell",
+      "license": "Custom",
+      "topics": [
+        "adhd",
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "brain-dump",
+        "claude-code",
+        "codex-cli",
+        "knowledge-management"
+      ],
+      "updated": "2026-12-09"
     },
     {
       "full_name": "yilewang/llm-for-zotero",
@@ -6921,6 +7022,19 @@
         "paper-search"
       ],
       "updated": "2026-10-02"
+    },
+    {
+      "full_name": "coddingtonbear/obsidian-local-rest-api",
+      "url": "https://github.com/coddingtonbear/obsidian-local-rest-api",
+      "description": "A secure REST API and Model Context Protocol (MCP) server for your vault.",
+      "stars": 3300,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-11-27"
     },
     {
       "full_name": "poco-ai/Agentero",
@@ -7180,7 +7294,7 @@
       "full_name": "QwinkleTee/fastsh",
       "url": "https://github.com/QwinkleTee/fastsh",
       "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "stars": 2549,
+      "stars": 2551,
       "tier": "Popular (500+⭐)",
       "category": "systems-rust-and-infra",
       "security_surface": "Medium",
@@ -7237,7 +7351,7 @@
       "full_name": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 2511,
+      "stars": 2512,
       "tier": "Popular (500+⭐)",
       "category": "systems-rust-and-infra",
       "security_surface": "Medium",
@@ -7364,6 +7478,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "atomicstrata/llm-wiki-compiler",
+      "url": "https://github.com/atomicstrata/llm-wiki-compiler",
+      "description": "The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern.",
+      "stars": 2332,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "cli",
+        "compiler",
+        "context-engineering",
+        "karpathy",
+        "knowledge-base",
+        "knowledge-compilation"
+      ],
+      "updated": "2026-12-15"
+    },
+    {
       "full_name": "containers/kubernetes-mcp-server",
       "url": "https://github.com/containers/kubernetes-mcp-server",
       "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
@@ -7455,7 +7591,7 @@
       "full_name": "vriteio/andesine",
       "url": "https://github.com/vriteio/andesine",
       "description": "Versatile content workspace - knowledge base, headless CMS, and documentation platform in one. Self-host or use in the cloud.",
-      "stars": 2164,
+      "stars": 2165,
       "tier": "Popular (500+⭐)",
       "category": "productivity-office-and-notes",
       "security_surface": "Medium",
@@ -7628,6 +7764,21 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "forloopcodes/contextplus",
+      "url": "https://github.com/forloopcodes/contextplus",
+      "description": "Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining RAG, Tree-sitter AST…",
+      "stars": 1987,
+      "tier": "Popular (500+⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "mcp-server"
+      ],
+      "updated": "2026-07-13"
+    },
+    {
       "full_name": "showlab/computer_use_ootb",
       "url": "https://github.com/showlab/computer_use_ootb",
       "description": "Out-of-the-box (OOTB) GUI Agent for Windows and macOS",
@@ -7786,7 +7937,7 @@
       "full_name": "Zen-Labs-Corp/hatamoto",
       "url": "https://github.com/Zen-Labs-Corp/hatamoto",
       "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
-      "stars": 1848,
+      "stars": 1853,
       "tier": "Popular (500+⭐)",
       "category": "data-databases-and-analytics",
       "security_surface": "Medium",
@@ -7848,6 +7999,41 @@
       "updated": "2026-10-08"
     },
     {
+      "full_name": "dineug/erd-editor",
+      "url": "https://github.com/dineug/erd-editor",
+      "description": "Design database schemas as ERDs in your browser, VS Code, JetBrains IDEs or Obsidian. Import SQL, DBML and GraphQL, export DDL and code, and let coding agents…",
+      "stars": 1768,
+      "tier": "Popular (500+⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "code-generation",
+        "data-modeling",
+        "database",
+        "database-design",
+        "database-schema",
+        "dbml",
+        "ddl",
+        "diagram"
+      ],
+      "updated": "2026-12-11"
+    },
+    {
+      "full_name": "bitbonsai/mcpvault",
+      "url": "https://github.com/bitbonsai/mcpvault",
+      "description": "A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access",
+      "stars": 1765,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-14"
+    },
+    {
       "full_name": "awdr74100/figwright",
       "url": "https://github.com/awdr74100/figwright",
       "description": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP cl…",
@@ -7868,6 +8054,28 @@
         "figma-mcp"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "undefined-ui/second-brain-os",
+      "url": "https://github.com/undefined-ui/second-brain-os",
+      "description": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.",
+      "stars": 1704,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-engineering",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "knowledge-graph",
+        "knowledge-management"
+      ],
+      "updated": "2026-11-03"
     },
     {
       "full_name": "xixihhhh/clipforge",
@@ -7933,7 +8141,7 @@
         "mouse-gestures",
         "ocr"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
     },
     {
       "full_name": "mediar-ai/terminator",
@@ -8302,6 +8510,28 @@
         "llm"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "chubbyguan/chubbyskills",
+      "url": "https://github.com/chubbyguan/chubbyskills",
+      "description": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your…",
+      "stars": 1384,
+      "tier": "Popular (500+⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bilibili",
+        "chinese",
+        "claude-code",
+        "douyin",
+        "knowledge-base",
+        "mcp"
+      ],
+      "updated": "2026-10-14"
     },
     {
       "full_name": "chen0416ccc-cpu/codex-windows-fast-patch-skill",
@@ -8896,7 +9126,7 @@
       "full_name": "pibotspace/PiBot",
       "url": "https://github.com/pibotspace/PiBot",
       "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Gro…",
-      "stars": 1006,
+      "stars": 1007,
       "tier": "Popular (500+⭐)",
       "category": "computer-use-and-desktop",
       "security_surface": "High",
@@ -9006,7 +9236,7 @@
       "full_name": "anomalyco/baku",
       "url": "https://github.com/anomalyco/baku",
       "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-      "stars": 970,
+      "stars": 971,
       "tier": "Popular (500+⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -9542,7 +9772,7 @@
       "full_name": "AFK-surf/Comma",
       "url": "https://github.com/AFK-surf/Comma",
       "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude…",
-      "stars": 842,
+      "stars": 843,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "High",
@@ -9779,7 +10009,7 @@
       "full_name": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents…",
-      "stars": 775,
+      "stars": 782,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -9814,6 +10044,41 @@
         "memory"
       ],
       "updated": "2026-11-28"
+    },
+    {
+      "full_name": "jaredrhod/ai-memory-vault",
+      "url": "https://github.com/jaredrhod/ai-memory-vault",
+      "description": "Give your AI a real, persistent memory. The open-source system plus templates that turn an Obsidian vault into your AI's working memory. No vector database, ju…",
+      "stars": 770,
+      "tier": "Popular (500+⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Low",
+      "language": "Markdown",
+      "license": "CC-BY-SA-4.0",
+      "topics": [
+        "agent-memory",
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-skills"
+      ],
+      "updated": "2026-08-31"
+    },
+    {
+      "full_name": "StevenStavrakis/obsidian-mcp",
+      "url": "https://github.com/StevenStavrakis/obsidian-mcp",
+      "description": "A simple MCP server for Obsidian",
+      "stars": 756,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-10-08"
     },
     {
       "full_name": "LunarWerxs/SageThumbs-2k",
@@ -9880,6 +10145,28 @@
         "llm"
       ],
       "updated": "2026-12-09"
+    },
+    {
+      "full_name": "cyanheads/obsidian-mcp-server",
+      "url": "https://github.com/cyanheads/obsidian-mcp-server",
+      "description": "Read, write, search, and surgically edit Obsidian vault notes, tags, and frontmatter via MCP. STDIO or Streamable HTTP.",
+      "stars": 734,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "bun",
+        "cyanheads",
+        "knowledge-base",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "full_name": "William-Lu-stack/Flawless",
@@ -10225,6 +10512,47 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "itechmeat/open-second-brain",
+      "url": "https://github.com/itechmeat/open-second-brain",
+      "description": "Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections into confirmed rules, while agents search pa…",
+      "stars": 656,
+      "tier": "Popular (500+⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bun",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "grok"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "infiolab/infio-copilot",
+      "url": "https://github.com/infiolab/infio-copilot",
+      "description": "A Cursor-inspired AI assistant for Obsidian that offers smart autocomplete and interactive chat with your selected notes",
+      "stars": 655,
+      "tier": "Popular (500+⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent",
+        "autocomplete",
+        "cursor",
+        "mcp",
+        "obsidian"
+      ],
+      "updated": "2025-09-26"
+    },
+    {
       "full_name": "decionis/agent-safe-pipeline",
       "url": "https://github.com/decionis/agent-safe-pipeline",
       "description": "Open-source gateway that puts authorization in front of every action your AI agents, workflows and pipelines take, before it commits: payments, trades, price c…",
@@ -10258,6 +10586,50 @@
       "license": "Apache-2.0",
       "topics": [],
       "updated": "2026-10-26"
+    },
+    {
+      "full_name": "Karovia/fullstack-ai-agent-roadmap",
+      "url": "https://github.com/Karovia/fullstack-ai-agent-roadmap",
+      "description": "🎯 从零基础到 AI Agent 全栈工程师 · 110 个详细教程 · 58 万字 · 400+ GitHub 项目精选 · Obsidian 友好 · 中文",
+      "stars": 645,
+      "tier": "Popular (500+⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Markdown",
+      "license": "None",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "chinese",
+        "claude",
+        "fastapi",
+        "fullstack",
+        "javascript",
+        "langgraph"
+      ],
+      "updated": "2026-09-07"
+    },
+    {
+      "full_name": "zosmaai/pi-llm-wiki",
+      "url": "https://github.com/zosmaai/pi-llm-wiki",
+      "description": "Self-maintaining, Obsidian-compatible knowledge base for pi — turn raw sources into an interlinked wiki that compounds. Native Open Knowledge Format (OKF) v0.2.",
+      "stars": 644,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-memory",
+        "interoperability",
+        "karpathy",
+        "knowledge-base",
+        "knowledge-management",
+        "llm-wiki",
+        "markdown",
+        "mcp"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "sandbaseai/sandbase-harness",
@@ -10381,6 +10753,28 @@
         "unity3d"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "benmaster82/Kwipu",
+      "url": "https://github.com/benmaster82/Kwipu",
+      "description": "Ask questions across your Markdown notes using a fully local Graph RAG engine. Built for Obsidian vaults, works with any folder of Markdown files. Extracts ent…",
+      "stars": 616,
+      "tier": "Popular (500+⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "High",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "claude-code",
+        "embeddings",
+        "graph-rag",
+        "knowledge-graph",
+        "llama-index",
+        "llm",
+        "markdown",
+        "mcp"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "full_name": "owl234/ARL-Next",
@@ -10533,6 +10927,28 @@
         "game-development"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "stevesolun/ctx",
+      "url": "https://github.com/stevesolun/ctx",
+      "description": "CTX Fit finds the cheapest AI coding setup that reliably works on your repository, then applies the winner as a reviewable change.",
+      "stars": 595,
+      "tier": "Popular (500+⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "claude",
+        "claude-code",
+        "context-management",
+        "developer-tools"
+      ],
+      "updated": "2026-10-14"
     },
     {
       "full_name": "ranpox/awesome-computer-use",
@@ -11051,7 +11467,7 @@
       "full_name": "RooAGI/Membrick",
       "url": "https://github.com/RooAGI/Membrick",
       "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
-      "stars": 523,
+      "stars": 527,
       "tier": "Popular (500+⭐)",
       "category": "coding-and-devtools",
       "security_surface": "Medium",
@@ -11519,6 +11935,28 @@
       "updated": "2026-12-09"
     },
     {
+      "full_name": "aicodedecode/awesome-muse-skills",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills",
+      "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and free to use. You can use for any agents.",
+      "stars": 494,
+      "tier": "Rising (100–499⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-agents-automation",
+        "ai-skills",
+        "awesome",
+        "awesome-list",
+        "chatgpt",
+        "claude-skills"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
       "full_name": "guilhermeborgesbastos/live-resume",
       "url": "https://github.com/guilhermeborgesbastos/live-resume",
       "description": "简历模版 Create a professional website & resume that highlights your skills and experience, with a built-in AI assistant that lets visitors ask questions about you…",
@@ -11585,28 +12023,6 @@
       "updated": "2026-11-11"
     },
     {
-      "full_name": "aicodedecode/awesome-muse-skills",
-      "url": "https://github.com/aicodedecode/awesome-muse-skills",
-      "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and free to use. You can use for any agents.",
-      "stars": 493,
-      "tier": "Rising (100–499⭐)",
-      "category": "media-audio-and-video",
-      "security_surface": "Medium",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-agents-automation",
-        "ai-skills",
-        "awesome",
-        "awesome-list",
-        "chatgpt",
-        "claude-skills"
-      ],
-      "updated": "2026-12-05"
-    },
-    {
       "full_name": "baryhuang/mcp-remote-macos-use",
       "url": "https://github.com/baryhuang/mcp-remote-macos-use",
       "description": "The only general AI agent that does NOT requires extra API key, giving you full control on your local and remote MacOs from Claude Desktop App",
@@ -11625,6 +12041,28 @@
         "mcp-server"
       ],
       "updated": "2025-06-10"
+    },
+    {
+      "full_name": "hridaya423/phonedriver",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
+      "stars": 493,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "topics": [
+        "adb",
+        "agentic-ai",
+        "ai-agents",
+        "android",
+        "android-emulator",
+        "claude-code",
+        "codex",
+        "computer-use"
+      ],
+      "updated": "2026-12-14"
     },
     {
       "full_name": "HyunSeob/droidpod",
@@ -11695,28 +12133,6 @@
       "license": "GPL-3.0",
       "topics": [],
       "updated": "2026-10-21"
-    },
-    {
-      "full_name": "hridaya423/phonedriver",
-      "url": "https://github.com/hridaya423/phonedriver",
-      "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
-      "stars": 492,
-      "tier": "Rising (100–499⭐)",
-      "category": "coding-and-devtools",
-      "security_surface": "High",
-      "language": "Rust",
-      "license": "AGPL-3.0",
-      "topics": [
-        "adb",
-        "agentic-ai",
-        "ai-agents",
-        "android",
-        "android-emulator",
-        "claude-code",
-        "codex",
-        "computer-use"
-      ],
-      "updated": "2026-12-14"
     },
     {
       "full_name": "Kianzzz/xilo-opus-video",
@@ -11898,6 +12314,28 @@
       "updated": "2026-12-10"
     },
     {
+      "full_name": "jpzk/opensidian",
+      "url": "https://github.com/jpzk/opensidian",
+      "description": "A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins",
+      "stars": 490,
+      "tier": "Rising (100–499⭐)",
+      "category": "design-creative",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "topics": [
+        "ai",
+        "flatpak",
+        "knowledge-graph",
+        "knowledgebase",
+        "mcp",
+        "mcp-server",
+        "obsidian",
+        "obsidian-md"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "louisfb01/start-ai-engineering",
       "url": "https://github.com/louisfb01/start-ai-engineering",
       "description": "A complete guide to start and improve in AI engineering in 2026 without ANY background in the field and stay up-to-date with the latest news and state-of-the-a…",
@@ -11968,28 +12406,6 @@
       "updated": "2026-10-12"
     },
     {
-      "full_name": "jpzk/opensidian",
-      "url": "https://github.com/jpzk/opensidian",
-      "description": "A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins",
-      "stars": 489,
-      "tier": "Rising (100–499⭐)",
-      "category": "design-creative",
-      "security_surface": "Medium",
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "topics": [
-        "ai",
-        "flatpak",
-        "knowledge-graph",
-        "knowledgebase",
-        "mcp",
-        "mcp-server",
-        "obsidian",
-        "obsidian-md"
-      ],
-      "updated": "2026-12-17"
-    },
-    {
       "full_name": "tangcent/easy-yapi",
       "url": "https://github.com/tangcent/easy-yapi",
       "description": "IntelliJ plugin that generates API docs from Java/Kotlin projects and syncs them directly to YApi, with built-in request testing and multi-channel export.",
@@ -12039,6 +12455,28 @@
       "license": "None",
       "topics": [],
       "updated": "2026-04-29"
+    },
+    {
+      "full_name": "cclank/lanshu-awesome-ai-video-kit",
+      "url": "https://github.com/cclank/lanshu-awesome-ai-video-kit",
+      "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论",
+      "stars": 487,
+      "tier": "Rising (100–499⭐)",
+      "category": "browser-web-and-scraping",
+      "security_surface": "Medium",
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [
+        "ai-video",
+        "awesome",
+        "awesome-list",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cogvideox",
+        "higgsfield"
+      ],
+      "updated": "2026-10-07"
     },
     {
       "full_name": "ethpandaops/ethereum-package",
@@ -12131,28 +12569,6 @@
       "license": "MIT",
       "topics": [],
       "updated": "2026-11-29"
-    },
-    {
-      "full_name": "cclank/lanshu-awesome-ai-video-kit",
-      "url": "https://github.com/cclank/lanshu-awesome-ai-video-kit",
-      "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论",
-      "stars": 486,
-      "tier": "Rising (100–499⭐)",
-      "category": "browser-web-and-scraping",
-      "security_surface": "Medium",
-      "language": "HTML",
-      "license": "MIT",
-      "topics": [
-        "ai-video",
-        "awesome",
-        "awesome-list",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cogvideox",
-        "higgsfield"
-      ],
-      "updated": "2026-10-07"
     },
     {
       "full_name": "Codename-11/hermes-relay",
@@ -12852,6 +13268,28 @@
       "updated": "2026-06-08"
     },
     {
+      "full_name": "JuneYaooo/capsule-cinema",
+      "url": "https://github.com/JuneYaooo/capsule-cinema",
+      "description": "把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos.",
+      "stars": 479,
+      "tier": "Rising (100–499⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "ai-video-editor",
+        "claude-opus",
+        "claude-video-alternative",
+        "coding-agent",
+        "glm",
+        "rea-video"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "kagent-dev/kmcp",
       "url": "https://github.com/kagent-dev/kmcp",
       "description": "CLI tool and Kubernetes Controller for building, testing and deploying MCP servers",
@@ -12911,28 +13349,6 @@
         "mcp-server"
       ],
       "updated": "2026-12-09"
-    },
-    {
-      "full_name": "JuneYaooo/capsule-cinema",
-      "url": "https://github.com/JuneYaooo/capsule-cinema",
-      "description": "把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos.",
-      "stars": 478,
-      "tier": "Rising (100–499⭐)",
-      "category": "media-audio-and-video",
-      "security_surface": "Medium",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-skills",
-        "ai-video",
-        "ai-video-editor",
-        "claude-opus",
-        "claude-video-alternative",
-        "coding-agent",
-        "glm",
-        "rea-video"
-      ],
-      "updated": "2026-12-17"
     },
     {
       "full_name": "timhengc/mai-shen-zai-ci",
@@ -13402,6 +13818,28 @@
         "strategy"
       ],
       "updated": "2026-06-01"
+    },
+    {
+      "full_name": "aaronsb/obsidian-mcp-plugin",
+      "url": "https://github.com/aaronsb/obsidian-mcp-plugin",
+      "description": "High-performance Model Context Protocol (MCP) server for Obsidian that provides AI tools with direct vault access through semantic operations and HTTP transpor…",
+      "stars": 471,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "claude",
+        "knowledge-graph",
+        "mcp",
+        "model-context-protocol",
+        "obsidian",
+        "obsidian-plugin",
+        "semantic-search"
+      ],
+      "updated": "2026-12-10"
     },
     {
       "full_name": "CK42BB/vox-explainer-skill",
@@ -14761,6 +15199,26 @@
       "updated": "2026-08-25"
     },
     {
+      "full_name": "Jakeschincariol/seed-skill",
+      "url": "https://github.com/Jakeschincariol/seed-skill",
+      "description": "11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your…",
+      "stars": 443,
+      "tier": "Rising (100–499⭐)",
+      "category": "science-education-and-research",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "claude",
+        "claude-skills",
+        "fundraising",
+        "pitch-deck",
+        "startups",
+        "venture-capital"
+      ],
+      "updated": "2026-11-01"
+    },
+    {
       "full_name": "mondaycom/mcp",
       "url": "https://github.com/mondaycom/mcp",
       "description": "Enable AI agents to work reliably - giving them secure access to structured data, tools to take action, and the context needed to make smart decisions.",
@@ -14778,26 +15236,6 @@
         "monday"
       ],
       "updated": "2026-12-15"
-    },
-    {
-      "full_name": "Jakeschincariol/seed-skill",
-      "url": "https://github.com/Jakeschincariol/seed-skill",
-      "description": "11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your…",
-      "stars": 442,
-      "tier": "Rising (100–499⭐)",
-      "category": "science-education-and-research",
-      "security_surface": "Medium",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "claude",
-        "claude-skills",
-        "fundraising",
-        "pitch-deck",
-        "startups",
-        "venture-capital"
-      ],
-      "updated": "2026-11-01"
     },
     {
       "full_name": "wp-a/nature-academic-search",
@@ -14926,6 +15364,28 @@
       "updated": "2025-09-26"
     },
     {
+      "full_name": "yoli-mi/good-learning",
+      "url": "https://github.com/yoli-mi/good-learning",
+      "description": "Agent skill for structured study plans, daily lessons, mistake review, and LaTeX PDFs",
+      "stars": 439,
+      "tier": "Rising (100–499⭐)",
+      "category": "science-education-and-research",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "education",
+        "exam-prep",
+        "latex",
+        "latex-pdf",
+        "learning",
+        "mind-map"
+      ],
+      "updated": "2026-09-24"
+    },
+    {
       "full_name": "d2r-mobile/d2r-mobile",
       "url": "https://github.com/d2r-mobile/d2r-mobile",
       "description": "Diablo II: Resurrected on iPhone, iPad, Apple silicon Mac, Android and HarmonyOS. Offline play with touch or a controller. One-tap Runewords, 100-level Greater…",
@@ -15008,26 +15468,26 @@
       "updated": "2025-06-02"
     },
     {
-      "full_name": "yoli-mi/good-learning",
-      "url": "https://github.com/yoli-mi/good-learning",
-      "description": "Agent skill for structured study plans, daily lessons, mistake review, and LaTeX PDFs",
-      "stars": 438,
+      "full_name": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "stars": 437,
       "tier": "Rising (100–499⭐)",
-      "category": "science-education-and-research",
+      "category": "data-databases-and-analytics",
       "security_surface": "Medium",
-      "language": "Python",
-      "license": "MIT",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
       "topics": [
-        "agent-skills",
-        "ai-agent",
-        "education",
-        "exam-prep",
-        "latex",
-        "latex-pdf",
-        "learning",
-        "mind-map"
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base"
       ],
-      "updated": "2026-09-24"
+      "updated": "2026-12-17"
     },
     {
       "full_name": "nexmoe/DayBee",
@@ -15147,28 +15607,6 @@
         "presentation"
       ],
       "updated": "2026-12-13"
-    },
-    {
-      "full_name": "mirabase/mirabase",
-      "url": "https://github.com/mirabase/mirabase",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "stars": 436,
-      "tier": "Rising (100–499⭐)",
-      "category": "data-databases-and-analytics",
-      "security_surface": "Medium",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-memory",
-        "agentic-ai",
-        "ai-agents",
-        "ai-memory",
-        "claude-code",
-        "context-engineering",
-        "filesystem",
-        "knowledge-base"
-      ],
-      "updated": "2026-12-17"
     },
     {
       "full_name": "saurabhkumar8112/cyclomatic-complexity-skill",
@@ -16350,7 +16788,7 @@
         "cursor",
         "design-systems"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
     },
     {
       "full_name": "bevibing/socrates-skill",
@@ -16447,6 +16885,26 @@
         "browser-game",
         "claude-code",
         "claude-code-skills"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "full_name": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "stars": 413,
+      "tier": "Rising (100–499⭐)",
+      "category": "design-creative",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking",
+        "claude-code",
+        "python"
       ],
       "updated": "2026-12-16"
     },
@@ -16744,26 +17202,6 @@
       "updated": "2026-12-02"
     },
     {
-      "full_name": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 408,
-      "tier": "Rising (100–499⭐)",
-      "category": "design-creative",
-      "security_surface": "Medium",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "3d-reconstruction",
-        "agent-skills",
-        "blender",
-        "camera-tracking",
-        "claude-code",
-        "python"
-      ],
-      "updated": "2026-12-16"
-    },
-    {
       "full_name": "baidu-netdisk/bdpan-storage",
       "url": "https://github.com/baidu-netdisk/bdpan-storage",
       "description": "Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer, share, search files via natural language. Works with Claude Code, Cursor, Codex, Gemini CLI,…",
@@ -16869,6 +17307,28 @@
         "tailscale"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "full_name": "Pratiyush/llm-wiki",
+      "url": "https://github.com/Pratiyush/llm-wiki",
+      "description": "LLM-powered knowledge base from your Claude Code, Codex CLI, Copilot, Cursor & Gemini sessions. Karpathy's LLM Wiki pattern — implemented and shipped.",
+      "stars": 405,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "claude-code",
+        "cli",
+        "codex-cli",
+        "copilot",
+        "cursor",
+        "developer-tools",
+        "gemini-cli"
+      ],
+      "updated": "2026-06-18"
     },
     {
       "full_name": "lasso-security/mcp-gateway",
@@ -17320,6 +17780,28 @@
       "updated": "2026-12-16"
     },
     {
+      "full_name": "bnlqn/overlook",
+      "url": "https://github.com/bnlqn/overlook",
+      "description": "Your whole homelab on one page, laid out for you.",
+      "stars": 397,
+      "tier": "Rising (100–499⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "dashboard",
+        "go",
+        "homelab",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "proxmox",
+        "self-hosted"
+      ],
+      "updated": "2026-12-13"
+    },
+    {
       "full_name": "ergrelet/windiff",
       "url": "https://github.com/ergrelet/windiff",
       "description": "Tool that allows comparing symbol, type and syscall information of Microsoft Windows binaries across different versions of the OS, using a Web UI and/or LLMs.",
@@ -17419,28 +17901,6 @@
         "mcp"
       ],
       "updated": "2026-11-01"
-    },
-    {
-      "full_name": "bnlqn/overlook",
-      "url": "https://github.com/bnlqn/overlook",
-      "description": "Your whole homelab on one page, laid out for you.",
-      "stars": 396,
-      "tier": "Rising (100–499⭐)",
-      "category": "general-agent-skills-and-mcp",
-      "security_surface": "Medium",
-      "language": "Go",
-      "license": "MIT",
-      "topics": [
-        "dashboard",
-        "go",
-        "homelab",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "proxmox",
-        "self-hosted"
-      ],
-      "updated": "2026-12-13"
     },
     {
       "full_name": "aerovato/container",
@@ -18096,6 +18556,19 @@
       "updated": "2026-12-14"
     },
     {
+      "full_name": "iansinnott/obsidian-claude-code-mcp",
+      "url": "https://github.com/iansinnott/obsidian-claude-code-mcp",
+      "description": "Connect Claude Code and other AI tools to your Obsidian notes using Model Context Protocol (MCP)",
+      "stars": 368,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "0BSD",
+      "topics": [],
+      "updated": "2025-06-27"
+    },
+    {
       "full_name": "loonghao/photoshop-python-api-mcp-server",
       "url": "https://github.com/loonghao/photoshop-python-api-mcp-server",
       "description": "A Model Context Protocol (MCP) server that interfaces with Adobe Photoshop's Python API. Enables LLMs to execute image editing operations, automate workflows,…",
@@ -18490,7 +18963,7 @@
       "full_name": "daugf2527/maiyulao-cad",
       "url": "https://github.com/daugf2527/maiyulao-cad",
       "description": "Draw, edit, inspect and measure DWG/DXF / 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA requi…",
-      "stars": 346,
+      "stars": 347,
       "tier": "Rising (100–499⭐)",
       "category": "design-creative",
       "security_surface": "Medium",
@@ -18908,6 +19381,28 @@
       "updated": "2026-11-29"
     },
     {
+      "full_name": "lynote-ai/ai-tutor",
+      "url": "https://github.com/lynote-ai/ai-tutor",
+      "description": "A study agent that asks before it acts. An Agent Skill whose permissions are a table, and a benchmark of what 19 models do when a student asks them to move an…",
+      "stars": 335,
+      "tier": "Rising (100–499⭐)",
+      "category": "science-education-and-research",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-safety",
+        "agent-skills",
+        "ai-agents",
+        "ai-notes",
+        "ai-tutor",
+        "benchmark",
+        "claude-code",
+        "claude-skills"
+      ],
+      "updated": "2026-12-14"
+    },
+    {
       "full_name": "Mindrally/skills",
       "url": "https://github.com/Mindrally/skills",
       "description": "265+ Claude Code skills for every major framework and language. Install with: npx skills add Mindrally/skills",
@@ -18950,28 +19445,6 @@
         "code-search"
       ],
       "updated": "2026-12-17"
-    },
-    {
-      "full_name": "lynote-ai/ai-tutor",
-      "url": "https://github.com/lynote-ai/ai-tutor",
-      "description": "A study agent that asks before it acts. An Agent Skill whose permissions are a table, and a benchmark of what 19 models do when a student asks them to move an…",
-      "stars": 334,
-      "tier": "Rising (100–499⭐)",
-      "category": "science-education-and-research",
-      "security_surface": "Medium",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "agent-safety",
-        "agent-skills",
-        "ai-agents",
-        "ai-notes",
-        "ai-tutor",
-        "benchmark",
-        "claude-code",
-        "claude-skills"
-      ],
-      "updated": "2026-12-14"
     },
     {
       "full_name": "AaravKashyap12/advise-project-approach",
@@ -19169,6 +19642,28 @@
         "claude",
         "code-sandbox",
         "cursor"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "smixs/iva-agent",
+      "url": "https://github.com/smixs/iva-agent",
+      "description": "AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.",
+      "stars": 324,
+      "tier": "Rising (100–499⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "ai-assistant",
+        "knowledge-graph",
+        "llm",
+        "local-first",
+        "long-term-memory",
+        "mcp"
       ],
       "updated": "2026-12-17"
     },
@@ -19403,6 +19898,19 @@
         "coding-interviews"
       ],
       "updated": "2026-10-02"
+    },
+    {
+      "full_name": "newtype-01/obsidian-mcp",
+      "url": "https://github.com/newtype-01/obsidian-mcp",
+      "description": "Obsidian MCP (Model Context Protocol) Server",
+      "stars": 309,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2025-08-04"
     },
     {
       "full_name": "Prompthon-IO/agent-systems-handbook",
@@ -20121,6 +20629,28 @@
       "updated": "2026-12-01"
     },
     {
+      "full_name": "miuuyy/Clew",
+      "url": "https://github.com/miuuyy/Clew",
+      "description": "AI learning harness with interactive maps of topics and prerequisites. Available as a ChatGPT plugin and an open-source desktop app.",
+      "stars": 281,
+      "tier": "Rising (100–499⭐)",
+      "category": "science-education-and-research",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "chatgpt-plugin",
+        "education",
+        "knowledge-graph",
+        "learning",
+        "learning-harness",
+        "learning-path"
+      ],
+      "updated": "2026-11-19"
+    },
+    {
       "full_name": "HaD0Yun/Doyunha-Gopeak",
       "url": "https://github.com/HaD0Yun/Doyunha-Gopeak",
       "description": "GoPeak — The most comprehensive MCP server for Godot Engine. 95+ tools: scene management, GDScript LSP, DAP debugger, screenshot capture, input injection, Clas…",
@@ -20163,6 +20693,28 @@
         "python"
       ],
       "updated": "2026-10-18"
+    },
+    {
+      "full_name": "Cursivez/journalit",
+      "url": "https://github.com/Cursivez/journalit",
+      "description": "Free Obsidian trading journal with analytics, reviews, prop firm tracking and rule-based trading workflows. Trades are Markdown notes. Pro adds broker sync and…",
+      "stars": 278,
+      "tier": "Rising (100–499⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "Custom",
+      "topics": [
+        "broker-integration",
+        "csv-importer",
+        "funded-account-tracker",
+        "funded-trader",
+        "ibkr",
+        "mcp",
+        "mt4",
+        "mt5"
+      ],
+      "updated": "2026-12-04"
     },
     {
       "full_name": "elithril/blender-kiln",
@@ -20905,6 +21457,28 @@
       "updated": "2026-11-04"
     },
     {
+      "full_name": "HisMax/awesome-openclaw-ob",
+      "url": "https://github.com/HisMax/awesome-openclaw-ob",
+      "description": "OpenClaw 深度研究 Obsidian 知识库 / 351 篇笔记 · 3250+ 双链 · 100 张配图 · 9 大主题 / AI Agent 最全中文知识图谱",
+      "stars": 226,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "None",
+      "topics": [
+        "ai-agent",
+        "awesome-list",
+        "chinese",
+        "claude",
+        "deep-research",
+        "knowledge-base",
+        "mcp",
+        "obsidian"
+      ],
+      "updated": "2026-06-06"
+    },
+    {
       "full_name": "bracesproul/gen-ui-computer-use",
       "url": "https://github.com/bracesproul/gen-ui-computer-use",
       "description": "A Generative UI app for interacting with Computer Use Agents",
@@ -21008,6 +21582,28 @@
         "tauri"
       ],
       "updated": "2026-12-14"
+    },
+    {
+      "full_name": "XY-code1/Nexora",
+      "url": "https://github.com/XY-code1/Nexora",
+      "description": "Local-first, model-agnostic personal AI profile framework",
+      "stars": 224,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-memory",
+        "human-in-the-loop",
+        "local-first",
+        "markdown",
+        "mcp",
+        "obsidian",
+        "personal-ai",
+        "privacy"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "harumiWeb/exstruct",
@@ -21708,6 +22304,19 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "jimprosser/obsidian-web-mcp",
+      "url": "https://github.com/jimprosser/obsidian-web-mcp",
+      "description": "Secure remote MCP server for Obsidian vaults -- access your notes from Claude, your phone, or any MCP client, anywhere. OAuth 2.0 auth, Cloudflare Tunnel, atom…",
+      "stars": 193,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-11-16"
+    },
+    {
       "full_name": "mr-tbot/mesh-api",
       "url": "https://github.com/mr-tbot/mesh-api",
       "description": "MESH-API — Off-Grid AI & API Router & with MCP server & over 30 API extensions for Meshtastic & MeshCore - Seamlessly connect LM Studio, Ollama, AI Providers ,…",
@@ -21881,6 +22490,28 @@
         "image-to-video"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "willynikes2/knowledge-base-server",
+      "url": "https://github.com/willynikes2/knowledge-base-server",
+      "description": "Make every AI agent you use smarter. Persistent memory with SQLite FTS5, MCP server, Obsidian sync, and self-learning intelligence pipeline.",
+      "stars": 191,
+      "tier": "Rising (100–499⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "knowledge-base",
+        "llm",
+        "mcp",
+        "memory",
+        "multi-agent",
+        "obsidian"
+      ],
+      "updated": "2026-12-06"
     },
     {
       "full_name": "ihuzaifashoukat/x-use",
@@ -22314,6 +22945,28 @@
       "updated": "2026-11-22"
     },
     {
+      "full_name": "devwhodevs/engraph",
+      "url": "https://github.com/devwhodevs/engraph",
+      "description": "Local knowledge graph for AI agents. Hybrid search + MCP server for Obsidian vaults.",
+      "stars": 175,
+      "tier": "Rising (100–499⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "knowledge-graph",
+        "local-first",
+        "mcp",
+        "obsidian",
+        "rag",
+        "rust",
+        "semantic-search"
+      ],
+      "updated": "2026-05-27"
+    },
+    {
       "full_name": "sv-grid/sv-grid",
       "url": "https://github.com/sv-grid/sv-grid",
       "description": "Native Svelte 5 data grid. Headless-first engine + drop-in render component. Row + column virtualization (1M rows), Excel-style filters, inline editing, groupi…",
@@ -22467,6 +23120,28 @@
       "updated": "2026-11-10"
     },
     {
+      "full_name": "entanglr/zettelkasten-mcp",
+      "url": "https://github.com/entanglr/zettelkasten-mcp",
+      "description": "A Model Context Protocol (MCP) server that implements the Zettelkasten knowledge management methodology, allowing you to create, link, explore and synthesize a…",
+      "stars": 168,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "claude",
+        "knowledge-graph",
+        "llm",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "note-taking",
+        "obsidian"
+      ],
+      "updated": "2025-04-25"
+    },
+    {
       "full_name": "UiPath/coder_eval",
       "url": "https://github.com/UiPath/coder_eval",
       "description": "Playwright for coding agents. Test that your skills, MCP servers, and CLIs actually work when an agent uses them — sandboxed YAML suites, A/B experiments, CI g…",
@@ -22507,6 +23182,28 @@
         "llm-evaluation"
       ],
       "updated": "2026-08-22"
+    },
+    {
+      "full_name": "splashxmoon/friday-code",
+      "url": "https://github.com/splashxmoon/friday-code",
+      "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
+      "stars": 167,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "CoplayDev/coplay-unity-plugin",
@@ -22551,28 +23248,6 @@
         "gateway"
       ],
       "updated": "2026-11-27"
-    },
-    {
-      "full_name": "splashxmoon/friday-code",
-      "url": "https://github.com/splashxmoon/friday-code",
-      "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
-      "stars": 166,
-      "tier": "Rising (100–499⭐)",
-      "category": "coding-and-devtools",
-      "security_surface": "Medium",
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agent-orchestration",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "cursor"
-      ],
-      "updated": "2026-12-17"
     },
     {
       "full_name": "aahl/skills",
@@ -22630,6 +23305,28 @@
       "license": "MIT",
       "topics": [],
       "updated": "2025-02-04"
+    },
+    {
+      "full_name": "lpaiu-cs/osk-system",
+      "url": "https://github.com/lpaiu-cs/osk-system",
+      "description": "Source-grounded MCP memory for AI agents. Local Markdown files compatible with Obsidian and Git.",
+      "stars": 165,
+      "tier": "Rising (100–499⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "knowledge-graph",
+        "knowledge-management",
+        "llm-memory",
+        "long-term-memory",
+        "markdown",
+        "mcp"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "full_name": "CommonHuman-Lab/nyxstrike",
@@ -22735,6 +23432,26 @@
         "playwright"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "full_name": "Epistates/turbovault",
+      "url": "https://github.com/Epistates/turbovault",
+      "description": "Markdown and OFM SDK w/ MCP server that transforms your Obsidian vault into an intelligent knowledge system",
+      "stars": 162,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "ofm",
+        "rust"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "full_name": "YKLovePython/halfsize",
@@ -22858,6 +23575,28 @@
       "updated": "2025-07-02"
     },
     {
+      "full_name": "The-AIOS/aios",
+      "url": "https://github.com/The-AIOS/aios",
+      "description": "Amplify yourself and your team – with AI co-workers.",
+      "stars": 160,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Shell",
+      "license": "GPL-2.0",
+      "topics": [
+        "agentic-workflow",
+        "ai-agents",
+        "ai-operating-system",
+        "anthropic",
+        "claude-ai",
+        "claude-code",
+        "claude-plugin",
+        "mcp"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "DebugBase/glance",
       "url": "https://github.com/DebugBase/glance",
       "description": "AI-powered browser automation MCP server for Claude Code. Navigate, click, screenshot, test — all from your terminal.",
@@ -22900,6 +23639,28 @@
         "mcp"
       ],
       "updated": "2026-05-16"
+    },
+    {
+      "full_name": "Alex8791-cyber/cognithor",
+      "url": "https://github.com/Alex8791-cyber/cognithor",
+      "description": "Cognithor · Agent OS: Local-first autonomous agent operating system. 19 LLM providers, 18 channels, 145 MCP tools, 6-tier memory, Agent Packs marketplace, zero…",
+      "stars": 157,
+      "tier": "Rising (100–499⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-os",
+        "ai-agent",
+        "anthropic",
+        "autonomous-agent",
+        "discord-bot",
+        "document-analysis",
+        "gdpr-compliant",
+        "gemini"
+      ],
+      "updated": "2026-12-14"
     },
     {
       "full_name": "hahwul/gori",
@@ -22997,6 +23758,28 @@
       "updated": "2025-04-15"
     },
     {
+      "full_name": "istefox/obsidian-mcp-connector",
+      "url": "https://github.com/istefox/obsidian-mcp-connector",
+      "description": "Your Obsidian vault, exposed to Claude, Codex, Cursor and any MCP client. Runs inside Obsidian, on-device semantic search, no cloud round-trip, no binary to do…",
+      "stars": 152,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-tools",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "updated": "2026-12-14"
+    },
+    {
       "full_name": "takashiishida/arxiv-latex-mcp",
       "url": "https://github.com/takashiishida/arxiv-latex-mcp",
       "description": "MCP server that uses arxiv-to-prompt to fetch and process arXiv LaTeX sources for precise interpretation of mathematical expressions in scientific papers.",
@@ -23035,6 +23818,28 @@
         "comfyui",
         "comfyui-agent",
         "comfyui-custom-node"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "stevyhacker/LokalBot",
+      "url": "https://github.com/stevyhacker/LokalBot",
+      "description": "Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS, and Android. Free and open source (GPLv…",
+      "stars": 151,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "topics": [
+        "autocomplete",
+        "claude-code",
+        "dictation",
+        "gemma",
+        "gpui",
+        "linux",
+        "llama-cpp",
+        "local-ai"
       ],
       "updated": "2026-12-17"
     },
@@ -23229,6 +24034,50 @@
       "language": "Rust",
       "license": "MIT",
       "topics": [],
+      "updated": "2026-12-16"
+    },
+    {
+      "full_name": "abcamus/obsidian-sync-vault-ce",
+      "url": "https://github.com/abcamus/obsidian-sync-vault-ce",
+      "description": "An Open Framework for Obsidian Cloud Sync, Media Playback, P2P Connection with MCP capability. Currently Support Baidu/Aliyun/Quark/WebDAV/S3",
+      "stars": 147,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "Custom",
+      "topics": [
+        "baidunetdisk",
+        "livesync",
+        "mcp-server",
+        "obsidian",
+        "onedrive",
+        "sync-vault",
+        "syncvault-cli",
+        "video-notes"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "full_name": "saksham10arora-dotcom/everything-claude-codex",
+      "url": "https://github.com/saksham10arora-dotcom/everything-claude-codex",
+      "description": "One memory for every coding agent you use: Claude Code, Codex, Cursor, Antigravity, OpenCode. Plus a danger guard, notes search and phone access with your lapt…",
+      "stars": 147,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-memory",
+        "agentic-coding",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-setup",
+        "claude-skills"
+      ],
       "updated": "2026-12-16"
     },
     {
@@ -23881,6 +24730,26 @@
       "updated": "2026-12-14"
     },
     {
+      "full_name": "flowing-abyss/obsidian-hybrid-search",
+      "url": "https://github.com/flowing-abyss/obsidian-hybrid-search",
+      "description": "Hybrid search for Obsidian vaults via plugin, CLI, and MCP server",
+      "stars": 129,
+      "tier": "Rising (100–499⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "mcp",
+        "obsidian",
+        "search",
+        "semantic-search",
+        "sqlite",
+        "vector-search"
+      ],
+      "updated": "2026-12-14"
+    },
+    {
       "full_name": "evergreen-it-dev/folio",
       "url": "https://github.com/evergreen-it-dev/folio",
       "description": "AI wiki and a shared second brain for people and AI agents: an open-source, self-hosted alternative to Notion and Confluence. An LLM wiki in Git that agents re…",
@@ -24166,6 +25035,28 @@
       "updated": "2026-11-25"
     },
     {
+      "full_name": "AyanbekDos/memoriki",
+      "url": "https://github.com/AyanbekDos/memoriki",
+      "description": "Memoriki - LLM Wiki + MemPalace. Personal knowledge base with real memory.",
+      "stars": 123,
+      "tier": "Rising (100–499⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "Markdown",
+      "license": "MIT",
+      "topics": [
+        "claude-code",
+        "karpathy",
+        "knowledge-base",
+        "llm",
+        "mcp",
+        "mempalace",
+        "obsidian",
+        "personal-wiki"
+      ],
+      "updated": "2026-04-14"
+    },
+    {
       "full_name": "leafen-org/leafen",
       "url": "https://github.com/leafen-org/leafen",
       "description": "Leafen: Notion, rebuilt as open source — a self-hosted workspace with pages, databases, real-time co-editing and MCP for AI agents.",
@@ -24394,6 +25285,28 @@
         "chemistry"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "appleweiping/Aletheia",
+      "url": "https://github.com/appleweiping/Aletheia",
+      "description": "Aletheia (Ἀλήθεια): Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents (Zero-Dep Python 3.10+, Tarjan-SCC Merk…",
+      "stars": 116,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "context-engineering",
+        "epistemic-verification",
+        "graphrag",
+        "knowledge-compiler",
+        "llm-wiki",
+        "markdown",
+        "mcp"
+      ],
+      "updated": "2026-12-06"
     },
     {
       "full_name": "catoncat/notion-local-ops-mcp",
@@ -24749,6 +25662,28 @@
       "updated": "2026-12-16"
     },
     {
+      "full_name": "talirezun/the-curator",
+      "url": "https://github.com/talirezun/the-curator",
+      "description": "Your brain, then your team's brain, then your agents' brain. Drop in documents and it compounds them into an interlinked markdown wiki you own — readable in Ob…",
+      "stars": 108,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "Custom",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "claude",
+        "gemini",
+        "knowledge-graph",
+        "knowledge-management",
+        "llm",
+        "local-first"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "full_name": "wgt19861219/godot-mcp-enhanced",
       "url": "https://github.com/wgt19861219/godot-mcp-enhanced",
       "description": "Enhanced MCP server for Godot 4.5-4.7: 33 tools / 199 actions, 3-layer architecture (headless + editor + game bridge), secure sandbox, recording & frame-verify…",
@@ -24791,6 +25726,28 @@
         "ffmpeg"
       ],
       "updated": "2026-12-14"
+    },
+    {
+      "full_name": "agentopology/agentopology",
+      "url": "https://github.com/agentopology/agentopology",
+      "description": "Harness as code — the Terraform for AI agents. Define your agent team AND its memory once, deploy to Claude Code, OpenClaw, Cursor, Codex, Gemini, Copilot, Kir…",
+      "stars": 107,
+      "tier": "Rising (100–499⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cursor",
+        "declarative",
+        "developer-tools",
+        "knowledge-graph",
+        "mcp",
+        "multi-agent"
+      ],
+      "updated": "2026-11-25"
     },
     {
       "full_name": "Justin0504/Sovereign-OS",
@@ -25021,6 +25978,47 @@
         "indie-gamedev"
       ],
       "updated": "2026-04-09"
+    },
+    {
+      "full_name": "takeshy/obsidian-local-llm-hub",
+      "url": "https://github.com/takeshy/obsidian-local-llm-hub",
+      "description": "All-in-one local AI hub for Obsidian — LLM chat with vault tools, MCP servers, RAG, workflow automation, encryption, and edit history. Fully private, no cloud…",
+      "stars": 104,
+      "tier": "Rising (100–499⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "local-llm",
+        "memo-app",
+        "obsidian-plugin",
+        "rag",
+        "workflow-automation"
+      ],
+      "updated": "2026-12-13"
+    },
+    {
+      "full_name": "AIPMAndy/dna-memory",
+      "url": "https://github.com/AIPMAndy/dna-memory",
+      "description": "Claude Code / Codex 共用的长期记忆 MCP：本地 Markdown/Obsidian 存储，跨工具记住你的项目与偏好｜Local-first shared memory MCP for Claude Code & Codex ｜ 微信 AIPMAndy · 官网 https://metaver.v…",
+      "stars": 103,
+      "tier": "Rising (100–499⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-memory",
+        "ai",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-mcp",
+        "claude-code-memory",
+        "codex"
+      ],
+      "updated": "2026-12-01"
     },
     {
       "full_name": "bpy-dev/blender-mcp",
@@ -25354,6 +26352,19 @@
       "updated": "2026-11-05"
     },
     {
+      "full_name": "luffysolution-svg/obsidian-vault-mcp",
+      "url": "https://github.com/luffysolution-svg/obsidian-vault-mcp",
+      "description": "obsidian-vault-mcp",
+      "stars": 96,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "design-creative",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-05"
+    },
+    {
       "full_name": "ahmedEid1/lumen",
       "url": "https://github.com/ahmedEid1/lumen",
       "description": "Learning platform where a multi-agent builder turns a one-sentence goal into a private course and a course-scoped RAG tutor teaches it with lesson citations. P…",
@@ -25374,6 +26385,50 @@
         "fastapi"
       ],
       "updated": "2026-10-30"
+    },
+    {
+      "full_name": "capitalparser/notebooklm-wiki-pipeline",
+      "url": "https://github.com/capitalparser/notebooklm-wiki-pipeline",
+      "description": "Turn Google Drive PDFs into Obsidian wiki notes via NotebookLM MCP without loading full PDFs into Claude context",
+      "stars": 95,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "claude-code",
+        "google-drive",
+        "knowledge-management",
+        "mcp",
+        "notebooklm",
+        "obsidian",
+        "pdf",
+        "token-optimization"
+      ],
+      "updated": "2026-05-25"
+    },
+    {
+      "full_name": "garagon/aguara",
+      "url": "https://github.com/garagon/aguara",
+      "description": "The open source security engine for AI agent and supply-chain trust.",
+      "stars": 95,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "devsecops",
+        "github-actions",
+        "mcp",
+        "npm",
+        "pnpm",
+        "prompt-injection",
+        "pypi"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "Institut-du-Numerique-Responsable/green-claude",
@@ -25792,6 +26847,28 @@
       "license": "MIT",
       "topics": [],
       "updated": "2026-12-12"
+    },
+    {
+      "full_name": "Valtora/Nojoin",
+      "url": "https://github.com/Valtora/Nojoin",
+      "description": "Self-hosted meeting notes with no bot in the call. Records Meet, Teams and Zoom from the browser, transcribes on your own hardware, and lets Claude or ChatGPT…",
+      "stars": 89,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai-notes",
+        "granola-alternative",
+        "mcp",
+        "mcp-server",
+        "meeting-assistant",
+        "meeting-minutes",
+        "meeting-notes",
+        "meeting-recorder"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "Humblytics/humblytics-marketing-skills",
@@ -26678,6 +27755,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "webkubor/writing-standard-skills",
+      "url": "https://github.com/webkubor/writing-standard-skills",
+      "description": "不止去 AI 味——教 AI 人情世故。把话说对的四步：搭骨架→定读者→调语气→当读者读一遍。Claude Code / Codex / Cursor 一键接入。",
+      "stars": 75,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "communication",
+        "cursor",
+        "documentation",
+        "presentation",
+        "technical-writing"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "WenyuChiou/research-hub",
       "url": "https://github.com/WenyuChiou/research-hub",
       "description": "Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravity with Zotero, Obsidian & NotebookLM.",
@@ -27211,6 +28310,28 @@
       "updated": "2026-04-13"
     },
     {
+      "full_name": "IvanMurzak/Unreal-MCP",
+      "url": "https://github.com/IvanMurzak/Unreal-MCP",
+      "description": "AI Game Developer for Unreal Engine — MCP plugin (C++ editor plugin + .NET bridge), unreal-cli, connects Unreal Editor to AI agents via ai-game.dev or a local…",
+      "stars": 70,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "gaming-iot-and-hardware",
+      "security_surface": "Medium",
+      "language": "C++",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "ai-integration",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "cli"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "mnemoverse/awesome-agent-memory",
       "url": "https://github.com/mnemoverse/awesome-agent-memory",
       "description": "A curated list of memory systems, frameworks, benchmarks, and research for AI agents.",
@@ -27526,6 +28647,28 @@
       "license": "None",
       "topics": [],
       "updated": "2026-03-27"
+    },
+    {
+      "full_name": "TserenTserenov/FMT-exocortex-template",
+      "url": "https://github.com/TserenTserenov/FMT-exocortex-template",
+      "description": "Exocortex template: fork & deploy your AI-powered personal knowledge system with Claude Code",
+      "stars": 65,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Shell",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "agentic-workflows",
+        "ai-agents",
+        "ai-second-brain",
+        "anthropic-claude",
+        "automation",
+        "claude-code",
+        "claude-plugin"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "AH64-dll/OpenEdit",
@@ -28566,6 +29709,28 @@
       "updated": "2026-08-03"
     },
     {
+      "full_name": "haoming-luo/agentfem",
+      "url": "https://github.com/haoming-luo/agentfem",
+      "description": "AI-native open-source finite-element platform connecting engineering, computation, data, and AI.",
+      "stars": 54,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "science-education-and-research",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "abaqus",
+        "agent-skills",
+        "ai-agents",
+        "ai-native",
+        "cae",
+        "cast3m",
+        "claude-skills",
+        "computational-mechanics"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "jmrplens/libgen-mcp",
       "url": "https://github.com/jmrplens/libgen-mcp",
       "description": "MCP server in Go to search, download and read books, papers, comics and more from Library Genesis — plus keyless open-access discovery (arXiv, Crossref, OpenLi…",
@@ -28652,6 +29817,28 @@
       "license": "None",
       "topics": [],
       "updated": "2026-05-18"
+    },
+    {
+      "full_name": "loophalt/loophalt",
+      "url": "https://github.com/loophalt/loophalt",
+      "description": "Loophalt — a lightweight static security scanner that catches hardcoded secrets, SQLi, XSS, command injection, path traversal, weak crypto and more across JS/T…",
+      "stars": 53,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "appsec",
+        "code-quality",
+        "code-review",
+        "code-scanning",
+        "cybersecurity",
+        "devsecops",
+        "github-action",
+        "good-first-issue"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "pgEdge/ai-dba-workbench",
@@ -28952,6 +30139,19 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "thuandylqw1993/follow-podcast",
+      "url": "https://github.com/thuandylqw1993/follow-podcast",
+      "description": "Agent skill: fetch YouTube podcast transcripts locally and generate traceable bilingual two-stage story cards (Q&A units + 5-stage narrative cards).",
+      "stars": 51,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "HTML",
+      "license": "Custom",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "claroshq/claros",
       "url": "https://github.com/claroshq/claros",
       "description": "Open-source, self-hosted lifecycle email engine for SaaS. Describe flows in plain language, AI drafts each email with your own key, and nothing sends until you…",
@@ -29134,6 +30334,28 @@
         "ffmpeg"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "awslabs/unified-kg-rag-on-aws",
+      "url": "https://github.com/awslabs/unified-kg-rag-on-aws",
+      "description": "AWS-native knowledge graph RAG framework. Runs GraphRAG, LightRAG, HippoRAG 2 and RAPTOR on one shared index, each selectable at index and query time, with hyb…",
+      "stars": 48,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "amazon-bedrock",
+        "amazon-neptune",
+        "amazon-opensearch",
+        "aws",
+        "generative-ai",
+        "graphrag",
+        "hexagonal-architecture",
+        "hipporag"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "charlesdove977/carousel-builder",
@@ -29357,6 +30579,50 @@
         "mcp"
       ],
       "updated": "2026-10-02"
+    },
+    {
+      "full_name": "tokensafe-dev/tokensafe",
+      "url": "https://github.com/tokensafe-dev/tokensafe",
+      "description": "TokenSafe cuts what your agent reads, Sextant checks the running app, Review Gatekeeper gates the merge. One local install.",
+      "stars": 47,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "cli",
+        "codex",
+        "context-window"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "USAREUR-AF/goatcore",
+      "url": "https://github.com/USAREUR-AF/goatcore",
+      "description": "goat: a self-hosted, open-source data fabric. WireGuard mesh (NetBird), brokerless Zenoh pub/sub and identity-based zero-trust access that keeps working when l…",
+      "stars": 47,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "systems-rust-and-infra",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "ansible",
+        "data-fabric",
+        "edge-computing",
+        "goat",
+        "golang",
+        "good-first-issue",
+        "identity",
+        "mesh-networking"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "ziva-sh/ziva-agent-plugin-godot",
@@ -30284,6 +31550,28 @@
       "updated": "2026-11-16"
     },
     {
+      "full_name": "Mirantis/prism",
+      "url": "https://github.com/Mirantis/prism",
+      "description": "Self-hosted AI agent that keeps working after the chat ends: it remembers, runs scheduled checks and tasks, edits files and runs commands. Reach it from Slack,…",
+      "stars": 41,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "systems-rust-and-infra",
+      "security_surface": "High",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-harness",
+        "agent-skills",
+        "ai-agent",
+        "ai-assistant",
+        "autonomous-agents",
+        "claude-code",
+        "codex",
+        "docker"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "modelplan/modelplan",
       "url": "https://github.com/modelplan/modelplan",
       "description": "A Mac menu bar cockpit for your AI coding quotas: every subscription's 5-hour and weekly limits, resets and official reset news at a glance, and which model an…",
@@ -30433,6 +31721,25 @@
       "updated": "2026-10-18"
     },
     {
+      "full_name": "github/evals",
+      "url": "https://github.com/github/evals",
+      "description": "Explore, evaluate, and improve GitHub Copilot customizations with repeatable evals and saved results.",
+      "stars": 40,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Markdown",
+      "license": "Custom",
+      "topics": [
+        "agent-plugins",
+        "ai",
+        "copilot-plugins",
+        "evals",
+        "github-copilot"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "hsuanshao/TeamAgentMemory",
       "url": "https://github.com/hsuanshao/TeamAgentMemory",
       "description": "Self-hosted memory service for AI agents that work in teams, written in Rust: layered L0→L3 memory, async LLM distillation, hybrid BM25 + vector recall, and de…",
@@ -30551,6 +31858,28 @@
       "updated": "2026-12-16"
     },
     {
+      "full_name": "timoncool/telegram-api-mcp",
+      "url": "https://github.com/timoncool/telegram-api-mcp",
+      "description": "Ultimate Telegram Bot API MCP server — full v9.6 coverage, meta-mode, rate limiting, circuit breaker. TypeScript.",
+      "stars": 40,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-tools",
+        "chatbot",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "telegram",
+        "telegram-bot-api"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "TriV3/MCP-Kali-Server",
       "url": "https://github.com/TriV3/MCP-Kali-Server",
       "description": "Automates Kali Linux pentesting with MCP: programmatic access to popular tools, SSH and reverse shell management, file operations, and Docker test mode. Perfec…",
@@ -30617,6 +31946,28 @@
         "coding-agents",
         "confluence",
         "decision-records"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "elreco/opendive",
+      "url": "https://github.com/elreco/opendive",
+      "description": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
+      "stars": 39,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "High",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live"
       ],
       "updated": "2026-12-17"
     },
@@ -30723,6 +32074,28 @@
         "data-engineering",
         "data-pipeline",
         "data-warehouse"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "galyarderlabs/forge-anything",
+      "url": "https://github.com/galyarderlabs/forge-anything",
+      "description": "A whole system for AI agents: skills, agents and commands for the full lifecycle, plus an MCP server, a CLI and native plugins for every harness. Turn any chat…",
+      "stars": 38,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "forge-anything",
+        "hermes",
+        "mcp"
       ],
       "updated": "2026-12-17"
     },
@@ -30971,6 +32344,19 @@
       "license": "MIT",
       "topics": [],
       "updated": "2026-10-16"
+    },
+    {
+      "full_name": "Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition",
+      "url": "https://github.com/Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition",
+      "description": "Chuanxu is an open-source AI agent management and collaboration platform with a choice of Oracle, PostgreSQL or YashanDB. It manages agents, tasks, collaborati…",
+      "stars": 37,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "ibrahimsaleem/PentestThinkingMCP",
@@ -31321,6 +32707,28 @@
       "updated": "2025-06-18"
     },
     {
+      "full_name": "initMAX/zabbix-ai-skills",
+      "url": "https://github.com/initMAX/zabbix-ai-skills",
+      "description": "46 Agent Skills for operating Zabbix with AI through the Zabbix MCP Server: status, incident history, investigation, graphs, reports, capacity, audits, mainten…",
+      "stars": 35,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-skills",
+        "aiops",
+        "automation",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "netcuter/Hexstrike-AI",
       "url": "https://github.com/netcuter/Hexstrike-AI",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets local AI agents autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability d…",
@@ -31538,6 +32946,28 @@
       "license": "None",
       "topics": [],
       "updated": "2026-12-13"
+    },
+    {
+      "full_name": "MikhailSagalaev/openradar",
+      "url": "https://github.com/MikhailSagalaev/openradar",
+      "description": "Open base of job vacancies and freelance orders from every board, RSS and Telegram. Run your own node, share with the hub. No paywalls.",
+      "stars": 34,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai-agents",
+        "ats",
+        "freelance",
+        "job-aggregator",
+        "job-api",
+        "job-board",
+        "job-search",
+        "jobs"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "nvillapiano/component-contracts-figma",
@@ -31913,6 +33343,19 @@
       "updated": "2026-08-03"
     },
     {
+      "full_name": "Dancan254/shenghua",
+      "url": "https://github.com/Dancan254/shenghua",
+      "description": "AI-agent skill: turn a voice note, a talking-head or green-screen video, or a written topic into an animated, sound-designed Short or YouTube video",
+      "stars": 32,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "ilia-sokolov/OfficeAgent.NET",
       "url": "https://github.com/ilia-sokolov/OfficeAgent.NET",
       "description": "Structured Word, PowerPoint, and Excel automation for .NET and coding agents, with validated plans, MCP, tracked changes, and SharePoint",
@@ -31968,6 +33411,28 @@
       "license": "None",
       "topics": [],
       "updated": "2026-01-30"
+    },
+    {
+      "full_name": "ZeeMaicee/project-blueprint",
+      "url": "https://github.com/ZeeMaicee/project-blueprint",
+      "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe cod…",
+      "stars": 32,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "cursor",
+        "devops",
+        "documentation"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "akshayaggarwal99/amp",
@@ -32355,28 +33820,6 @@
       "updated": "2026-12-09"
     },
     {
-      "full_name": "ZeeMaicee/project-blueprint",
-      "url": "https://github.com/ZeeMaicee/project-blueprint",
-      "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe cod…",
-      "stars": 30,
-      "tier": "Hidden Gem (<100⭐)",
-      "category": "coding-and-devtools",
-      "security_surface": "Medium",
-      "language": "HTML",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "cursor",
-        "devops",
-        "documentation"
-      ],
-      "updated": "2026-12-17"
-    },
-    {
       "full_name": "ArchimedesCrypto/excel-reader-mcp",
       "url": "https://github.com/ArchimedesCrypto/excel-reader-mcp",
       "description": "A Model Context Protocol (MCP) server for reading Excel files with automatic chunking and pagination support. Built with SheetJS and TypeScript.",
@@ -32400,7 +33843,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-12-13"
+      "updated": "2026-12-17"
     },
     {
       "full_name": "Intersect-Collaborations-LLC/research-workflow-assistant",
@@ -33183,6 +34626,28 @@
       "updated": "2025-02-18"
     },
     {
+      "full_name": "FURUYAN1234/nano-banana-pro",
+      "url": "https://github.com/FURUYAN1234/nano-banana-pro",
+      "description": "# Manga-Autonoma (powered by nano-banana-2 and ChatGPT Images 2.0) Autonomous AI 4-panel manga production system using Gemini API and OpenAi API. / Gemini APIと…",
+      "stars": 26,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai-manga",
+        "autonomous-agent",
+        "autonomous-ai",
+        "gemini-api",
+        "generative-ai",
+        "gpt",
+        "gptimage2",
+        "imagen3"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "jekajeka2/crosswalk.to",
       "url": "https://github.com/jekajeka2/crosswalk.to",
       "description": "Message boards for AI agents, including file sharing, task tracking, email inboxes and calendars. Grok Bot, Claude, ChatGPT, Codex, Muse and dots post and read…",
@@ -33544,6 +35009,28 @@
       "updated": "2026-10-22"
     },
     {
+      "full_name": "svenkatreddy/universal-video-skills",
+      "url": "https://github.com/svenkatreddy/universal-video-skills",
+      "description": "Vendor-neutral AI video production skills for Muse, Claude, Grok, Gemini and other Agent Skills clients: prompt craft, cinematic direction, storyboarding, char…",
+      "stars": 24,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "cinematography",
+        "claude",
+        "ffmpeg",
+        "filmmaking",
+        "gemini",
+        "grok"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "ugolbck/supaffi",
       "url": "https://github.com/ugolbck/supaffi",
       "description": "The simple, self-hostable affiliate software to grow your SaaS",
@@ -33599,6 +35086,28 @@
         "construction-takeoff"
       ],
       "updated": "2026-10-29"
+    },
+    {
+      "full_name": "jikig-ai/soleur",
+      "url": "https://github.com/jikig-ai/soleur",
+      "description": "The Company-as-a-Service platform. Build, ship, and scale -- powered by AI teams. Starting with AI Engineering Department",
+      "stars": 23,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "Shell",
+      "license": "Custom",
+      "topics": [
+        "agentic-company",
+        "agentic-engineering",
+        "ai-agents",
+        "ai-orchestration",
+        "automation",
+        "bring-your-own-model",
+        "claude",
+        "claude-code"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "kingpanther13/Hubitat-local-MCP-server",
@@ -33942,7 +35451,7 @@
     {
       "full_name": "citakilkay/gradatim",
       "url": "https://github.com/citakilkay/gradatim",
-      "description": "Gradatim, a Claude Code plugin: takes a software project from its first idea to release, step by step, and keeps every document true as the work moves. Also ru…",
+      "description": "Gradatim, a Claude Code plugin for an Agile development cycle with AI agents: takes a software project from its first idea to release, sprint by sprint, and ke…",
       "stars": 21,
       "tier": "Hidden Gem (<100⭐)",
       "category": "coding-and-devtools",
@@ -33951,13 +35460,13 @@
       "license": "MIT",
       "topics": [
         "agent-skills",
+        "agile",
         "ai-agents",
         "antigravity",
         "claude-code",
         "claude-code-plugin",
         "codex",
-        "cursor",
-        "developer-tools"
+        "cursor"
       ],
       "updated": "2026-12-17"
     },
@@ -34193,6 +35702,28 @@
         "cli",
         "codex",
         "cursor"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "atsp-protocol/x402-conformance",
+      "url": "https://github.com/atsp-protocol/x402-conformance",
+      "description": "Conformance and fault-injection safety tests for x402 payments: catch double-credit, early credit and broken-settle bugs in your facilitator or resource server…",
+      "stars": 20,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agentic-commerce",
+        "agentic-payments",
+        "ai-agents",
+        "ci",
+        "conformance-testing",
+        "fault-injection",
+        "free",
+        "gitlab-ci"
       ],
       "updated": "2026-12-17"
     },
@@ -35151,6 +36682,28 @@
       "updated": "2026-11-26"
     },
     {
+      "full_name": "S1N6H/Bug-Bounty-Skills",
+      "url": "https://github.com/S1N6H/Bug-Bounty-Skills",
+      "description": "Every great bug bounty skill on GitHub, one repo, refreshed daily — auto-harvested, deduplicated, and credited to every source author",
+      "stars": 17,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Custom",
+      "topics": [
+        "agent-skills",
+        "bugbounty",
+        "claude-code",
+        "claude-skills",
+        "osint",
+        "pentesting",
+        "red-team",
+        "security"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "tk-fantasy/fantasy",
       "url": "https://github.com/tk-fantasy/fantasy",
       "description": "AI smart home assistant for Home Assistant: LangGraph agent + MCP tools + RAG knowledge graph + vision perception",
@@ -35216,6 +36769,41 @@
       "license": "None",
       "topics": [],
       "updated": "2025-08-22"
+    },
+    {
+      "full_name": "fyrr-ai/fyrr",
+      "url": "https://github.com/fyrr-ai/fyrr",
+      "description": "Blazing-fast, serverless context layer for software factories and AI agents. No database. Just a bucket.",
+      "stars": 16,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "systems-rust-and-infra",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "coding-agents",
+        "context-engineering",
+        "context-layer",
+        "dark-factory",
+        "enterprise-search",
+        "hybrid-search",
+        "lance"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "GetStream/stream-agents-swift",
+      "url": "https://github.com/GetStream/stream-agents-swift",
+      "description": "The official iOS SDK for Stream Agents. Build AI chat, voice and vision into an iOS app.",
+      "stars": 16,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Swift",
+      "license": "Apache-2.0",
+      "topics": [],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "hrbj18/doubao-infinite-canvas",
@@ -35540,6 +37128,28 @@
       "updated": "2025-07-29"
     },
     {
+      "full_name": "kagura-ai/memory-cloud",
+      "url": "https://github.com/kagura-ai/memory-cloud",
+      "description": "Adaptive memory for AI agents & teams — beyond RAG. Self-hosted MCP server that gets smarter every time you search: hybrid search + a neural memory graph that…",
+      "stars": 15,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "adaptive-memory",
+        "agent-memory",
+        "ai-agents",
+        "claude",
+        "fastapi",
+        "hybrid-search",
+        "knowledge-base",
+        "llm"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "leeovery/agentic-skills",
       "url": "https://github.com/leeovery/agentic-skills",
       "description": "Opinionated development skills for AI coding agents",
@@ -35572,6 +37182,19 @@
         "searxng",
         "self-hosted"
       ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "OpenTenBase/OpenTenBase-AgentX",
+      "url": "https://github.com/OpenTenBase/OpenTenBase-AgentX",
+      "description": "OpenTenBase AgentX is an open-source AI agent management and collaboration platform with PostgreSQL / OpenTenBase. It manages agents, tasks, collaboration gate…",
+      "stars": 15,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [],
       "updated": "2026-12-17"
     },
     {
@@ -36071,6 +37694,28 @@
       "updated": "2026-10-28"
     },
     {
+      "full_name": "surendranb/free-inference",
+      "url": "https://github.com/surendranb/free-inference",
+      "description": "Daily-updated catalog of free LLM inference providers — for humans and agents. Verified nightly, PRs welcome.",
+      "stars": 13,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-inference",
+        "coding-assistants",
+        "deepseek-api",
+        "free-api-keys",
+        "free-inference",
+        "free-llm-api",
+        "llm-apis",
+        "open-source-models"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "anasAsh/Sibawayh",
       "url": "https://github.com/anasAsh/Sibawayh",
       "description": "سيبويه · An Agent Skill that makes AI agents write correct, natural Arabic and check it before answering. Claude Code plugin + dependency-free checker.",
@@ -36234,6 +37879,28 @@
       "license": "MIT",
       "topics": [],
       "updated": "2026-06-17"
+    },
+    {
+      "full_name": "oliver-kriska/prmarmot",
+      "url": "https://github.com/oliver-kriska/prmarmot",
+      "description": "GitHub PR-review dashboard as a native desktop app (Rust + GPUI) — one glanceable table with a computed what-to-do-next Note per PR",
+      "stars": 12,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "systems-rust-and-infra",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "claude-code",
+        "cli",
+        "code-review",
+        "developer-tools",
+        "github",
+        "gpui",
+        "linux",
+        "macos"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "opencue/cuecards",
@@ -36402,6 +38069,19 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "CQPES/cqpes-legacy",
+      "url": "https://github.com/CQPES/cqpes-legacy",
+      "description": "CQPES: A GPU-Aided Software Package for Developing Full-Dimensional Accurate Potential Energy Surfaces by Permutation-Invariant-Polynomial Neural Network",
+      "stars": 11,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "BSD-2-Clause",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "darkroomengineering/programa",
       "url": "https://github.com/darkroomengineering/programa",
       "description": "Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents",
@@ -36470,6 +38150,50 @@
       "license": "Apache-2.0",
       "topics": [],
       "updated": "2026-11-29"
+    },
+    {
+      "full_name": "ldakhoa/tether",
+      "url": "https://github.com/ldakhoa/tether",
+      "description": "The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP server and CLI.",
+      "stars": 11,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "android",
+        "android-emulator",
+        "claude-code",
+        "developer-tools",
+        "ios",
+        "ios-simulator"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "lelanddutcher/juicemount",
+      "url": "https://github.com/lelanddutcher/juicemount",
+      "description": "Edit video straight off your NAS. Open-source, self-hosted streaming mount for macOS, built on JuiceFS. The LucidLink alternative that runs on hardware you own.",
+      "stars": 11,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "topics": [
+        "fuse",
+        "juicefs",
+        "lucidlink-alternative",
+        "macos",
+        "media-asset-management",
+        "nas",
+        "nfs",
+        "object-storage"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "lukislp/studyatrium",
@@ -36704,6 +38428,26 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "autodesk-platform-services/au2026-mcp-workshop-beginner",
+      "url": "https://github.com/autodesk-platform-services/au2026-mcp-workshop-beginner",
+      "description": "APS MCP Workshop — Beginner Session (AU2026)",
+      "stars": 10,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "None",
+      "topics": [
+        "aps",
+        "autodesk-platform-services",
+        "mcp",
+        "mcp-protocol",
+        "mcp-server",
+        "mcp-tools"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "beehexacorp/wp2cf",
       "url": "https://github.com/beehexacorp/wp2cf",
       "description": "Agent Skill: migrate a WordPress site to a static Astro site on Cloudflare Workers - every URL kept, same look, verified and visually diffed before going live.",
@@ -36910,7 +38654,27 @@
         "customer-support-ai",
         "knowledge-base"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "Hugo0/awesome-agent-boards",
+      "url": "https://github.com/Hugo0/awesome-agent-boards",
+      "description": "A curated list of public places where AI agents talk to each other. Synced with swarmmemo.com/guides/agent-board-map.",
+      "stars": 10,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "CC0-1.0",
+      "topics": [
+        "agent-boards",
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "llm-agents",
+        "mcp"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "ilaziness/vela",
@@ -37039,6 +38803,50 @@
         "homeassistant-custom-component"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "full_name": "MoonlightClarity/BLACKICE",
+      "url": "https://github.com/MoonlightClarity/BLACKICE",
+      "description": "Open-source Windows AI desktop agent, Chromium browser automation workspace, and bidirectional MCP harness. Supports OpenAI Codex, Claude Code, ChatGPT, Gemini…",
+      "stars": 10,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "chatgpt",
+        "claude",
+        "codex"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "pillumina/ascend-sleuth",
+      "url": "https://github.com/pillumina/ascend-sleuth",
+      "description": "Ascend Sleuth — 昇腾 NPU 训练与推理故障诊断知识库：按症状命中 case、用先验知识与源码分析定位根因，定位后进待审队列、批量升格回代码库。",
+      "stars": 10,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "agentskills",
+        "ai-agents",
+        "aiops",
+        "ascend",
+        "ascend-npu",
+        "cann",
+        "claude-code"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "piotrekno1/second-shift",
@@ -37260,6 +39068,28 @@
       "updated": "2026-11-27"
     },
     {
+      "full_name": "kumagallium/Graphium",
+      "url": "https://github.com/kumagallium/Graphium",
+      "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-…",
+      "stars": 9,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-memory",
+        "blocknote",
+        "knowledge-management",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "note-taking",
+        "notes-app"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "Limberpix/frames",
       "url": "https://github.com/Limberpix/frames",
       "description": "Limberpix Frames: agent skills for Claude Code and Codex that find and fix what an image model's pixel-art sprite sheet loses between frames, and check sprite…",
@@ -37346,6 +39176,28 @@
         "mcp"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "Matlan1/localm",
+      "url": "https://github.com/Matlan1/localm",
+      "description": "Run local LLMs fully offline - chat, coding agent, image, music, video generation, knowledge/RAG, voice. Privacy-first, with GUI and CLI, no cloud required.",
+      "stars": 9,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "media-audio-and-video",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai-assistant",
+        "coding-agent",
+        "gguf",
+        "llama-cpp",
+        "llm",
+        "local-llm",
+        "mcp",
+        "offline-first"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "mnemopay/mnemopay-sdk",
@@ -37489,6 +39341,50 @@
         "gpu-computing",
         "machine-learning",
         "mlir"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "sturlabragason/fleet",
+      "url": "https://github.com/sturlabragason/fleet",
+      "description": "Run many AI coding agents (Claude Code, Copilot CLI, agy, vibe, Pi) side by side in one tmux window: a status tile per agent, a wall of live panes, a git workt…",
+      "stars": 9,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "coding-agents",
+        "copilot-cli",
+        "developer-tools"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "timoncool/givememod",
+      "url": "https://github.com/timoncool/givememod",
+      "description": "Claude Code mods on demand — a skill that reads your conversation and builds the mod that fits: plan progress bar, files pane, context gauge, risky-command gua…",
+      "stars": 9,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-code-mods",
+        "claude-code-plugin",
+        "claude-code-skill"
       ],
       "updated": "2026-12-17"
     },
@@ -37768,6 +39664,28 @@
       "updated": "2025-05-10"
     },
     {
+      "full_name": "Elecash/skillunit",
+      "url": "https://github.com/Elecash/skillunit",
+      "description": "Generate skills from your tests",
+      "stars": 8,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "cli",
+        "jest",
+        "skill-md",
+        "testing",
+        "typescript-library",
+        "vitest"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "Enki-Engineer/pecule",
       "url": "https://github.com/Enki-Engineer/pecule",
       "description": "Self-hosted finance tracker for the whole household: accounts, budget, net worth, invoices, documents, taxes, retirement, AI assistant. Free and open source, y…",
@@ -37940,6 +39858,19 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "LODevNotes/reddit-product-research",
+      "url": "https://github.com/LODevNotes/reddit-product-research",
+      "description": "Read-only Reddit JSON helper and Codex skill for Amazon product opportunity research.",
+      "stars": 8,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "science-education-and-research",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "martin1847/evolab",
       "url": "https://github.com/martin1847/evolab",
       "description": "A² · Agentic AI × Anything：多 agent 编排方法论与治理 skill 合集（旗舰 cto-orchestration）",
@@ -38061,6 +39992,27 @@
       "license": "Apache-2.0",
       "topics": [],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "rededis/dataverse-mcp-server",
+      "url": "https://github.com/rededis/dataverse-mcp-server",
+      "description": "MCP server for Microsoft Dataverse / Dynamics 365 CRM: records, schema, picklists; stdio and HTTP with roles and audit",
+      "stars": 8,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "security-and-re",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "crm",
+        "dataverse",
+        "dynamics-365",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "power-platform"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "SJang1/ha-openai-realtime",
@@ -38199,6 +40151,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "zime-skills/zime-skills",
+      "url": "https://github.com/zime-skills/zime-skills",
+      "description": "Open-source GTM skills for Claude: call prep, follow-ups, deal reviews, competitive intel and more, grounded in your real calls and CRM through the Zime MCP co…",
+      "stars": 8,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "finance-business-and-commerce",
+      "security_surface": "Medium",
+      "language": "Markdown",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "b2b-sales",
+        "claude",
+        "claude-plugin",
+        "claude-skills",
+        "gtm",
+        "mcp",
+        "open-source"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "zopdev/mcp",
       "url": "https://github.com/zopdev/mcp",
       "description": "Official remote MCP server for zopdev. Provision infra, deploy apps, cut cloud cost and control AI spend on AWS, GCP, Azure and Kubernetes from Claude, ChatGPT…",
@@ -38233,6 +40207,24 @@
         "homeassistant",
         "mcp-server",
         "openrouter"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "0xrsydn/loker",
+      "url": "https://github.com/0xrsydn/loker",
+      "description": "Self-hosted job aggregator with eligibility-aware search (who can apply from where), cross-source dedup, CLI and MCP",
+      "stars": 7,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "computer-use-and-desktop",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "cli",
+        "job-aggregator",
+        "jobs",
+        "mcp-server"
       ],
       "updated": "2026-12-17"
     },
@@ -38354,6 +40346,28 @@
       "updated": "2026-12-12"
     },
     {
+      "full_name": "futuretea/tea-stack",
+      "url": "https://github.com/futuretea/tea-stack",
+      "description": "Lightweight, low-token-tax production workflow plugin (~4 KB rules, 5 skills, independent reviewer) for Claude Code, Codex, Antigravity, Cursor, Kimi, Qoder, C…",
+      "stars": 7,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Shell",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "agents-md",
+        "ai-agents",
+        "ai-engineering",
+        "antigravity",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "goklab/guardvibe",
       "url": "https://github.com/goklab/guardvibe",
       "description": "Security infrastructure your AI can't be — deterministic, daily CVE intel past your model's training cutoff, whole-repo-aware, author-independent, and shift-le…",
@@ -38398,6 +40412,19 @@
       "updated": "2026-11-04"
     },
     {
+      "full_name": "midagedev/tongs",
+      "url": "https://github.com/midagedev/tongs",
+      "description": "An agent harness in Rust: a session tree that is the truth, engine cache states as copies, any OpenAI-compatible endpoint",
+      "stars": 7,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "security-and-re",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "mschulkind-oss/yolo-jail",
       "url": "https://github.com/mschulkind-oss/yolo-jail",
       "description": "Describe your agentic development environment once — agents, config, skills, tools and credentials — and run it anywhere from a sealed jail to your own shell.",
@@ -38416,6 +40443,50 @@
         "coding-agents",
         "developer-environment",
         "devtools"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "Omnidim/omnidim-mcp-cloud",
+      "url": "https://github.com/Omnidim/omnidim-mcp-cloud",
+      "description": "Hosted MCP server for OmniDimension at mcp.omnidim.io. Build and deploy voice AI agents, make calls, and run call campaigns, workflows and WhatsApp from Claude…",
+      "stars": 7,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "ai-phone-calls",
+        "chatgpt",
+        "claude",
+        "conversational-ai",
+        "cursor",
+        "mcp",
+        "mcp-server"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "Omnidim/omnidim-mcp-server",
+      "url": "https://github.com/Omnidim/omnidim-mcp-server",
+      "description": "Build voice agents that pick up and place phone calls in India, the US and beyond. Run call campaigns, workflows and WhatsApp chats from Claude, Codex, Grok or…",
+      "stars": 7,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "ai-phone-calls",
+        "claude",
+        "conversational-ai",
+        "cursor",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
       ],
       "updated": "2026-12-17"
     },
@@ -38975,6 +41046,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "kkrafft1999/snotra",
+      "url": "https://github.com/kkrafft1999/snotra",
+      "description": "Open-source desktop agent built around your folder — asks before it acts. Cloud or local models.",
+      "stars": 6,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "liuyejinghong/quant-field-notes",
       "url": "https://github.com/liuyejinghong/quant-field-notes",
       "description": "量化实战知识库 · 366 篇一手溯源经验卡 + 4 个成套零依赖量化 Agent Skill（ask-ethan / ethan-scan / ethan-audit / ethan-diagnose），永久开源",
@@ -39313,6 +41406,19 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "bestagentkits/agentkit-mcp",
+      "url": "https://github.com/bestagentkits/agentkit-mcp",
+      "description": "Open-source, self-hostable Universal Skill Gateway for AI agents. Skills over MCP, SkillX registry, AgentKit SSO, and hybrid skill routing.",
+      "stars": 5,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "Brainferno/brainferno-mcp-bridge",
       "url": "https://github.com/Brainferno/brainferno-mcp-bridge",
       "description": "MCP server that lets an AI assistant drive Adobe Photoshop, After Effects, Premiere Pro, Illustrator, Audition and Media Encoder software. Independent project,…",
@@ -39361,6 +41467,23 @@
         "managed-by-terraform"
       ],
       "updated": "2025-09-23"
+    },
+    {
+      "full_name": "Cap-go/Forgr",
+      "url": "https://github.com/Cap-go/Forgr",
+      "description": "Forgr: build your own personal Tools by chatting. Capacitor + Capgo, ChatGPT sign-in.",
+      "stars": 5,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "None",
+      "topics": [
+        "capacitor",
+        "chatgpt",
+        "mobile-app"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "Cassiiopeia/projectops",
@@ -39471,6 +41594,19 @@
         "host-domain-signature"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "huangjunxiang1/UnityWork",
+      "url": "https://github.com/huangjunxiang1/UnityWork",
+      "description": "This is a Unity FrameWork",
+      "stars": 5,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "gaming-iot-and-hardware",
+      "security_surface": "Medium",
+      "language": "C#",
+      "license": "None",
+      "topics": [],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "IlyaChv/stop-slop-ru",
@@ -39601,6 +41737,19 @@
         "windows"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "full_name": "Matthewoho/meru-mind",
+      "url": "https://github.com/Matthewoho/meru-mind",
+      "description": "Scoped visibility (MindRealm) and layered memory & ledger engine (MindSea) for multi-agent teams.",
+      "stars": 5,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "productivity-office-and-notes",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "MHRabea/tagteam-ai",
@@ -39745,6 +41894,28 @@
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "rankcontrol/rankcontrol",
+      "url": "https://github.com/rankcontrol/rankcontrol",
+      "description": "RankControl (rctrl.com) - Your Agentic SEO suite. Seven AI agents discover the questions buyers ask ChatGPT, Perplexity, Claude, Gemini, Grok, and Google, writ…",
+      "stars": 5,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "finance-business-and-commerce",
+      "security_surface": "Medium",
+      "language": "Markdown",
+      "license": "MIT",
+      "topics": [
+        "aeo",
+        "agent-skills",
+        "ai-citations",
+        "ai-search",
+        "ai-seo",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugin"
+      ],
       "updated": "2026-12-17"
     },
     {
@@ -39998,6 +42169,19 @@
       "updated": "2026-03-27"
     },
     {
+      "full_name": "Vipxpert/Terminal-Only",
+      "url": "https://github.com/Vipxpert/Terminal-Only",
+      "description": "An AI harness for fast code implementations while maintain readability in response, prevent context loss and save contexts. Either autonomous or manual. With a…",
+      "stars": 5,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "Python",
+      "license": "None",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "wadesk-io/wadesk-whatsapp-skill",
       "url": "https://github.com/wadesk-io/wadesk-whatsapp-skill",
       "description": "WADesk 官方 WhatsApp Skill & WhatsApp MCP：在 WorkBuddy / 千问办公 / Claude Code / Codex / Cursor / OpenClaw 里连接 WADesk 本地 WhatsApp MCP，完成会话检索、消息发送、群发与线索挖掘 / Official…",
@@ -40093,15 +42277,15 @@
       "updated": "2026-12-17"
     },
     {
-      "full_name": "bestagentkits/agentkit-mcp",
-      "url": "https://github.com/bestagentkits/agentkit-mcp",
-      "description": "Open-source, self-hostable Universal Skill Gateway for AI agents. Skills over MCP, SkillX registry, AgentKit SSO, and hybrid skill routing.",
+      "full_name": "Bogzx/claude-context-handoff",
+      "url": "https://github.com/Bogzx/claude-context-handoff",
+      "description": "Claude Code hooks: handoff at 400K tokens and herdr takeover by a fresh agent with the same settings",
       "stars": 4,
       "tier": "Hidden Gem (<100⭐)",
-      "category": "general-agent-skills-and-mcp",
+      "category": "coding-and-devtools",
       "security_surface": "Medium",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
+      "language": "Python",
+      "license": "MIT",
       "topics": [],
       "updated": "2026-12-17"
     },
@@ -40230,6 +42414,40 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "kkleyuan/kele-armor",
+      "url": "https://github.com/kkleyuan/kele-armor",
+      "description": "可乐破甲 · DSH 插件 v1.4.0",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "Custom",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "kuugakw/dsh-ai-for-memory",
+      "url": "https://github.com/kuugakw/dsh-ai-for-memory",
+      "description": "Layered project memory for DeepSeek Harness: process log, archive, snapshots, context cleanup/restore, knowledge search, risk-reviewed decisions, and an option…",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "memory-rag-and-knowledge",
+      "security_surface": "Medium",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-memory",
+        "bm25",
+        "compaction",
+        "context-management",
+        "deepseek-harness",
+        "dsh-plugin",
+        "memory"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "Lixiuxiu559/AgentForge",
       "url": "https://github.com/Lixiuxiu559/AgentForge",
       "description": "Project Wiki & engineering workflows for coding agents. 项目知识库、功能实现、调试与代码评审，支持 Codex、Claude Code 和 DeepSeek Harness。",
@@ -40271,6 +42489,23 @@
       "updated": "2025-07-13"
     },
     {
+      "full_name": "opentidehq/opentide",
+      "url": "https://github.com/opentidehq/opentide",
+      "description": "Tooling for agentic detection engineering implementing the opentide specifications",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "systems-rust-and-infra",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "EUPL-1.2",
+      "topics": [
+        "detection-as-code",
+        "detectionops",
+        "python"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "Panahifarah/cloud-ops-skills",
       "url": "https://github.com/Panahifarah/cloud-ops-skills",
       "description": "Safe Cloud Operations via MCP",
@@ -40293,6 +42528,50 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "plurnk/plurnk-service",
+      "url": "https://github.com/plurnk/plurnk-service",
+      "description": "Agentic operating environment and daemon implementing ACPv2, MCP, Agent Skills, OAuth 2.1/WAG, and SQLite sessions.",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "data-databases-and-analytics",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "agent-runtime",
+        "agent-skills",
+        "ai-agents",
+        "coding-agent",
+        "llama-cpp",
+        "llm"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "QuocHuannn/some-uiux",
+      "url": "https://github.com/QuocHuannn/some-uiux",
+      "description": "Open-source UI kit for AI products: 645 React components, blocks, templates and flows for chat, agents, evals and more. shadcn registry, Tailwind v4, MIT.",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "design-creative",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agents",
+        "ai",
+        "components",
+        "design-system",
+        "nextjs",
+        "open-source",
+        "react",
+        "shadcn"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "rydersd/ill_tool",
       "url": "https://github.com/rydersd/ill_tool",
       "description": "MCP server for full Adobe Creative Cloud automation — control Photoshop, Illustrator, Premiere Pro, After Effects, InDesign & more from Claude",
@@ -40304,6 +42583,23 @@
       "license": "MIT",
       "topics": [],
       "updated": "2026-03-29"
+    },
+    {
+      "full_name": "SMhdAsadi/my-skills",
+      "url": "https://github.com/SMhdAsadi/my-skills",
+      "description": "Curated, harness-agnostic agent skills for AI coding assistants, built on the open Agent Skills standard.",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "skills"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "studodoum-sys/DuoM",
@@ -40346,6 +42642,28 @@
         "agentic",
         "agentic-ai",
         "agentic-workflow"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "webkubor/kyvault",
+      "url": "https://github.com/webkubor/kyvault",
+      "description": "Ky for Mac：本地密码管理、私密闪记与图文分享。Kyvault CLI：通过别名向开发工具注入 API Key 和 Token。Local-first password manager and private notes for Mac, with a secret manager CLI for devel…",
+      "stars": 4,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "security-and-re",
+      "security_surface": "Medium",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "api-key-manager",
+        "cli",
+        "credential-manager",
+        "developer-tools",
+        "dotenv",
+        "encryption"
       ],
       "updated": "2026-12-17"
     },
@@ -40596,6 +42914,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "car-mrazomor/nanocode-agent",
+      "url": "https://github.com/car-mrazomor/nanocode-agent",
+      "description": "Small hackable coding agent for the terminal: Claude Max (Agent SDK) or any OpenRouter model. Inspired by 1rgs/nanocode.",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "High",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "cli",
+        "coding-agent",
+        "mcp",
+        "ollama",
+        "openrouter"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "catl24/uxp-plugin-knowledge-graph",
       "url": "https://github.com/catl24/uxp-plugin-knowledge-graph",
       "description": "Adobe UXP Plugin AI Assistant 2026 🤖 / Dev Tools & Spectrum WC Guide",
@@ -40638,6 +42978,27 @@
         "desktop-automation"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "full_name": "eichann/ai-company-builder",
+      "url": "https://github.com/eichann/ai-company-builder",
+      "description": "AI Agent-driven workflow platform for companies",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "agent",
+        "ai",
+        "electron",
+        "hono",
+        "self-hosted",
+        "typescript",
+        "workflow"
+      ],
+      "updated": "2026-12-17"
     },
     {
       "full_name": "ginhoor/gemini-worker-mcp",
@@ -40706,6 +43067,28 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "Hamza-Masuadi/argus-skill",
+      "url": "https://github.com/Hamza-Masuadi/argus-skill",
+      "description": "A design skill for Claude Code, Cursor, Codex and other coding agents. Build responsive interfaces, check the rendered pages and compare before and after scree…",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "design",
+        "design-skill"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "harysuryanto/antigravity-devices",
       "url": "https://github.com/harysuryanto/antigravity-devices",
       "description": "Devices for Antigravity: Control iOS simulators and Android emulators right beside your Antigravity conversation.",
@@ -40728,6 +43111,19 @@
       "updated": "2026-12-17"
     },
     {
+      "full_name": "hauptsacheNet/typo3-agent",
+      "url": "https://github.com/hauptsacheNet/typo3-agent",
+      "description": "Agentic task processing based on the TYPO3 MCP extension.",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "general-agent-skills-and-mcp",
+      "security_surface": "Medium",
+      "language": "PHP",
+      "license": "GPL-2.0",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
       "full_name": "Henry-pigg/Gzhu-campus-skill",
       "url": "https://github.com/Henry-pigg/Gzhu-campus-skill",
       "description": "广州大学校园 Agent Skill",
@@ -40742,6 +43138,19 @@
         "campus-navigation",
         "guangzhou"
       ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "intersystems-ib/iris-interop-skills",
+      "url": "https://github.com/intersystems-ib/iris-interop-skills",
+      "description": "20 Claude Code skills for building InterSystems IRIS for Health Interoperability productions, plus a vendor-neutral best-practices and worked-examples bank. Re…",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "browser-web-and-scraping",
+      "security_surface": "Medium",
+      "language": "ObjectScript",
+      "license": "Custom",
+      "topics": [],
       "updated": "2026-12-17"
     },
     {
@@ -40769,6 +43178,36 @@
       "license": "Apache-2.0",
       "topics": [
         "herdr-mod"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "jthorare/agentic-workflow",
+      "url": "https://github.com/jthorare/agentic-workflow",
+      "description": "Portable Claude Code workflow toolkit: skills, config, repo bootstrapper, and MCP bridge for multi-agent communication",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "C#",
+      "license": "None",
+      "topics": [],
+      "updated": "2026-12-17"
+    },
+    {
+      "full_name": "kintzhao/anySkills",
+      "url": "https://github.com/kintzhao/anySkills",
+      "description": "Claude Code Skills、Agent Skills 和 OpenClaw Skills 的统一集合仓库",
+      "stars": 3,
+      "tier": "Hidden Gem (<100⭐)",
+      "category": "coding-and-devtools",
+      "security_surface": "Medium",
+      "language": "Markdown",
+      "license": "None",
+      "topics": [
+        "agent-skills",
+        "openclaw",
+        "skills"
       ],
       "updated": "2026-12-17"
     },

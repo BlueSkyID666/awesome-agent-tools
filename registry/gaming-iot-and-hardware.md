@@ -2,14 +2,14 @@
 
 > Unity, Unreal, Godot, Minecraft, Home Assistant, Arduino, ESP32, ROS & 3D printing
 >
-> **Auto-updated:** 2026-12-17 10:44 UTC · **Total:** 103 (57 Hidden Gems `<100⭐`, 31 Rising `100–499⭐`, 15 Popular `500+⭐`)
+> **Auto-updated:** 2026-12-17 10:55 UTC · **Total:** 105 (59 Hidden Gems `<100⭐`, 31 Rising `100–499⭐`, 15 Popular `500+⭐`)
 > **Security Reminder:** Auto-discovered third-party repos — especially **Hidden Gems (<100⭐)** — have not been manually audited. Always scan skills/MCPs with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** before installing.
 
 | Repository | Stars | Tier | Security | Lang | License | Updated | Description |
 | :--- | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| [`msitarzewski/agency-agents`](https://github.com/msitarzewski/agency-agents) | 176,576 | Popular (500+⭐) | **Medium** | Shell | MIT | 2026-12-03 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a speciali… |
+| [`msitarzewski/agency-agents`](https://github.com/msitarzewski/agency-agents) | 176,577 | Popular (500+⭐) | **Medium** | Shell | MIT | 2026-12-03 | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a speciali… |
 | [`CoplayDev/unity-mcp`](https://github.com/CoplayDev/unity-mcp) | 16,766 | Popular (500+⭐) | **Medium** | C# | MIT | 2026-12-15 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks… |
-| [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 16,006 | Popular (500+⭐) | **Medium** | Python | Apache-2.0 | 2026-12-16 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more e… |
+| [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 16,008 | Popular (500+⭐) | **Medium** | Python | Apache-2.0 | 2026-12-16 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more e… |
 | [`xinnan-tech/xiaozhi-esp32-server`](https://github.com/xinnan-tech/xiaozhi-esp32-server) | 11,630 | Popular (500+⭐) | **Medium** | JavaScript | MIT | 2026-12-17 | 本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server. |
 | [`homeassistant-ai/ha-mcp`](https://github.com/homeassistant-ai/ha-mcp) | 8,470 | Popular (500+⭐) | **Medium** | Python | MIT | 2026-12-17 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants. |
 | [`Coding-Solo/godot-mcp`](https://github.com/Coding-Solo/godot-mcp) | 7,126 | Popular (500+⭐) | **Medium** | JavaScript | MIT | 2026-04-16 | MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output. |
@@ -64,6 +64,7 @@
 | [`regiellis/godot-mcp-go`](https://github.com/regiellis/godot-mcp-go) | 72 | Hidden Gem (<100⭐) | **High** | HTML | MIT | 2026-12-14 | Build, inspect, test, and debug Godot games from your terminal. Automate repetitive work with scripts, or let an agent use the same commands. No agent, model,… |
 | [`Snodrod/AstraForge`](https://github.com/Snodrod/AstraForge) | 72 | Hidden Gem (<100⭐) | **Medium** | Python | MIT | 2026-12-13 | AstraForge — AI 3D for games. Local studio: image or text → game-ready 3D model, rig, animations, effects, sound, sprites and packages for Godot, Unity, Unreal… |
 | [`pirua-game/ai_game_base_analysis_cli_mcp_tool`](https://github.com/pirua-game/ai_game_base_analysis_cli_mcp_tool) | 71 | Hidden Gem (<100⭐) | **Medium** | Python | Apache-2.0 | 2026-04-12 | Game Codebase Analysis AI Agentic Tool |
+| [`IvanMurzak/Unreal-MCP`](https://github.com/IvanMurzak/Unreal-MCP) | 70 | Hidden Gem (<100⭐) | **Medium** | C++ | Apache-2.0 | 2026-12-17 | AI Game Developer for Unreal Engine — MCP plugin (C++ editor plugin + .NET bridge), unreal-cli, connects Unreal Editor to AI agents via ai-game.dev or a local… |
 | [`Rijalmoneyfinder/mcp-game-asset-forge`](https://github.com/Rijalmoneyfinder/mcp-game-asset-forge) | 69 | Hidden Gem (<100⭐) | **Medium** | HTML | None | 2026-12-17 | MCP: Python Tools for Turning AI Prompts into Game Assets |
 | [`IvanMurzak/Unity-AI-ParticleSystem`](https://github.com/IvanMurzak/Unity-AI-ParticleSystem) | 65 | Hidden Gem (<100⭐) | **Medium** | C# | MIT | 2026-10-16 | MCP Tools for Unity Particle System — create and edit particle effects with AI. |
 | [`Smalldy/godot-bridge`](https://github.com/Smalldy/godot-bridge) | 64 | Hidden Gem (<100⭐) | **Medium** | JavaScript | MIT | 2026-12-02 | DSH (DeepSeek Harness) plugin that launches and drives a running Godot 4.x game through its in-game TCP interaction server — replaces the godot-mcp MCP server… |
@@ -110,3 +111,4 @@
 | [`Defozo/ddc-ci-control-bridge`](https://github.com/Defozo/ddc-ci-control-bridge) | 7 | Hidden Gem (<100⭐) | **Medium** | TypeScript | MIT | 2026-02-02 | Control monitor brightness, contrast, power, and input via DDC/CI. Includes Model Context Protocol (MCP) server for AI integration and MQTT client for IoT auto… |
 | [`embedded-purdue/IntelliThings`](https://github.com/embedded-purdue/IntelliThings) | 7 | Hidden Gem (<100⭐) | **Medium** | Rust | None | 2026-12-12 | From IoT to AIoT: ESP32-C6 sensor nodes, Home Assistant and an LLM agent that acts through MCP |
 | [`altendky/hamster-mcp`](https://github.com/altendky/hamster-mcp) | 6 | Hidden Gem (<100⭐) | **Medium** | Python | Apache-2.0 | 2026-12-17 | Full AI debugging and maintenance access to your Home Assistant via MCP |
+| [`huangjunxiang1/UnityWork`](https://github.com/huangjunxiang1/UnityWork) | 5 | Hidden Gem (<100⭐) | **Medium** | C# | None | 2026-12-17 | This is a Unity FrameWork |
