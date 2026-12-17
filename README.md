@@ -6,12 +6,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Tools](https://img.shields.io/badge/Cataloged_Tools-35-brightgreen.svg)](./INDEX.md)
-[![Categories](https://img.shields.io/badge/Categories-7-orange.svg)](#-browse-by-category)
+[![Categories](https://img.shields.io/badge/Categories-7-orange.svg)](#browse-by-category)
 [![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](./TEMPLATE.md)
 
-[Quick Start](#-quick-start) · [How It Works](#-how-ai-agents-use-this-repo) · [Browse Catalog](#-browse-by-category) · [Security Protocol](#-built-in-security--risk-protocol) · [Contributing](#-contributing)
+[Quick Start](#quick-start) · [How It Works](#how-ai-agents-use-this-repo) · [Browse Catalog](#browse-by-category) · [Security Protocol](#built-in-security--risk-protocol) · [Contributing](#contributing)
 
 </div>
 
