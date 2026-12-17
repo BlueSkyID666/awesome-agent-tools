@@ -8,7 +8,7 @@
 - Layer 2 (Global Auto-Discovered Registry — 14 domains & Hidden Gems <500⭐): For niche apps or hidden gems not in Layer 1, scan registry/REGISTRY_INDEX.md and open only the matching registry/<domain>.md file (or run scripts/search.py).
 - When 2+ tools match: recommend the best pick, list alternatives, and compare strengths, trade-offs, and security risk.
 - When only 1 tool matches: state it is the sole match and STILL report its Security & Risk Verdict.
-- Always advise scanning third-party skills/MCPs with NVIDIA/SkillSpector before installing, and sandboxing High-risk tools with NVIDIA/OpenShell or NVIDIA/NemoClaw.
+- Always run a live security scan with NVIDIA SkillSpector (`skillspector scan <repo-url> --no-llm`) when installed — or instruct the user how to run it before installing any recommended skill/MCP — and recommend NVIDIA/OpenShell for High-risk tools.
 
 ## Core Files
 - [SKILL.md](SKILL.md): Mandatory AI agent recommendation, comparison, and security-check protocol.
@@ -17,6 +17,7 @@
 - [TEMPLATE.md](TEMPLATE.md): Standard schema for adding new entries.
 - [registry/REGISTRY_INDEX.md](registry/REGISTRY_INDEX.md): Auto-discovered global index across 14 domains (including Hidden Gems <100⭐ and Rising 100–499⭐), updated daily via GitHub Actions.
 - [scripts/search.py](scripts/search.py): Fast zero-dependency CLI to search the global registry locally.
+- [scripts/verify_skill.py](scripts/verify_skill.py): On-demand live security scanner wrapper powered by NVIDIA SkillSpector.
 
 ## Categories
 - [Agent Workflows & Orchestration](categories/agent-workflows-and-orchestration.md): Superpowers, Addy Osmani Agent Skills, Anthropic Official Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify.

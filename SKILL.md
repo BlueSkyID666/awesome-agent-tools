@@ -33,9 +33,30 @@ When a user asks you to find or recommend an AI skill, MCP server, CLI, or GitHu
 
 ---
 
-## Step 3: Mandatory Security & Safety Check
+## Step 3: Mandatory Live Security Scan & Privilege Check
 
-For **every** recommended tool (whether 1 tool or 5 tools), always report its **Security Surface**:
+Never treat a catalog listing or static risk tier as proof that a third-party repository is currently safe — upstream commits can introduce prompt injections or malware at any time.
+
+For **every** recommended repository (whether 1 match or multiple matches), do **both**:
+
+### 3A. Live Verification via NVIDIA SkillSpector (Preferred)
+1. Check if `skillspector` ([NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)) is installed in the user's shell (`command -v skillspector` or `Get-Command skillspector`).
+2. **If `skillspector` IS installed:** Run a live scan on the recommended GitHub repository **right now** before telling the user to install it:
+   ```bash
+   skillspector scan https://github.com/<owner>/<repo> --no-llm --format markdown
+   ```
+   *(Or run `python scripts/verify_skill.py https://github.com/<owner>/<repo>`.)*
+   Report the **actual SkillSpector verdict and any findings** (prompt injection, data exfiltration, MCP tool poisoning, OSV.dev supply-chain CVEs) directly to the user.
+3. **If `skillspector` is NOT installed:**
+   - Clearly label the security section as **"Privilege Surface Only — Not Live-Scanned Yet"** (never claim a repo is verified safe without scanning).
+   - Provide the exact 2-line command so the user (or you, with their permission) can run a live scan immediately:
+     ```bash
+     uv tool install git+https://github.com/NVIDIA/skillspector.git
+     skillspector scan https://github.com/<owner>/<repo> --no-llm
+     ```
+
+### 3B. Privilege & Security Surface Tier
+Always state the tool's **Security Surface** (what permissions it needs if installed):
 
 | Risk Tier | Meaning | Typical Examples |
 | :--- | :--- | :--- |
@@ -43,10 +64,7 @@ For **every** recommended tool (whether 1 tool or 5 tools), always report its **
 | **Medium** | Local CLI/library, file-system access, local indexing, or controlled MCP server without broad OS/session privileges. | `Archify`, `Context Mode`, `Context7`, `Obsidian Skills`, `yt-dlp`, `Ghidra` |
 | **High** | Executes arbitrary shell/code, reuses logged-in browser sessions, performs live network/pentest actions, or controls host devices. | `OpenCLI`, `Browser-Use`, `ARTEX`, `REA`, `Orca`, `T3 Code`, `scrcpy` |
 
-### Required Security Advice for Users
-- **Never guarantee a third-party GitHub repo is 100% safe without verification** — upstream commits can change over time.
-- **Before installing any third-party `SKILL.md`, plugin, or MCP server**, advise the user to scan it with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** (`NVIDIA/SkillSpector`) to catch hidden prompt injections, data exfiltration, tool poisoning, and supply-chain risks.
-- **For Medium/High-risk tools that execute shell commands, access files, or touch authenticated sessions**, recommend isolating execution inside **[NVIDIA OpenShell](https://github.com/ai-openshell/openshell)** (kernel-level Landlock/seccomp sandbox) or **[NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)**, and adding **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** for prompt/tool-call policy enforcement.
+- **For Medium/High-risk tools or `<100⭐` Hidden Gems:** Also recommend isolating execution inside **[NVIDIA OpenShell](https://github.com/ai-openshell/openshell)** (kernel-level Landlock/seccomp sandbox) or **[NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)**, and adding **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** for prompt/tool-call policy enforcement.
 
 ---
 

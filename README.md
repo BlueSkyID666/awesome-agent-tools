@@ -12,7 +12,7 @@
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](./TEMPLATE.md)
 
-[Quick Start](#quick-start) · [How It Works](#how-ai-agents-use-this-repo) · [Browse Catalog](#browse-by-category) · [Security Protocol](#built-in-security--risk-protocol) · [Contributing](#contributing)
+[Quick Start](#quick-start) · [How It Works](#how-ai-agents-use-this-repo) · [Browse Catalog](#browse-by-category) · [Security Protocol](#built-in-security--live-verification-protocol) · [Contributing](#contributing)
 
 </div>
 
@@ -96,9 +96,21 @@ Beyond our 39 hand-compared picks, a daily **GitHub Actions crawler** ([`.github
 
 ---
 
-## Built-In Security & Risk Protocol
+## Built-In Security & Live Verification Protocol
 
-Third-party skills and MCP servers often run with implicit trust. Every tool in [`INDEX.md`](./INDEX.md) is tagged with a **Security Surface** tier, and [`SKILL.md`](./SKILL.md) requires AI agents to report it on every recommendation:
+Third-party skills and MCP servers often run with implicit trust — and upstream commits can change at any time. That's why [`SKILL.md`](./SKILL.md) combines **static Privilege Surface ratings** with **on-demand live scanning via [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)**:
+
+```bash
+# Install NVIDIA SkillSpector once (Python 3.12+ & uv)
+uv tool install git+https://github.com/NVIDIA/skillspector.git
+
+# Live-scan any recommended GitHub repo before installing it
+skillspector scan https://github.com/<owner>/<repo> --no-llm
+# Or via the helper script in this repo:
+python scripts/verify_skill.py https://github.com/<owner>/<repo>
+```
+
+When `skillspector` is available, AI agents using this repo will **automatically scan recommended repositories live** for prompt injection, data exfiltration, MCP tool poisoning, and OSV.dev CVEs before you install them.
 
 | Tier | Access Profile | Recommended Precaution |
 | :--- | :--- | :--- |
@@ -120,7 +132,7 @@ awesome-agent-tools/
 ├── LICENSE          # MIT License
 ├── categories/      # Layer 1: Deep-dive entries, trade-offs & comparison matrices
 ├── registry/        # Layer 2: Daily auto-discovered global index (14 domains + catalog.json)
-├── scripts/         # discover.py (GitHub API crawler) & search.py (local CLI search)
+├── scripts/         # discover.py (crawler), search.py (CLI search) & verify_skill.py (live SkillSpector wrapper)
 └── .github/workflows/
     └── discover.yml # Daily GitHub Actions auto-discovery & auto-commit job
 ```
