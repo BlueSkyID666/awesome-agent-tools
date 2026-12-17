@@ -215,6 +215,22 @@ DISCOVERY_QUERIES: list[tuple[str, int]] = [
     ('"home assistant" mcp stars:>=3 archived:false fork:false', 60),
     ('playwright mcp stars:>=5 archived:false fork:false', 60),
     ('"agent memory" mcp stars:>=5 archived:false fork:false', 60),
+    # --- Popular (1k+), Giant (10k+), and Mega Popular (100k+) AI & Agent Tools ---
+    ('topic:ai-agents stars:>=10000 archived:false fork:false', 100),
+    ('topic:ai-agents stars:1000..9999 archived:false fork:false', 100),
+    ('topic:ai-agent stars:>=1000 archived:false fork:false', 100),
+    ('topic:llm stars:>=10000 archived:false fork:false', 100),
+    ('topic:llm stars:1000..9999 archived:false fork:false', 100),
+    ('topic:mcp stars:>=1000 archived:false fork:false', 100),
+    ('topic:rag stars:>=1000 archived:false fork:false', 100),
+    ('topic:ollama stars:>=1000 archived:false fork:false', 80),
+    ('topic:claude stars:>=1000 archived:false fork:false', 80),
+    ('topic:coding-assistant stars:>=1000 archived:false fork:false', 80),
+    ('topic:workflow-automation stars:>=1000 archived:false fork:false', 80),
+    ('topic:browser-automation stars:>=1000 archived:false fork:false', 80),
+    ('topic:reverse-engineering stars:>=1000 archived:false fork:false', 80),
+    ('topic:ai stars:>=50000 archived:false fork:false', 100),
+    ('topic:artificial-intelligence stars:>=50000 archived:false fork:false', 100),
 ]
 
 SPAM_PATTERNS = re.compile(
@@ -272,11 +288,15 @@ def classify_category(repo: dict[str, Any]) -> str:
 
 
 def classify_star_tier(stars: int) -> str:
-    if stars < 100:
-        return "Hidden Gem (<100⭐)"
-    if stars < 500:
-        return "Rising (100–499⭐)"
-    return "Popular (500+⭐)"
+    if stars >= 100_000:
+        return "Mega Popular (100k+⭐)"
+    if stars >= 10_000:
+        return "Giant (10k–99k⭐)"
+    if stars >= 1_000:
+        return "Popular (1k–9.9k⭐)"
+    if stars >= 100:
+        return "Rising (100–999⭐)"
+    return "Hidden Gem (<100⭐)"
 
 
 def classify_security_surface(repo: dict[str, Any]) -> str:
@@ -350,9 +370,17 @@ def normalize_entry(item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def run_discovery(max_queries: int | None, per_page: int, pause_seconds: float, token: str | None) -> dict[str, dict[str, Any]]:
+def run_discovery(
+    max_queries: int | None,
+    per_page: int,
+    pause_seconds: float,
+    token: str | None,
+    start_index: int = 0,
+) -> dict[str, dict[str, Any]]:
     catalog = load_existing_catalog()
-    queries = DISCOVERY_QUERIES[:max_queries] if max_queries else DISCOVERY_QUERIES
+    queries = DISCOVERY_QUERIES[start_index:]
+    if max_queries:
+        queries = queries[:max_queries]
 
     for idx, (query, limit) in enumerate(queries, start=1):
         fetch_count = min(per_page, limit)
@@ -400,6 +428,10 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
     now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     all_repos = sorted(catalog.values(), key=lambda r: (-r["stars"], r["full_name"].lower()))
 
+    # Refresh tier labels for any previously cached repos so all entries use the 5-tier scale
+    for r in all_repos:
+        r["tier"] = classify_star_tier(int(r.get("stars", 0)))
+
     # 1. Machine-readable JSON index
     CATALOG_JSON.write_text(
         json.dumps(
@@ -421,19 +453,23 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
         by_cat[cat].append(repo)
 
     index_rows: list[str] = []
+    total_mega = sum(1 for r in all_repos if r["stars"] >= 100_000)
+    total_giant = sum(1 for r in all_repos if 10_000 <= r["stars"] < 100_000)
+    total_popular = sum(1 for r in all_repos if 1_000 <= r["stars"] < 10_000)
+    total_rising = sum(1 for r in all_repos if 100 <= r["stars"] < 1_000)
     total_gems = sum(1 for r in all_repos if r["stars"] < 100)
-    total_rising = sum(1 for r in all_repos if 100 <= r["stars"] < 500)
-    total_popular = sum(1 for r in all_repos if r["stars"] >= 500)
 
-    # 1b. Tiny stats.json for Shields.io dynamic badges (stays <250 bytes forever)
+    # 1b. Tiny stats.json for Shields.io dynamic badges (stays <300 bytes forever)
     STATS_JSON.write_text(
         json.dumps(
             {
                 "updated_at": now_iso,
                 "total": len(all_repos),
-                "hidden_gems": total_gems,
-                "rising": total_rising,
+                "mega_popular": total_mega,
+                "giant": total_giant,
                 "popular": total_popular,
+                "rising": total_rising,
+                "hidden_gems": total_gems,
                 "domains": len(CATEGORIES),
             },
             indent=2,
@@ -443,12 +479,14 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
 
     for slug, meta in CATEGORIES.items():
         repos = by_cat[slug]
+        mega = sum(1 for r in repos if r["stars"] >= 100_000)
+        giant = sum(1 for r in repos if 10_000 <= r["stars"] < 100_000)
+        pop = sum(1 for r in repos if 1_000 <= r["stars"] < 10_000)
+        rising = sum(1 for r in repos if 100 <= r["stars"] < 1_000)
         gems = sum(1 for r in repos if r["stars"] < 100)
-        rising = sum(1 for r in repos if 100 <= r["stars"] < 500)
-        pop = sum(1 for r in repos if r["stars"] >= 500)
 
         index_rows.append(
-            f"| **{meta['title']}** | {len(repos)} | {gems} | {rising} | {pop} | [`{slug}.md`](./{slug}.md) |"
+            f"| **{meta['title']}** | {len(repos)} | {mega} | {giant} | {pop} | {rising} | {gems} | [`{slug}.md`](./{slug}.md) |"
         )
 
         lines = [
@@ -456,8 +494,8 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
             "",
             f"> {meta['desc']}",
             ">",
-            f"> **Auto-updated:** {now_iso} · **Total:** {len(repos)} ({gems} Hidden Gems `<100⭐`, {rising} Rising `100–499⭐`, {pop} Popular `500+⭐`)",
-            "> **Security Reminder:** Auto-discovered third-party repos — especially **Hidden Gems (<100⭐)** — have not been manually audited. Always scan skills/MCPs with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** before installing.",
+            f"> **Auto-updated:** {now_iso} · **Total:** {len(repos)} ({mega} Mega `100k+⭐`, {giant} Giant `10k–99k⭐`, {pop} Popular `1k–9.9k⭐`, {rising} Rising `100–999⭐`, {gems} Hidden Gems `<100⭐`)",
+            "> **Security Reminder:** Auto-discovered third-party repos have not been manually audited. Always run a live scan with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** (`skillspector scan <repo-url> --no-llm`) before installing.",
             "",
             "| Repository | Stars | Tier | Security | Lang | License | Updated | Description |",
             "| :--- | ---: | :--- | :--- | :--- | :--- | :--- | :--- |",
@@ -474,12 +512,12 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
         "# Global Auto-Discovered Registry Index",
         "",
         f"> **Last Auto-Scan:** {now_iso} · **Total Indexed Repos:** **{len(all_repos):,}** across **{len(CATEGORIES)} domains**",
-        f"> **Breakdown:** {total_gems:,} Hidden Gems (`<100⭐`) · {total_rising:,} Rising (`100–499⭐`) · {total_popular:,} Popular (`500+⭐`)",
+        f"> **Breakdown:** {total_mega:,} Mega (`100k+⭐`) · {total_giant:,} Giant (`10k–99k⭐`) · {total_popular:,} Popular (`1k–9.9k⭐`) · {total_rising:,} Rising (`100–999⭐`) · {total_gems:,} Hidden Gems (`<100⭐`)",
         ">",
-        "> **For AI Agents:** Check Layer 1 ([`INDEX.md`](../INDEX.md)) for deeply compared curated picks first. For niche apps or `<500⭐` Hidden Gems, open **only** the matching domain file below (or run `python scripts/search.py \"<query>\"`). Always report Security Surface and advise scanning with **`NVIDIA/SkillSpector`** before install.",
+        "> **For AI Agents:** Check Layer 1 ([`INDEX.md`](../INDEX.md)) for deeply compared curated picks first. For niche apps, `<100⭐` Hidden Gems, or `1k–100k+⭐` Popular/Giant tools, open **only** the matching domain file below (or run `python scripts/search.py \"<query>\"`). Always run/advise a live scan with **`NVIDIA/SkillSpector`** before install.",
         "",
-        "| Domain | Total | Hidden Gems (<100⭐) | Rising (100–499⭐) | Popular (500+⭐) | File |",
-        "| :--- | ---: | ---: | ---: | ---: | :--- |",
+        "| Domain | Total | 100k+⭐ | 10k–99k⭐ | 1k–9.9k⭐ | 100–999⭐ | <100⭐ | File |",
+        "| :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |",
         *index_rows,
         "",
     ]
@@ -489,6 +527,7 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Auto-discover AI agent skills & MCP repos on GitHub.")
+    parser.add_argument("--start-index", type=int, default=0, help="Start from a specific query index (0-based).")
     parser.add_argument("--max-queries", type=int, default=None, help="Limit number of search queries (useful for local tests).")
     parser.add_argument("--per-page", type=int, default=100, help="Results per query (max 100).")
     parser.add_argument("--pause", type=float, default=2.2, help="Seconds to pause between API calls.")
@@ -499,7 +538,7 @@ def main() -> None:
     if not token:
         print("Notice: GITHUB_TOKEN not set; running with conservative rate-limit pacing.", flush=True)
 
-    catalog = run_discovery(args.max_queries, args.per_page, pause, token)
+    catalog = run_discovery(args.max_queries, args.per_page, pause, token, args.start_index)
     write_outputs(catalog)
 
 
