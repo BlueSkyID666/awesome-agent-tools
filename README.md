@@ -1,64 +1,126 @@
+<div align="center">
+
 # Awesome Agent Tools
 
-A curated, AI-readable directory of open-source **AI agent skills, MCP servers, CLIs, and developer tools**.
+**An AI-readable directory of open-source AI agent skills, MCP servers, CLIs, and developer tools — built with discovery keywords, side-by-side comparisons, and security risk ratings.**
 
-Every entry includes **AI discovery keywords**, **purpose**, **when to use**, **when not to use**, and **side-by-side comparisons** against similar tools so both humans and AI agents can pick the right tool fast.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Tools](https://img.shields.io/badge/Cataloged_Tools-35-brightgreen.svg)](./INDEX.md)
+[![Categories](https://img.shields.io/badge/Categories-7-orange.svg)](#-browse-by-category)
+[![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
+[![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](./TEMPLATE.md)
 
----
+[Quick Start](#-quick-start) · [How It Works](#-how-ai-agents-use-this-repo) · [Browse Catalog](#-browse-by-category) · [Security Protocol](#-built-in-security--risk-protocol) · [Contributing](#-contributing)
 
-## How to Use This Repo With Your AI
-
-Point your AI assistant (Claude Code, Cursor, Gemini CLI, Codex, Antigravity, etc.) to this repository and ask:
-
-> *"Check `INDEX.md` (or `llms.txt`) in this repo and recommend the best skill or GitHub tool for [your goal]. Compare the top options and tell me which one fits best."*
-
-### Recommended Lookup Flow for AI Agents
-1. Follow the mandatory protocol in [`SKILL.md`](./SKILL.md) (you can also install this repo directly as an agent skill!).
-2. Read [`llms.txt`](./llms.txt) or [`INDEX.md`](./INDEX.md) first to match user intent against keywords, categories, and **Security Surface** ratings.
-3. Open only the relevant file(s) inside [`categories/`](./categories/) to avoid wasting context tokens.
-4. Always present a **Comparison Matrix** when multiple tools match, and **always report the Security & Risk Verdict** (even when only one tool matches), advising users to scan third-party skills/MCPs with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** before installing.
+</div>
 
 ---
 
-## Repository Structure
+## Why This Repo Exists
+
+Most `awesome-*` lists are just giant walls of uncompared links. **Awesome Agent Tools** is structured specifically so **both humans and AI coding agents** can find the right tool in seconds without burning context tokens:
+
+- **Built for AI Discovery (`llms.txt` + `INDEX.md`)** — Every tool includes curated AI keywords, *When to Use*, and *When NOT to Use* rules so agents only open the exact category file they need.
+- **Side-by-Side Comparisons** — Overlapping tools (e.g., *Superpowers vs. Orca vs. T3 Code*, *Stop-Slop vs. Humanizer vs. Unslop*, *Hindsight vs. Mem0*) are compared head-to-head with a quick decision guide.
+- **Security-First Recommendations (`SKILL.md`)** — Every entry carries a **Security Surface** rating (`Low` / `Medium` / `High`), and AI agents are instructed to report risks even on single-tool matches and advise pre-install scanning with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)**.
+
+---
+
+## Quick Start
+
+### Option 1 — Ask Your AI Directly
+Point **Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf, or Antigravity** to this repo and paste:
 
 ```text
-.
-├── README.md        # Overview and usage instructions
-├── SKILL.md         # AI Agent recommendation, comparison & security-check protocol
-├── llms.txt         # Compact machine-readable map for AI agents
-├── INDEX.md         # Master directory of all 35 tools, keywords & security ratings
-├── TEMPLATE.md      # Standard template for adding new skills or tools
-└── categories/
-    ├── agent-workflows-and-orchestration.md
-    ├── ui-design-and-anti-slop.md
-    ├── security-and-reverse-engineering.md
-    ├── cli-web-and-automation.md
-    ├── memory-and-knowledge.md
-    ├── local-models-and-training.md
-    └── media-and-video.md
+Use https://github.com/sagara-ds/awesome-agent-tools (follow SKILL.md and INDEX.md) to find the best AI skill or GitHub tool for [describe your task]. Compare the top options and include the security/risk verdict for each.
+```
+
+### Option 2 — Install This Repo as an Agent Skill
+Because this repository ships a root [`SKILL.md`](./SKILL.md), you can install it directly into your agent harness so it automatically knows how to search, compare, and security-check tools for you:
+
+```bash
+npx skills add sagara-ds/awesome-agent-tools
+```
+
+Or clone it locally:
+
+```bash
+git clone https://github.com/sagara-ds/awesome-agent-tools.git
 ```
 
 ---
 
-## Categories
+## How AI Agents Use This Repo
 
-| Category | Tools Included | File |
+```mermaid
+flowchart LR
+    U["User asks AI:<br/>'Find a skill for X'"] --> S["Read SKILL.md & llms.txt<br/>(Protocol + Repo Map)"]
+    S --> I["Scan INDEX.md<br/>(Keywords + Security Surface)"]
+    I --> C["Open 1 matching file<br/>in categories/*.md"]
+    C --> R["Output:<br/>1. Top Pick & Alternatives<br/>2. Comparison Table<br/>3. Security Verdict & SkillSpector Tip"]
+```
+
+---
+
+## Browse by Category
+
+> Looking for everything in one scannable table with AI keywords and risk tiers? Open **[`INDEX.md`](./INDEX.md)**.
+
+| Category | Count | Highlighted Tools | Catalog |
+| :--- | :---: | :--- | :--- |
+| **Agent Workflows & Orchestration** | 9 | Superpowers, Anthropic Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify | [`agent-workflows-and-orchestration.md`](./categories/agent-workflows-and-orchestration.md) |
+| **Security & Reverse Engineering** | 9 | NVIDIA SkillSpector, NVIDIA garak, NVIDIA NemoClaw, NVIDIA OpenShell, NVIDIA NeMo Guardrails, REA, Ghidra, Cloudflare Security Audit, ARTEX | [`security-and-reverse-engineering.md`](./categories/security-and-reverse-engineering.md) |
+| **CLI, Web & Automation** | 6 | CLI-Anything, OpenCLI, Browser-Use, Playwright MCP, Scrapling, scrcpy | [`cli-web-and-automation.md`](./categories/cli-web-and-automation.md) |
+| **UI Design & Anti-Slop** | 5 | Awesome DESIGN.md, Unslop, Anti-Slop, Stop-Slop, Humanizer | [`ui-design-and-anti-slop.md`](./categories/ui-design-and-anti-slop.md) |
+| **Memory & Knowledge** | 3 | Hindsight, Mem0, Obsidian Skills | [`memory-and-knowledge.md`](./categories/memory-and-knowledge.md) |
+| **Media & Video** | 2 | yt-dlp, AutoClip | [`media-and-video.md`](./categories/media-and-video.md) |
+| **Local Models & Training** | 1 | Unsloth | [`local-models-and-training.md`](./categories/local-models-and-training.md) |
+
+---
+
+## Built-In Security & Risk Protocol
+
+Third-party skills and MCP servers often run with implicit trust. Every tool in [`INDEX.md`](./INDEX.md) is tagged with a **Security Surface** tier, and [`SKILL.md`](./SKILL.md) requires AI agents to report it on every recommendation:
+
+| Tier | Access Profile | Recommended Precaution |
 | :--- | :--- | :--- |
-| **Agent Workflows & Orchestration** | Superpowers, Anthropic Official Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify | [`categories/agent-workflows-and-orchestration.md`](./categories/agent-workflows-and-orchestration.md) |
-| **UI Design & Anti-Slop** | Awesome DESIGN.md, Unslop, Anti-Slop, Stop-Slop, Humanizer | [`categories/ui-design-and-anti-slop.md`](./categories/ui-design-and-anti-slop.md) |
-| **Security & Reverse Engineering** | NVIDIA SkillSpector, NVIDIA garak, NVIDIA NemoClaw, NVIDIA OpenShell, NVIDIA NeMo Guardrails, REA, Ghidra, Cloudflare Security Audit Skill, ARTEX | [`categories/security-and-reverse-engineering.md`](./categories/security-and-reverse-engineering.md) |
-| **CLI, Web & Automation** | CLI-Anything, OpenCLI, Browser-Use, Playwright MCP, Scrapling, scrcpy | [`categories/cli-web-and-automation.md`](./categories/cli-web-and-automation.md) |
-| **Memory & Knowledge** | Hindsight, Mem0, Obsidian Skills | [`categories/memory-and-knowledge.md`](./categories/memory-and-knowledge.md) |
-| **Local Models & Training** | Unsloth | [`categories/local-models-and-training.md`](./categories/local-models-and-training.md) |
-| **Media & Video** | yt-dlp, AutoClip | [`categories/media-and-video.md`](./categories/media-and-video.md) |
+| **Low** | Plain Markdown instructions, design tokens, or read-only docs lookup | Scan `SKILL.md` for hidden prompt injections with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** |
+| **Medium** | Local CLI/library, filesystem read/write, local indexing, or scoped MCP server | Review permissions + scan with **NVIDIA SkillSpector** before installing |
+| **High** | Shell/code execution, logged-in browser session reuse, device control, or active pentesting | Run inside **[NVIDIA OpenShell](https://github.com/ai-openshell/openshell)** / **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** kernel sandboxes + **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** |
+
+---
+
+## Repository Layout
+
+```text
+awesome-agent-tools/
+├── README.md        # Project overview & quick start
+├── SKILL.md         # Mandatory AI agent recommendation & security protocol
+├── llms.txt         # Compact machine-readable map for LLMs
+├── INDEX.md         # Master table of all 35 tools, keywords & risk tiers
+├── TEMPLATE.md      # Standard schema for contributing new tools
+├── LICENSE          # MIT License
+└── categories/      # Deep-dive entries, trade-offs & comparison matrices
+```
 
 ---
 
 ## Contributing
 
-Want to add a new skill or GitHub repository? Follow the format in [`TEMPLATE.md`](./TEMPLATE.md), add the entry to the appropriate file under `categories/`, update the category's comparison table, and register its keywords in `INDEX.md` and `llms.txt`.
+Know an awesome open-source AI skill, MCP server, or developer CLI that belongs here?
+
+1. Follow the standard schema in [`TEMPLATE.md`](./TEMPLATE.md) (including **AI Keywords**, **Security Surface**, and *When to Use / When NOT to Use*).
+2. Add your entry to the matching file under [`categories/`](./categories/) and update its **Comparison Matrix**.
+3. Register the tool in [`INDEX.md`](./INDEX.md) and [`llms.txt`](./llms.txt), then open a Pull Request.
+
+---
 
 ## License
 
-This catalog is licensed under the **MIT License**. Individual third-party repositories listed here remain under their respective original licenses.
+This catalog is licensed under the **[MIT License](./LICENSE)**. Individual third-party repositories linked inside remain under their respective original licenses.
+
+<div align="center">
+  <br />
+  <sub>If this directory saves you or your AI agent time, consider giving it a ⭐ to help others discover it.</sub>
+</div>
