@@ -28,6 +28,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_DIR = ROOT / "registry"
 CATALOG_JSON = REGISTRY_DIR / "catalog.json"
+STATS_JSON = REGISTRY_DIR / "stats.json"
 REGISTRY_INDEX_MD = REGISTRY_DIR / "REGISTRY_INDEX.md"
 
 SELF_REPO = "sagara-ds/awesome-agent-tools"
@@ -423,6 +424,22 @@ def write_outputs(catalog: dict[str, dict[str, Any]]) -> None:
     total_gems = sum(1 for r in all_repos if r["stars"] < 100)
     total_rising = sum(1 for r in all_repos if 100 <= r["stars"] < 500)
     total_popular = sum(1 for r in all_repos if r["stars"] >= 500)
+
+    # 1b. Tiny stats.json for Shields.io dynamic badges (stays <250 bytes forever)
+    STATS_JSON.write_text(
+        json.dumps(
+            {
+                "updated_at": now_iso,
+                "total": len(all_repos),
+                "hidden_gems": total_gems,
+                "rising": total_rising,
+                "popular": total_popular,
+                "domains": len(CATEGORIES),
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
 
     for slug, meta in CATEGORIES.items():
         repos = by_cat[slug]

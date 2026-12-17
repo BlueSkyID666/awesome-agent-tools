@@ -6,8 +6,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Curated Picks](https://img.shields.io/badge/Curated_Picks-39-brightgreen.svg)](./INDEX.md)
-[![Global Registry](https://img.shields.io/badge/Auto--Discovered-2%2C066_Repos-10b981.svg)](./registry/REGISTRY_INDEX.md)
-[![Hidden Gems](https://img.shields.io/badge/Hidden_Gems_%3C100%E2%AD%90-833-f59e0b.svg)](./registry/REGISTRY_INDEX.md)
+[![Global Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.total&label=Auto-Discovered&suffix=%20Repos&color=10b981)](./registry/REGISTRY_INDEX.md)
+[![Hidden Gems](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.hidden_gems&label=Hidden%20Gems%20%3C100%E2%AD%90&color=f59e0b)](./registry/REGISTRY_INDEX.md)
 [![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](./TEMPLATE.md)
