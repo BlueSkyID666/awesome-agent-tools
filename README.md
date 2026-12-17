@@ -17,7 +17,7 @@
 [![Rising 100-999](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.rising&label=100%E2%80%93999%E2%AD%90&color=14b8a6)](./registry/REGISTRY_INDEX.md)
 [![Hidden Gems <100](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsagara-ds%2Fawesome-agent-tools%2Fmain%2Fregistry%2Fstats.json&query=%24.hidden_gems&label=Hidden%20Gems%20%3C100%E2%AD%90&color=f59e0b)](./registry/REGISTRY_INDEX.md)
 
-[Quick Start](#quick-start) · [How It Works](#how-ai-agents-use-this-repo) · [Browse Catalog](#browse-by-category) · [Security Protocol](#built-in-security--live-verification-protocol) · [Contributing](#contributing)
+[Live Web Search](https://sagara-ds.github.io/awesome-agent-tools/) · [Quick Start](#quick-start) · [How It Works](#how-ai-agents-use-this-repo) · [Browse Catalog](#browse-by-category) · [Security Protocol](#built-in-security--live-verification-protocol) · [Contributing](#contributing)
 
 </div>
 
@@ -91,6 +91,7 @@ flowchart LR
 
 Beyond our 40 hand-compared picks, a daily **GitHub Actions crawler** ([`.github/workflows/discover.yml`](./.github/workflows/discover.yml)) scans GitHub globally for `SKILL.md` and `mcp-server` repositories across **14 real-world domains**, filtering out forks, archived repos, and spam while tagging **Hidden Gems (`<100⭐`)** and **Rising (`100–499⭐`)** projects.
 
+- **Live Web Search UI:** **[sagara-ds.github.io/awesome-agent-tools](https://sagara-ds.github.io/awesome-agent-tools/)** *(instant search, 5-tier star filter, Hidden Gems toggle & 1-click AI Prompt / SkillSpector scan copy)*
 - **Browse all 14 domains:** [`registry/REGISTRY_INDEX.md`](./registry/REGISTRY_INDEX.md)
 - **Search locally in milliseconds (zero dependencies):**
   ```bash
