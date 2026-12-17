@@ -7,6 +7,7 @@ Copy this structure when adding a new tool or skill to a file under `categories/
 - **GitHub:** https://github.com/owner/repo
 - **Creator / Maintainer:** Name or organization
 - **Type:** Agent Skill | MCP Server | CLI | Desktop App | Framework
+- **Security Surface:** Low | Medium | High (briefly note required access: e.g., Markdown-only, local CLI/files, shell execution, logged-in browser session)
 - **Keywords (for AI):** `keyword-1`, `keyword-2`, `keyword-3`, `synonym-1`, `use-case-1`
 - **Compatibility:** Claude Code, Cursor, Codex CLI, Gemini CLI, etc. (or N/A for standalone tools)
 - **Purpose:** One or two clear sentences explaining what it does and what problem it solves.

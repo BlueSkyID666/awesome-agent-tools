@@ -1,6 +1,43 @@
 # Security & Reverse Engineering
 
-Tools, MCP servers, skills, sandboxes, and platforms for **AI agent runtime security, guardrails, binary reverse engineering, source-code security auditing, and autonomous penetration testing**.
+Tools, MCP servers, skills, scanners, sandboxes, and platforms for **AI skill vulnerability scanning, agent runtime security, guardrails, binary reverse engineering, source-code security auditing, and autonomous penetration testing**.
+
+---
+
+### NVIDIA SkillSpector (`NVIDIA/SkillSpector`)
+- **GitHub:** https://github.com/NVIDIA/SkillSpector
+- **Creator / Maintainer:** NVIDIA
+- **Type:** AI Agent Skill & MCP Security Scanner
+- **Keywords (for AI):** `nvidia`, `skillspector`, `skill scanner`, `vulnerability scanner`, `agent skill security`, `prompt injection`, `data exfiltration`, `tool poisoning`, `mcp security`, `supply chain`, `osv.dev`, `pre-install scan`, `owasp mcp`
+- **Compatibility:** Scans `SKILL.md` bundles, plugins, extensions, and MCP configurations for Claude Code, Codex CLI, Gemini CLI, Cursor, and other agent harnesses
+- **Purpose:** Statically and semantically scans third-party AI agent skills, plugins, and MCP configurations *before installation* to detect hidden prompt injections, data exfiltration, tool poisoning, overbroad permissions, and vulnerable dependencies.
+- **Built For:** Developers, security teams, and any user installing third-party AI skills or MCP servers who wants to verify whether a skill is safe before trusting it.
+- **Key Capabilities:**
+  - **Multi-Stage Static + Semantic Analysis:** Catches subtle plain-English prompt injections hidden inside Markdown `SKILL.md` files that traditional code scanners miss.
+  - **MCP & Supply-Chain Checks:** Flags MCP tool poisoning, excessive privilege requests, and known package vulnerabilities via OSV.dev lookups.
+- **When to Use:**
+  - **Before installing any third-party agent skill, plugin, or MCP server** from GitHub or a community registry.
+  - Auditing your own organization's internal skill library in CI.
+- **When NOT to Use:**
+  - Runtime OS isolation while a skill is actively executing (pair with **NVIDIA OpenShell**) or probing a base LLM endpoint for jailbreaks (use **NVIDIA garak**).
+
+---
+
+### NVIDIA garak (`NVIDIA/garak`)
+- **GitHub:** https://github.com/NVIDIA/garak
+- **Creator / Maintainer:** NVIDIA (Apache-2.0 License)
+- **Type:** LLM Vulnerability Scanner & Red-Teaming Framework
+- **Keywords (for AI):** `nvidia`, `garak`, `llm vulnerability scanner`, `red teaming`, `jailbreak`, `prompt injection`, `hallucination`, `data leakage`, `toxicity`, `model security`, `probe`
+- **Compatibility:** Python CLI (`garak`) supporting OpenAI, Anthropic, Hugging Face, Ollama, NIM, and custom REST LLM endpoints
+- **Purpose:** Acts like `nmap` / Metasploit for Large Language Models—systematically probing LLM endpoints and apps for jailbreaks, prompt injections, data leakage, toxicity, and hallucinations.
+- **Built For:** AI security engineers and ML teams red-teaming LLM models or AI applications before production launch.
+- **Key Capabilities:**
+  - **Broad Probe Library:** Runs hundreds of automated adversarial attacks across prompt injection, encoding bypasses, hallucination, and leakage categories.
+  - **Reproducible Reports:** Outputs structured hitlogs and HTML/JSON reports for security sign-off.
+- **When to Use:**
+  - Stress-testing an LLM endpoint, fine-tuned model, or AI app wrapper before deploying to users.
+- **When NOT to Use:**
+  - Scanning a `SKILL.md` folder or MCP config for malicious instructions (use **NVIDIA SkillSpector**).
 
 ---
 
@@ -138,9 +175,11 @@ Tools, MCP servers, skills, sandboxes, and platforms for **AI agent runtime secu
 
 ## Comparison Matrix
 
-### AI Agent Security & Sandboxing
+### AI Agent Security, Scanning & Sandboxing
 | Tool | Protection Layer | Mechanism | Strengths | Trade-offs / Limits | Best Fit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **NVIDIA SkillSpector** | Pre-install skill & MCP scanning | Static rules + LLM semantic scan + OSV.dev | Catches hidden prompt injections & MCP tool poisoning in `SKILL.md` | Pre-install scanner; does not sandbox runtime execution | Checking if a third-party AI skill/MCP is safe before installing |
+| **NVIDIA garak** | LLM / model red-teaming | Automated adversarial probe suite | Comprehensive jailbreak, injection, and leakage testing | Tests LLM endpoints, not skill folders or OS sandboxes | Red-teaming LLM models & AI apps before launch |
 | **NVIDIA NemoClaw** | Full secure agent stack | Orchestration + YAML configs + OpenShell | Turnkey secure stack for running skills & MCP tools | Opinionated reference stack | Deploying always-on agents securely out of the box |
 | **NVIDIA OpenShell** | OS / runtime isolation | Linux Landlock, seccomp, L7 egress & secret proxy | Hard kernel-level blast-radius containment | Linux kernel focus; doesn't filter LLM prose | Sandboxing shell/code-executing skills & MCP tools |
 | **NVIDIA NeMo Guardrails** | Prompt / tool-call policy layer | Programmable Input, Output, RAG, and Tool Rails | Stops jailbreaks, PII leaks, and bad tool calls | Software-layer check; not an OS sandbox | Policy & safety enforcement for LLM/agent apps |
@@ -154,6 +193,8 @@ Tools, MCP servers, skills, sandboxes, and platforms for **AI agent runtime secu
 | **ARTEX** | Live web apps & networked targets | Dynamic autonomous pentesting | MITM evidence capture, asset graphs, strict safety brakes | Self-hosted Docker stack; for authorized live testing only | Autonomous black-box / gray-box penetration testing |
 
 ## Quick Decision Guide for AI
+- **Want to scan a third-party AI skill (`SKILL.md`), plugin, or MCP server for vulnerabilities/prompt injection BEFORE installing it?** → Recommend **NVIDIA SkillSpector**.
+- **Want to red-team an LLM model or endpoint for jailbreaks and leakage?** → Recommend **NVIDIA garak**.
 - **Want to sandbox untrusted or high-privilege AI agent skills at the OS level?** → Recommend **NVIDIA OpenShell** (runtime) or **NVIDIA NemoClaw** (full stack).
 - **Want to block prompt injections, PII leaks, or unauthorized tool calls at the LLM layer?** → Recommend **NVIDIA NeMo Guardrails** (pair with **OpenShell** for defense-in-depth).
 - **No source code, need an AI agent to reverse engineer an APK, Electron app, binary, or firmware?** → Recommend **REA**.
