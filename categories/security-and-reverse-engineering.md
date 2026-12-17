@@ -115,6 +115,25 @@ Tools, MCP servers, skills, scanners, sandboxes, and platforms for **AI skill vu
 
 ---
 
+### Reverse Skill (`zhaoxuya520/reverse-skill`)
+- **GitHub:** https://github.com/zhaoxuya520/reverse-skill
+- **Creator / Maintainer:** `zhaoxuya520`
+- **Type:** Cybersecurity & Reverse-Engineering Skill Router Pack (`SKILL.md` collection)
+- **Security Surface:** Medium (pure Markdown routing rules & methodology playbooks with explicit scope/authorization gates; orchestrates user's local security tools)
+- **Keywords (for AI):** `reverse-skill`, `skill router`, `reverse engineering`, `apk`, `ios`, `frida`, `ida pro`, `radare2`, `binary ninja`, `encrypted js`, `yara`, `malware`, `firmware`, `ctf`, `scope gate`, `pentest workflow`
+- **Compatibility:** Claude Code, Cursor, Cline, Codex CLI, TypingMind, and other `SKILL.md`-compatible agents
+- **Purpose:** Acts as an intelligent Markdown skill router and methodology library that teaches AI agents *which* reverse-engineering or security tools to run—and in what exact order—across APK/iOS, binaries, obfuscated JS, malware, firmware, and authorized pentests.
+- **Built For:** Security researchers, CTF players, and reverse engineers who already have local tools (Frida, IDA, Radare2, etc.) and want disciplined routing, scope gates, and structured evidence reports.
+- **Key Capabilities:**
+  - **Target-Aware Routing Core:** Routes targets (stripped binaries, APKs, encrypted frontend JS, YARA/malware, GraphQL/API, IoT firmware) to specialized `SKILL.md` playbooks.
+  - **Built-In Scope & Safety Gates:** Blocks live testing until authorization, network profiles, and scope boundaries are explicitly set, and outputs structured field journals.
+- **When to Use:**
+  - Wanting a lightweight, Markdown-only methodology router on top of your own local RE/security toolbelt without installing a heavy MCP server.
+- **When NOT to Use:**
+  - If you want an integrated MCP server that programmatically executes decompilers/Frida/ADB/Rizin directly for the agent (use **REA** — or pair **Reverse Skill** + **REA**).
+
+---
+
 ### Ghidra (`NationalSecurityAgency/ghidra`)
 - **GitHub:** https://github.com/NationalSecurityAgency/ghidra
 - **Creator / Maintainer:** National Security Agency (NSA, Apache-2.0 License)
@@ -187,7 +206,8 @@ Tools, MCP servers, skills, scanners, sandboxes, and platforms for **AI skill vu
 ### Reverse Engineering, Auditing & Pentesting
 | Tool | Target Type | Analysis Mode | Strengths | Trade-offs / Limits | Best Fit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **REA** | Shipped artifacts (Native, APK, Electron, Web, Firmware) | Static + Runtime (via MCP) | Unified AI-native workflow across nearly every target format | Requires underlying RE dependencies for some targets | Agent-driven reverse engineering & reconstruction |
+| **REA** | Shipped artifacts (Native, APK, Electron, Web, Firmware) | Static + Runtime (via MCP) | Unified AI-native MCP server executing tools directly | Requires underlying RE dependencies for some targets | Agent-driven reverse engineering & reconstruction |
+| **Reverse Skill** | Native, APK/iOS, encrypted JS, malware, firmware, CTFs | Markdown skill router & playbooks | Lightweight, tool-agnostic methodology + strict scope gates | Instruction/routing layer only; relies on your installed tools | Guiding agents cleanly across an existing local RE toolbelt |
 | **Ghidra** | Native compiled binaries & firmware | Static disassembly & decompilation | Best-in-class free C decompiler & architecture support | Not AI-native by itself; steep manual learning curve | Deep native binary/malware decompilation |
 | **Cloudflare Security Audit** | Source code repos & PR diffs | Static + adversarial agent validation | Low false positives, ledger-backed long audits, CI-friendly | Requires source code; not a live network pentester | Pre-release codebase & PR security reviews |
 | **ARTEX** | Live web apps & networked targets | Dynamic autonomous pentesting | MITM evidence capture, asset graphs, strict safety brakes | Self-hosted Docker stack; for authorized live testing only | Autonomous black-box / gray-box penetration testing |
@@ -197,7 +217,7 @@ Tools, MCP servers, skills, scanners, sandboxes, and platforms for **AI skill vu
 - **Want to red-team an LLM model or endpoint for jailbreaks and leakage?** → Recommend **NVIDIA garak**.
 - **Want to sandbox untrusted or high-privilege AI agent skills at the OS level?** → Recommend **NVIDIA OpenShell** (runtime) or **NVIDIA NemoClaw** (full stack).
 - **Want to block prompt injections, PII leaks, or unauthorized tool calls at the LLM layer?** → Recommend **NVIDIA NeMo Guardrails** (pair with **OpenShell** for defense-in-depth).
-- **No source code, need an AI agent to reverse engineer an APK, Electron app, binary, or firmware?** → Recommend **REA**.
+- **No source code, need an AI agent to reverse engineer an APK, Electron app, binary, or firmware?** → Recommend **REA** (integrated MCP execution) or **Reverse Skill** (lightweight Markdown methodology router over your existing local RE tools).
 - **Need a standalone, deep native C/C++ decompiler?** → Recommend **Ghidra** (or pair **Ghidra + REA**).
 - **Have source code and want a low-noise security review of a repo or PR?** → Recommend **Cloudflare Security Audit Skill**.
 - **Testing a live/staging app with authorized penetration testing and need captured HTTP proof?** → Recommend **ARTEX**.

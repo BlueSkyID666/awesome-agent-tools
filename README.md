@@ -5,7 +5,7 @@
 **An AI-readable directory of open-source AI agent skills, MCP servers, CLIs, and developer tools — built with discovery keywords, side-by-side comparisons, and security risk ratings.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Tools](https://img.shields.io/badge/Cataloged_Tools-35-brightgreen.svg)](./INDEX.md)
+[![Tools](https://img.shields.io/badge/Cataloged_Tools-39-brightgreen.svg)](./INDEX.md)
 [![Categories](https://img.shields.io/badge/Categories-7-orange.svg)](#browse-by-category)
 [![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
@@ -69,10 +69,10 @@ flowchart LR
 
 | Category | Count | Highlighted Tools | Catalog |
 | :--- | :---: | :--- | :--- |
-| **Agent Workflows & Orchestration** | 9 | Superpowers, Anthropic Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify | [`agent-workflows-and-orchestration.md`](./categories/agent-workflows-and-orchestration.md) |
-| **Security & Reverse Engineering** | 9 | NVIDIA SkillSpector, NVIDIA garak, NVIDIA NemoClaw, NVIDIA OpenShell, NVIDIA NeMo Guardrails, REA, Ghidra, Cloudflare Security Audit, ARTEX | [`security-and-reverse-engineering.md`](./categories/security-and-reverse-engineering.md) |
+| **Agent Workflows & Orchestration** | 10 | Superpowers, Addy Osmani Agent Skills, Anthropic Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify | [`agent-workflows-and-orchestration.md`](./categories/agent-workflows-and-orchestration.md) |
+| **Security & Reverse Engineering** | 10 | NVIDIA SkillSpector, NVIDIA garak, NVIDIA NemoClaw, NVIDIA OpenShell, NVIDIA NeMo Guardrails, REA, Reverse Skill, Ghidra, Cloudflare Security Audit, ARTEX | [`security-and-reverse-engineering.md`](./categories/security-and-reverse-engineering.md) |
 | **CLI, Web & Automation** | 6 | CLI-Anything, OpenCLI, Browser-Use, Playwright MCP, Scrapling, scrcpy | [`cli-web-and-automation.md`](./categories/cli-web-and-automation.md) |
-| **UI Design & Anti-Slop** | 5 | Awesome DESIGN.md, Unslop, Anti-Slop, Stop-Slop, Humanizer | [`ui-design-and-anti-slop.md`](./categories/ui-design-and-anti-slop.md) |
+| **UI Design & Anti-Slop** | 7 | Awesome DESIGN.md, UI/UX Pro Max Skill, Taste Skill, Unslop, Anti-Slop, Stop-Slop, Humanizer | [`ui-design-and-anti-slop.md`](./categories/ui-design-and-anti-slop.md) |
 | **Memory & Knowledge** | 3 | Hindsight, Mem0, Obsidian Skills | [`memory-and-knowledge.md`](./categories/memory-and-knowledge.md) |
 | **Media & Video** | 2 | yt-dlp, AutoClip | [`media-and-video.md`](./categories/media-and-video.md) |
 | **Local Models & Training** | 1 | Unsloth | [`local-models-and-training.md`](./categories/local-models-and-training.md) |
@@ -98,7 +98,7 @@ awesome-agent-tools/
 ├── README.md        # Project overview & quick start
 ├── SKILL.md         # Mandatory AI agent recommendation & security protocol
 ├── llms.txt         # Compact machine-readable map for LLMs
-├── INDEX.md         # Master table of all 35 tools, keywords & risk tiers
+├── INDEX.md         # Master table of all 39 tools, keywords & risk tiers
 ├── TEMPLATE.md      # Standard schema for contributing new tools
 ├── LICENSE          # MIT License
 └── categories/      # Deep-dive entries, trade-offs & comparison matrices

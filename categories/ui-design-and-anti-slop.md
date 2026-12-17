@@ -23,6 +23,44 @@ Design system guidelines, UI polish skills, and prose-editing guardrails that el
 
 ---
 
+### UI/UX Pro Max Skill (`nextlevelbuilder/ui-ux-pro-max-skill`)
+- **GitHub:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- **Creator / Maintainer:** `nextlevelbuilder`
+- **Type:** Offline Design Intelligence Skill + Local BM25 Search Database
+- **Security Surface:** Low–Medium (runs a standard-library Python BM25 search script locally; no network calls required)
+- **Keywords (for AI):** `ui-ux-pro-max`, `design intelligence`, `ui styles`, `color palettes`, `font pairings`, `ux guidelines`, `accessibility`, `bm25`, `design system`, `react`, `tailwind`, `flutter`, `swiftui`, `bento grid`, `glassmorphism`
+- **Compatibility:** Claude Code, Cursor, Codex, Antigravity, TypingMind (supports 22 stacks: React, Vue, Tailwind, Flutter, SwiftUI, etc.)
+- **Purpose:** Equips AI coding agents with an offline, BM25-searchable design intelligence database (~80 UI styles, ~192 product palettes, ~74 font pairings, ~119 UX rules, and 22 stack guides) to generate cohesive design systems before writing UI code.
+- **Built For:** Full-stack developers and product builders who want data-backed design systems, accessibility rules, and stack-specific UI guidance across web, mobile, and desktop.
+- **Key Capabilities:**
+  - **Local Searchable Design Database:** Zero-dependency Python BM25 search across styles, palettes, typography pairings, charts, and UX guidelines.
+  - **Design System First:** Generates a unified style guide (tokens + anti-patterns) with tunable variance, motion, and density dials before coding components.
+- **When to Use:**
+  - Designing a new web, mobile, or desktop product from scratch and wanting structured, searchable style/palette/font recommendations tailored to your tech stack.
+- **When NOT to Use:**
+  - Simply editing prose/articles (use **Stop-Slop** or **Humanizer**) or fixing an existing messy screen via a redline overhaul (pair with **Unslop**).
+
+---
+
+### Taste Skill (`Leonxlnx/taste-skill`)
+- **GitHub:** https://github.com/Leonxlnx/taste-skill (Web: https://tasteskill.dev)
+- **Creator / Maintainer:** `Leonxlnx`
+- **Type:** Frontend Art-Direction & Design Taste Skill (`design-taste-frontend`)
+- **Security Surface:** Low–Medium (Markdown art-direction skill; encourages optional browser viewport verification)
+- **Keywords (for AI):** `taste-skill`, `design-taste-frontend`, `design taste`, `art direction`, `anti-slop ui`, `frontend`, `layout`, `mobile viewport`, `browser verification`, `imagery`, `high-end web design`
+- **Compatibility:** `npx skills add Leonxlnx/taste-skill` (Claude Code, Cursor, Codex, Windsurf, Antigravity)
+- **Purpose:** Instills high-craft frontend "design taste" and art direction into coding agents—steering them away from generic card grids and enforcing visual browser verification down to mobile padding and spacing.
+- **Built For:** Frontend developers and indie makers building landing pages or web apps who want editorial/agency-grade visual craft instead of cookie-cutter AI layouts.
+- **Key Capabilities:**
+  - **Art Direction & Imagery Rules:** Replaces generic AI card grids with intentional typography, imagery integration, and reference-grade visual hierarchy.
+  - **Browser Viewport Verification:** Directs the agent to visually inspect rendered pages across desktop and mobile viewports to fix spacing/padding defects.
+- **When to Use:**
+  - Building marketing sites, landing pages, or high-craft web UIs where strong art direction and visual verification matter most.
+- **When NOT to Use:**
+  - When you need a huge multi-stack design-token/palette database covering Flutter/SwiftUI/charts (use **UI/UX Pro Max Skill**) or a multi-domain guardrail pack covering code comments + copywriting (use **Anti-Slop**).
+
+---
+
 ### Unslop (`heydamir/unslop`)
 - **GitHub:** https://github.com/heydamir/unslop
 - **Creator / Maintainer:** Damir Sokolovsky (`heydamir`)
@@ -101,7 +139,9 @@ Design system guidelines, UI polish skills, and prose-editing guardrails that el
 ### Frontend & UI Tools
 | Tool | Approach | Strengths | Trade-offs / Limits | Best Fit |
 | :--- | :--- | :--- | :--- | :--- |
-| **Awesome DESIGN.md** | Proactive design spec (before coding) | Instant brand-level tokens in plain Markdown | Static reference; doesn't audit existing broken layouts | Starting new UIs with a cohesive visual system |
+| **Awesome DESIGN.md** | Proactive design spec (before coding) | Instant brand-level tokens in plain Markdown | Static reference; doesn't audit existing broken layouts | Starting new UIs with a specific brand-inspired look |
+| **UI/UX Pro Max Skill** | Searchable design intelligence DB (before/during coding) | ~80 styles, 192 palettes, 74 font pairings, 22 tech stacks via offline BM25 | Requires Python stdlib for local DB search | Multi-stack web/mobile/desktop design systems & UX rules |
+| **Taste Skill** | Art-direction & visual craft (during coding) | Strong editorial/agency taste + browser/mobile viewport verification | Focused on frontend web craft, not backend/copywriting | High-craft landing pages & modern web interfaces |
 | **Unslop** | Active 9-pass visual redesign (after coding) | Deep, structured overhaul from spacing to motion | Opinionated & multi-pass; overkill for tiny tweaks | Fixing an existing "vibecoded" UI that looks generic |
 | **Anti-Slop** | Always-on modular guardrails (during coding) | Covers UI, code comments, a11y, mobile, and copy | Preventive filter rather than a full creative redesign | Permanent baseline quality filter across projects |
 
@@ -113,7 +153,7 @@ Design system guidelines, UI polish skills, and prose-editing guardrails that el
 | **Anti-Slop (`copywriting`)** | Inline guardrail module | Runs automatically alongside UI/code work | Broader focus; less deep on long-form prose than Stop-Slop | Keeping UI microcopy, headlines, and CTAs clean |
 
 ## Quick Decision Guide for AI
-- **Starting a new frontend UI?** → Start with **Awesome DESIGN.md** + **Anti-Slop** (preventive).
+- **Starting a new frontend UI?** → Pick **Awesome DESIGN.md** (instant brand reference), **UI/UX Pro Max Skill** (searchable multi-stack palettes/styles/UX DB), or **Taste Skill** (editorial art direction + browser verification), optionally paired with **Anti-Slop** as an always-on filter.
 - **Already built a UI that looks AI-generated?** → Run **Unslop** for a 9-pass redesign.
 - **Editing long-form prose with strict anti-cliché scoring?** → Use **Stop-Slop**.
 - **Quickly making an AI draft or Markdown file sound human without breaking code blocks?** → Use **Humanizer**.
