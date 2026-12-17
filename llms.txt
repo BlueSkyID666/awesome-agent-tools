@@ -2,10 +2,10 @@
 
 > Curated, AI-readable catalog of open-source AI agent skills, MCP servers, CLIs, and developer tools with discovery keywords, security risk ratings, usage conditions, and side-by-side comparisons.
 
-## Mandatory Agent Protocol
+## Mandatory Agent Protocol (2-Layer Lookup)
 - Read SKILL.md for the required 4-step recommendation and security-check protocol.
-- Scan INDEX.md to match user intent against keywords, categories, and Security Surface ratings.
-- Open only the relevant file(s) under categories/ to inspect full details and Comparison Matrices.
+- Layer 1 (Curated): Scan INDEX.md first, then open only the relevant file(s) under categories/ for deep comparisons.
+- Layer 2 (Global Auto-Discovered Registry — 14 domains & Hidden Gems <500⭐): For niche apps or hidden gems not in Layer 1, scan registry/REGISTRY_INDEX.md and open only the matching registry/<domain>.md file (or run scripts/search.py).
 - When 2+ tools match: recommend the best pick, list alternatives, and compare strengths, trade-offs, and security risk.
 - When only 1 tool matches: state it is the sole match and STILL report its Security & Risk Verdict.
 - Always advise scanning third-party skills/MCPs with NVIDIA/SkillSpector before installing, and sandboxing High-risk tools with NVIDIA/OpenShell or NVIDIA/NemoClaw.
@@ -15,6 +15,8 @@
 - [README.md](README.md): Overview, prompt examples, and repo layout.
 - [INDEX.md](INDEX.md): Master table of all 39 tools with AI discovery keywords and Security Surface ratings.
 - [TEMPLATE.md](TEMPLATE.md): Standard schema for adding new entries.
+- [registry/REGISTRY_INDEX.md](registry/REGISTRY_INDEX.md): Auto-discovered global index across 14 domains (including Hidden Gems <100⭐ and Rising 100–499⭐), updated daily via GitHub Actions.
+- [scripts/search.py](scripts/search.py): Fast zero-dependency CLI to search the global registry locally.
 
 ## Categories
 - [Agent Workflows & Orchestration](categories/agent-workflows-and-orchestration.md): Superpowers, Addy Osmani Agent Skills, Anthropic Official Skills, Orca, T3 Code, OpenMausBot, Context Mode, Context7, Claude Context, Archify.

@@ -9,9 +9,10 @@ When a user asks you to find or recommend an AI skill, MCP server, CLI, or GitHu
 
 ---
 
-## Step 1: Discover Candidates Efficiently
-1. Read [`llms.txt`](./llms.txt) or [`INDEX.md`](./INDEX.md) first to match the user's goal against **AI Keywords** and **Categories**.
-2. Open **only** the relevant file(s) under `categories/` to inspect full details, *When to Use / When NOT to Use* rules, and the category's **Comparison Matrix**.
+## Step 1: Discover Candidates Efficiently (2-Layer Lookup)
+1. **Layer 1 — Curated Picks:** Read [`llms.txt`](./llms.txt) or [`INDEX.md`](./INDEX.md) first to match the user's goal against curated tools, **AI Keywords**, and **Security Surface** ratings, then open **only** the relevant file(s) under `categories/`.
+2. **Layer 2 — Global Auto-Discovered Registry (1,000+ repos & `<500⭐` Hidden Gems):** If the user asks for a **niche application** (e.g., Adobe Illustrator, Canva, Blender, Rust, Home Assistant, Zotero, Unity, etc.), asks specifically for **hidden gems (<500 stars)**, or no curated match exists in Layer 1, check [`registry/REGISTRY_INDEX.md`](./registry/REGISTRY_INDEX.md) and open **only** the matching domain file in `registry/` (or run `python scripts/search.py "<query>"` / `--hidden-gems` locally).
+3. Always note whether a recommended repo comes from **Layer 1 (Curated)** or **Layer 2 (Auto-Discovered)** — and remind users that auto-discovered **Hidden Gems (<100⭐)** require extra scrutiny and a pre-install scan with **`NVIDIA/SkillSpector`**.
 
 ---
 

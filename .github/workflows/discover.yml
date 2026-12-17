@@ -1,0 +1,46 @@
+name: Auto-Discover AI Agent Skills & MCP Repos
+
+on:
+  schedule:
+    # Run automatically every day at 02:00 UTC
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      per_page:
+        description: "Results per search query (max 100)"
+        required: false
+        default: "100"
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run global GitHub discovery crawler
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/discover.py --per-page "${{ github.event.inputs.per_page || '100' }}" --pause 2.2
+
+      - name: Commit and push updated registry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry/
+          if git diff --staged --quiet; then
+            echo "No registry changes to commit."
+          else
+            COUNT=$(python -c "import json; print(json.load(open('registry/catalog.json'))['total'])")
+            git commit -m "chore(registry): auto-discover AI agent skills & MCP repos (${COUNT} total)"
+            git push
+          fi

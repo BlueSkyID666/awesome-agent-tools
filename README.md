@@ -5,8 +5,9 @@
 **An AI-readable directory of open-source AI agent skills, MCP servers, CLIs, and developer tools — built with discovery keywords, side-by-side comparisons, and security risk ratings.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Tools](https://img.shields.io/badge/Cataloged_Tools-39-brightgreen.svg)](./INDEX.md)
-[![Categories](https://img.shields.io/badge/Categories-7-orange.svg)](#browse-by-category)
+[![Curated Picks](https://img.shields.io/badge/Curated_Picks-39-brightgreen.svg)](./INDEX.md)
+[![Global Registry](https://img.shields.io/badge/Auto--Discovered-2%2C066_Repos-10b981.svg)](./registry/REGISTRY_INDEX.md)
+[![Hidden Gems](https://img.shields.io/badge/Hidden_Gems_%3C100%E2%AD%90-833-f59e0b.svg)](./registry/REGISTRY_INDEX.md)
 [![llms.txt](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](./llms.txt)
 [![SKILL.md](https://img.shields.io/badge/SKILL.md-compatible-0ea5e9.svg)](./SKILL.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](./TEMPLATE.md)
@@ -21,7 +22,8 @@
 
 Most `awesome-*` lists are just giant walls of uncompared links. **Awesome Agent Tools** is structured specifically so **both humans and AI coding agents** can find the right tool in seconds without burning context tokens:
 
-- **Built for AI Discovery (`llms.txt` + `INDEX.md`)** — Every tool includes curated AI keywords, *When to Use*, and *When NOT to Use* rules so agents only open the exact category file they need.
+- **Built for AI Discovery (`llms.txt` + `INDEX.md`)** — Every curated tool includes AI keywords, *When to Use*, and *When NOT to Use* rules so agents only open the exact category file they need.
+- **2-Layer Global Coverage (Curated + Daily Auto-Discovery)** — Combines deeply compared curated picks (`categories/`) with a **daily GitHub Actions crawler** (`registry/`) spanning **14 real-world domains** (Adobe Illustrator, Canva, Figma, Blender, Rust, Computer Use, Office, Science, Gaming/IoT, and more) — explicitly surfacing **`<500⭐` Hidden Gems**.
 - **Side-by-Side Comparisons** — Overlapping tools (e.g., *Superpowers vs. Orca vs. T3 Code*, *Stop-Slop vs. Humanizer vs. Unslop*, *Hindsight vs. Mem0*) are compared head-to-head with a quick decision guide.
 - **Security-First Recommendations (`SKILL.md`)** — Every entry carries a **Security Surface** rating (`Low` / `Medium` / `High`), and AI agents are instructed to report risks even on single-tool matches and advise pre-install scanning with **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)**.
 
@@ -56,9 +58,10 @@ git clone https://github.com/sagara-ds/awesome-agent-tools.git
 ```mermaid
 flowchart LR
     U["User asks AI:<br/>'Find a skill for X'"] --> S["Read SKILL.md & llms.txt<br/>(Protocol + Repo Map)"]
-    S --> I["Scan INDEX.md<br/>(Keywords + Security Surface)"]
-    I --> C["Open 1 matching file<br/>in categories/*.md"]
-    C --> R["Output:<br/>1. Top Pick & Alternatives<br/>2. Comparison Table<br/>3. Security Verdict & SkillSpector Tip"]
+    S --> I["Layer 1: Scan INDEX.md<br/>(Curated Picks + Comparisons)"]
+    S --> G["Layer 2: Scan registry/<br/>(Auto-Discovered + Hidden Gems <500⭐)"]
+    I --> R["Output:<br/>1. Top Pick & Alternatives<br/>2. Comparison Table<br/>3. Security Verdict & SkillSpector Tip"]
+    G --> R
 ```
 
 ---
@@ -76,6 +79,20 @@ flowchart LR
 | **Memory & Knowledge** | 3 | Hindsight, Mem0, Obsidian Skills | [`memory-and-knowledge.md`](./categories/memory-and-knowledge.md) |
 | **Media & Video** | 2 | yt-dlp, AutoClip | [`media-and-video.md`](./categories/media-and-video.md) |
 | **Local Models & Training** | 1 | Unsloth | [`local-models-and-training.md`](./categories/local-models-and-training.md) |
+
+---
+
+## Layer 2 — Global Auto-Discovered Registry (`<500⭐` Hidden Gems & Niche Apps)
+
+Beyond our 39 hand-compared picks, a daily **GitHub Actions crawler** ([`.github/workflows/discover.yml`](./.github/workflows/discover.yml)) scans GitHub globally for `SKILL.md` and `mcp-server` repositories across **14 real-world domains**, filtering out forks, archived repos, and spam while tagging **Hidden Gems (`<100⭐`)** and **Rising (`100–499⭐`)** projects.
+
+- **Browse all 14 domains:** [`registry/REGISTRY_INDEX.md`](./registry/REGISTRY_INDEX.md)
+- **Search locally in milliseconds (zero dependencies):**
+  ```bash
+  python scripts/search.py "illustrator"
+  python scripts/search.py "rust" --hidden-gems
+  python scripts/search.py "canva" --max-stars 500
+  ```
 
 ---
 
@@ -98,10 +115,14 @@ awesome-agent-tools/
 ├── README.md        # Project overview & quick start
 ├── SKILL.md         # Mandatory AI agent recommendation & security protocol
 ├── llms.txt         # Compact machine-readable map for LLMs
-├── INDEX.md         # Master table of all 39 tools, keywords & risk tiers
+├── INDEX.md         # Layer 1: Master table of curated picks & risk tiers
 ├── TEMPLATE.md      # Standard schema for contributing new tools
 ├── LICENSE          # MIT License
-└── categories/      # Deep-dive entries, trade-offs & comparison matrices
+├── categories/      # Layer 1: Deep-dive entries, trade-offs & comparison matrices
+├── registry/        # Layer 2: Daily auto-discovered global index (14 domains + catalog.json)
+├── scripts/         # discover.py (GitHub API crawler) & search.py (local CLI search)
+└── .github/workflows/
+    └── discover.yml # Daily GitHub Actions auto-discovery & auto-commit job
 ```
 
 ---
